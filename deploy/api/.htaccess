@@ -1,0 +1,10 @@
+# Deny direct access to config
+<FilesMatch "database\.php$">
+  Require all denied
+</FilesMatch>
+
+# Allow API and admin access
+<IfModule mod_rewrite.c>
+  RewriteEngine On
+  RewriteBase /
+</IfModule>

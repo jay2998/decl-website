@@ -1,0 +1,16 @@
+{
+  "name": "decl-website",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "build:deploy": "node init && next build && powershell -ExecutionPolicy Bypass -File \"..\\scripts\\post-build.ps1\"",
+    "start": "node init && next start"
+  },
+  "dependencies": {
+    "next": "^14.2.0",
+    "react": "^18.2.0",
+    "react-dom": "^18.2.0"
+  }
+}

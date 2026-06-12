@@ -1,0 +1,37 @@
+RewriteEngine On
+
+# ===== MAINTENANCE MODE =====
+# Comment out lines 7-14 to go live again.
+# Add more RewriteCond lines (one per IP) to whitelist additional IPs.
+RewriteCond %{REMOTE_ADDR} !^202\.163\.123\.125$
+RewriteCond %{REQUEST_URI} !^/api/config\.php
+RewriteCond %{REQUEST_URI} !\.(css|js|png|jpg|jpeg|gif|ico|svg|webp|woff2?|mp4|pdf)$ [NC]
+RewriteCond %{REQUEST_URI} !^/maintenance\.html
+RewriteRule ^(.*)$ /maintenance.html [L]
+ErrorDocument 503 /maintenance.html
+<FilesMatch "maintenance\.html$">
+  Header set Retry-After "3600"
+</FilesMatch>
+# ============================
+
+# Redirect old _next/ requests to media/next/
+RewriteRule ^_next/(.*)$ /media/next/$1 [R=301,L]
+RewriteRule ^next-assets/(.*)$ /media/next/$1 [R=301,L]
+RewriteRule ^app/(.*)$ /media/next/$1 [R=301,L]
+
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.*)/$ $1/index.html [L]
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^([^.]+)$ $1/index.html [L]
+<FilesMatch "^\.">
+  Require all denied
+</FilesMatch>
+<FilesMatch "\.(css|js|png|jpg|jpeg|gif|ico|svg|webp|woff2?|mp4|pdf)$">
+  Require all granted
+  Header set Cache-Control "public, max-age=31536000, immutable"
+</FilesMatch>
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css text/javascript application/javascript application/json image/svg+xml
+</IfModule>

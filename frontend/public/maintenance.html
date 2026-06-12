@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Under Maintenance — DECL</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <style>
+    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+    :root {
+      --navy: #1a3a5c; --navy-dark: #0f2a44;
+      --amber: #c8762a; --amber-dark: #a85f1e;
+      --white: #ffffff; --bg: #f8f9fb;
+      --text: #111827; --text-muted: #4b5563;
+      --radius-md: 10px;
+    }
+    html, body { height: 100%; }
+    body {
+      font-family: 'Inter', -apple-system, sans-serif;
+      background: var(--bg); color: var(--text);
+      display: flex; align-items: center; justify-content: center;
+      -webkit-font-smoothing: antialiased; padding: 24px;
+    }
+    .card {
+      background: var(--white);
+      border-radius: var(--radius-md);
+      box-shadow: 0 8px 28px rgba(26,58,92,0.12);
+      text-align: center; padding: 64px 48px;
+      max-width: 520px; width: 100%;
+    }
+    .logo { height: 64px; margin-bottom: 32px; }
+    .icon {
+      width: 72px; height: 72px; margin: 0 auto 24px;
+      background: #fef3e7; border-radius: 50%;
+      display: flex; align-items: center; justify-content: center;
+    }
+    .icon svg { width: 36px; height: 36px; fill: var(--amber); }
+    h1 {
+      font-family: 'Barlow', sans-serif;
+      font-size: 28px; font-weight: 800;
+      color: var(--navy-dark); margin-bottom: 12px;
+    }
+    p {
+      font-size: 15px; color: var(--text-muted);
+      line-height: 1.7; margin-bottom: 6px;
+    }
+    .divider {
+      width: 48px; height: 3px; background: var(--amber);
+      margin: 24px auto; border-radius: 2px;
+    }
+    .email {
+      display: inline-block; margin-top: 16px;
+      font-size: 14px; font-weight: 500; color: var(--navy);
+      text-decoration: none; border-bottom: 2px solid transparent;
+      transition: border-color 0.25s ease;
+    }
+    .email:hover { border-color: var(--amber); }
+    @media (max-width: 480px) {
+      .card { padding: 40px 24px; }
+      h1 { font-size: 22px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="card">
+    <img class="logo" src="/media/LogoDECL.png" alt="DECL Logo" onerror="this.style.display='none'">
+    <div class="icon">
+      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
+    </div>
+    <h1>Under Maintenance</h1>
+    <p>We are performing scheduled maintenance to improve your experience.</p>
+    <p>We'll be back shortly. Thank you for your patience.</p>
+    <div class="divider"></div>
+    <p style="font-size:13px">For urgent inquiries, reach us at</p>
+    <a class="email" href="mailto:info@decl.com.pk">info@decl.com.pk</a>
+  </div>
+</body>
+</html>
