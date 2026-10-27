@@ -1,0 +1,774 @@
+{
+  "note": "Wording marked draft was written to fit the voice notes and needs the owner approval. Recordings 3 (IT), 4 (Event Management) and 9 are intentionally excluded.",
+  "services": [
+    {
+      "slug": "01-project-management",
+      "title": "Project Management",
+      "content_source": "draft",
+      "bullets": [
+        "Project planning and scheduling",
+        "Budget and cost control",
+        "Progress tracking and reporting",
+        "Risk and quality management",
+        "Coordination between client, consultants and contractors"
+      ],
+      "how_it_works": [
+        "Plan scope, time and budget",
+        "Track progress every week",
+        "Fix delays early and report"
+      ],
+      "what_we_use": [
+        "Schedules and timelines",
+        "Cost trackers",
+        "Weekly progress reports",
+        "Site inspections"
+      ],
+      "photo_ids": [
+        31,
+        32,
+        33,
+        34
+      ],
+      "stock_needed": [
+        {
+          "query": "project manager reviewing construction plans",
+          "pexels": "https://www.pexels.com/search/project%20manager%20reviewing%20construction%20plans/",
+          "unsplash": "https://unsplash.com/s/photos/project-manager-reviewing-construction-plans"
+        },
+        {
+          "query": "construction schedule gantt chart",
+          "pexels": "https://www.pexels.com/search/construction%20schedule%20gantt%20chart/",
+          "unsplash": "https://unsplash.com/s/photos/construction-schedule-gantt-chart"
+        }
+      ],
+      "animation_caption": "Schedule bars and the critical path advancing to a milestone"
+    },
+    {
+      "slug": "02-geotechnical",
+      "title": "Geotechnical Engineering",
+      "content_source": "recording-2 (+draft wording)",
+      "bullets": [
+        "Soil and site investigation (existing)",
+        "Geotechnical investigation (existing)",
+        "Foundation recommendations: type, depth, bearing capacity",
+        "Retaining walls and earth-retaining structures",
+        "Slope stability and excavation support",
+        "Soil testing and laboratory reports"
+      ],
+      "how_it_works": [
+        "Drill and sample the ground",
+        "Test soil in the lab",
+        "Recommend a safe foundation"
+      ],
+      "what_we_use": [
+        "Boring rig",
+        "Soil samples and lab tests",
+        "Bearing capacity tests",
+        "Survey equipment"
+      ],
+      "photo_ids": [
+        11,
+        12,
+        30
+      ],
+      "stock_needed": [],
+      "animation_caption": "A drill rig sampling the soil layers"
+    },
+    {
+      "slug": "03-structural",
+      "title": "Structural Engineering",
+      "content_source": "draft",
+      "bullets": [
+        "Structural design of buildings (RCC and steel)",
+        "Foundations, columns, beams and slabs",
+        "Reinforcement (rebar) detailing",
+        "Structural drawings and quantities",
+        "Assessment and strengthening of existing structures"
+      ],
+      "how_it_works": [
+        "Calculate the loads",
+        "Design and detail the structure",
+        "Supervise the work on site"
+      ],
+      "what_we_use": [
+        "Analysis and design software",
+        "Reinforcement steel",
+        "Concrete and steel testing",
+        "Structural drawings"
+      ],
+      "photo_ids": [
+        25,
+        17,
+        16,
+        8
+      ],
+      "stock_needed": [],
+      "animation_caption": "A rebar cage assembling and a beam under load"
+    },
+    {
+      "slug": "04-mechanical",
+      "title": "Mechanical Engineering",
+      "content_source": "recording-5 (+draft wording)",
+      "bullets": [
+        "Ductwork and air-handling (HVAC) design and installation",
+        "Mechanical machinery, instruments and spare parts",
+        "Equipment installation and commissioning",
+        "Maintenance and repair of mechanical systems"
+      ],
+      "how_it_works": [
+        "Survey the load and layout",
+        "Select and design the equipment",
+        "Install, test and maintain"
+      ],
+      "what_we_use": [
+        "Air handlers and fans",
+        "Ducting and pipework",
+        "Pumps and machinery",
+        "Instruments and spare parts"
+      ],
+      "photo_ids": [
+        19,
+        35,
+        36,
+        100,
+        101
+      ],
+      "stock_needed": [
+        {
+          "query": "mechanical engineering machinery parts",
+          "pexels": "https://www.pexels.com/search/mechanical%20engineering%20machinery%20parts/",
+          "unsplash": "https://unsplash.com/s/photos/mechanical-engineering-machinery-parts"
+        },
+        {
+          "query": "hvac air handling unit ductwork",
+          "pexels": "https://www.pexels.com/search/hvac%20air%20handling%20unit%20ductwork/",
+          "unsplash": "https://unsplash.com/s/photos/hvac-air-handling-unit-ductwork"
+        }
+      ],
+      "animation_caption": "Air moving through ductwork to an air handler"
+    },
+    {
+      "slug": "05-electrical",
+      "title": "Electrical Engineering",
+      "content_source": "draft",
+      "bullets": [
+        "Electrical design and load calculation",
+        "Distribution panels, breakers and busbars",
+        "Wiring, lighting and fan layouts",
+        "Testing and commissioning",
+        "Maintenance and fault finding"
+      ],
+      "how_it_works": [
+        "Calculate the electrical load",
+        "Install panels and cabling",
+        "Test and commission safely"
+      ],
+      "what_we_use": [
+        "Distribution panels",
+        "Breakers and busbars",
+        "Cables and conduits",
+        "Test meters"
+      ],
+      "photo_ids": [
+        5
+      ],
+      "stock_needed": [],
+      "animation_caption": "Current flowing from a breaker through a busbar"
+    },
+    {
+      "slug": "06-chemical",
+      "title": "Chemical Engineering",
+      "content_source": "recording-10 (+draft wording)",
+      "bullets": [
+        "Paints, distempers and coatings",
+        "Construction chemicals (waterproofing, bonding agents, admixtures)",
+        "Anti-termite treatment for foundations",
+        "Process vessels, piping and flow systems",
+        "Safe storage and handling guidance"
+      ],
+      "how_it_works": [
+        "Understand the surface or process",
+        "Choose the right chemical or paint",
+        "Apply and check the result"
+      ],
+      "what_we_use": [
+        "Paints and distempers",
+        "Waterproofing chemicals",
+        "Anti-termite solution and sprayers",
+        "Tanks and valves"
+      ],
+      "photo_ids": [
+        27,
+        37,
+        38,
+        102,
+        103
+      ],
+      "stock_needed": [
+        {
+          "query": "paint buckets and brushes construction",
+          "pexels": "https://www.pexels.com/search/paint%20buckets%20and%20brushes%20construction/",
+          "unsplash": "https://unsplash.com/s/photos/paint-buckets-and-brushes-construction"
+        },
+        {
+          "query": "waterproofing membrane construction",
+          "pexels": "https://www.pexels.com/search/waterproofing%20membrane%20construction/",
+          "unsplash": "https://unsplash.com/s/photos/waterproofing-membrane-construction"
+        }
+      ],
+      "animation_caption": "Fluid moving between tanks as a valve switches lines"
+    },
+    {
+      "slug": "07-agricultural",
+      "title": "Agricultural Engineering",
+      "content_source": "draft",
+      "bullets": [
+        "Drip and sprinkler irrigation design",
+        "Field layout and furrow planning",
+        "Water-saving systems",
+        "Farm water infrastructure"
+      ],
+      "how_it_works": [
+        "Survey land and water source",
+        "Design the irrigation layout",
+        "Install and test the system"
+      ],
+      "what_we_use": [
+        "Drip lines and emitters",
+        "Sprinklers",
+        "Pumps and pipes",
+        "Survey tools"
+      ],
+      "photo_ids": [
+        66,
+        67,
+        68,
+        69
+      ],
+      "stock_needed": [
+        {
+          "query": "drip irrigation field",
+          "pexels": "https://www.pexels.com/search/drip%20irrigation%20field/",
+          "unsplash": "https://unsplash.com/s/photos/drip-irrigation-field"
+        },
+        {
+          "query": "sprinkler irrigation crops",
+          "pexels": "https://www.pexels.com/search/sprinkler%20irrigation%20crops/",
+          "unsplash": "https://unsplash.com/s/photos/sprinkler-irrigation-crops"
+        }
+      ],
+      "animation_caption": "Drip lines and sprinklers watering crop rows"
+    },
+    {
+      "slug": "08-water-resources",
+      "title": "Water Resources Engineering",
+      "content_source": "draft",
+      "bullets": [
+        "Rainfall and catchment studies",
+        "Channels and drainage design",
+        "Reservoirs and small dams",
+        "Water supply schemes",
+        "Flood protection"
+      ],
+      "how_it_works": [
+        "Study rainfall and catchment",
+        "Design channels and storage",
+        "Build and monitor the system"
+      ],
+      "what_we_use": [
+        "Hydrology studies",
+        "Channels and culverts",
+        "Storage reservoirs",
+        "Survey and flow measurement"
+      ],
+      "photo_ids": [
+        16,
+        39,
+        40,
+        41,
+        42
+      ],
+      "stock_needed": [
+        {
+          "query": "reservoir dam water",
+          "pexels": "https://www.pexels.com/search/reservoir%20dam%20water/",
+          "unsplash": "https://unsplash.com/s/photos/reservoir-dam-water"
+        },
+        {
+          "query": "drainage channel construction",
+          "pexels": "https://www.pexels.com/search/drainage%20channel%20construction/",
+          "unsplash": "https://unsplash.com/s/photos/drainage-channel-construction"
+        }
+      ],
+      "animation_caption": "Rainfall flowing through a channel into a reservoir"
+    },
+    {
+      "slug": "09-environmental",
+      "title": "Environmental Engineering",
+      "content_source": "recording-1 (+draft wording)",
+      "bullets": [
+        "Landscaping: lawns, parks and gardens (public, home and office lawns)",
+        "Rockeries, fountains, showers and water features",
+        "Garden maintenance by trained gardeners",
+        "Water supply and filtration plants: installation and maintenance",
+        "Solid waste management: collection and disposal set-up",
+        "Environmental monitoring and compliance support"
+      ],
+      "how_it_works": [
+        "Assess the site and environment",
+        "Design the green or treatment solution",
+        "Install and maintain regularly"
+      ],
+      "what_we_use": [
+        "Plants and turf",
+        "Filtration units and pumps",
+        "Pipes and fountains",
+        "Waste collection systems"
+      ],
+      "photo_ids": [
+        14,
+        43,
+        44,
+        45,
+        46,
+        47,
+        48,
+        49,
+        50,
+        79,
+        80
+      ],
+      "stock_needed": [
+        {
+          "query": "landscape garden lawn",
+          "pexels": "https://www.pexels.com/search/landscape%20garden%20lawn/",
+          "unsplash": "https://unsplash.com/s/photos/landscape-garden-lawn"
+        },
+        {
+          "query": "rockery garden design",
+          "pexels": "https://www.pexels.com/search/rockery%20garden%20design/",
+          "unsplash": "https://unsplash.com/s/photos/rockery-garden-design"
+        },
+        {
+          "query": "fountain garden",
+          "pexels": "https://www.pexels.com/search/fountain%20garden/",
+          "unsplash": "https://unsplash.com/s/photos/fountain-garden"
+        },
+        {
+          "query": "water filtration plant",
+          "pexels": "https://www.pexels.com/search/water%20filtration%20plant/",
+          "unsplash": "https://unsplash.com/s/photos/water-filtration-plant"
+        },
+        {
+          "query": "solid waste management recycling",
+          "pexels": "https://www.pexels.com/search/solid%20waste%20management%20recycling/",
+          "unsplash": "https://unsplash.com/s/photos/solid-waste-management-recycling"
+        }
+      ],
+      "animation_caption": "Filtering water and smoke, and a plant growing"
+    },
+    {
+      "slug": "10-architectural",
+      "title": "Architectural Engineering",
+      "content_source": "recording-6 (+draft wording)",
+      "bullets": [
+        "Architectural planning and floor plans",
+        "3D massing and elevations",
+        "Interior design and decoration",
+        "Home and office furniture: supply, quality and delivery",
+        "Renovation of old houses and structures"
+      ],
+      "how_it_works": [
+        "Understand the brief and plot",
+        "Draw plans and 3D views",
+        "Build, furnish and hand over"
+      ],
+      "what_we_use": [
+        "Floor plans and 3D models",
+        "Furniture and finishes",
+        "Tiles, marble and fittings",
+        "Renovation crews"
+      ],
+      "photo_ids": [
+        3,
+        4,
+        1,
+        2,
+        7,
+        51,
+        52,
+        53,
+        54,
+        94,
+        95,
+        96,
+        97
+      ],
+      "stock_needed": [
+        {
+          "query": "interior design living room",
+          "pexels": "https://www.pexels.com/search/interior%20design%20living%20room/",
+          "unsplash": "https://unsplash.com/s/photos/interior-design-living-room"
+        },
+        {
+          "query": "office furniture",
+          "pexels": "https://www.pexels.com/search/office%20furniture/",
+          "unsplash": "https://unsplash.com/s/photos/office-furniture"
+        },
+        {
+          "query": "home furniture",
+          "pexels": "https://www.pexels.com/search/home%20furniture/",
+          "unsplash": "https://unsplash.com/s/photos/home-furniture"
+        },
+        {
+          "query": "house renovation",
+          "pexels": "https://www.pexels.com/search/house%20renovation/",
+          "unsplash": "https://unsplash.com/s/photos/house-renovation"
+        }
+      ],
+      "animation_caption": "A floor plan drawn, then built up into a 3D building"
+    },
+    {
+      "slug": "11-engineering-management",
+      "title": "Engineering Management",
+      "content_source": "draft",
+      "bullets": [
+        "Team and resource planning",
+        "Contracts and procurement",
+        "Quality and safety systems",
+        "Workflow and bottleneck removal",
+        "Clear reporting for the client"
+      ],
+      "how_it_works": [
+        "Map teams and tasks",
+        "Move resources where needed",
+        "Clear blockages and report"
+      ],
+      "what_we_use": [
+        "Organisation charts",
+        "Resource plans",
+        "Quality checklists",
+        "Progress dashboards"
+      ],
+      "photo_ids": [
+        55,
+        56,
+        98,
+        99
+      ],
+      "stock_needed": [
+        {
+          "query": "engineering team meeting plans",
+          "pexels": "https://www.pexels.com/search/engineering%20team%20meeting%20plans/",
+          "unsplash": "https://unsplash.com/s/photos/engineering-team-meeting-plans"
+        },
+        {
+          "query": "safety inspection construction site",
+          "pexels": "https://www.pexels.com/search/safety%20inspection%20construction%20site/",
+          "unsplash": "https://unsplash.com/s/photos/safety-inspection-construction-site"
+        }
+      ],
+      "animation_caption": "A team chart, balanced resources and a cleared bottleneck"
+    },
+    {
+      "slug": "12-construction-management",
+      "title": "Construction Management",
+      "content_source": "draft",
+      "bullets": [
+        "Site supervision from foundation to roof",
+        "Quality control of concrete and masonry",
+        "Equipment and crane coordination",
+        "Safety on site",
+        "Handover and snagging"
+      ],
+      "how_it_works": [
+        "Plan the site and sequence",
+        "Supervise every stage",
+        "Inspect and hand over"
+      ],
+      "what_we_use": [
+        "Site plans",
+        "Cranes and equipment",
+        "Concrete and masonry",
+        "Inspection checklists"
+      ],
+      "photo_ids": [
+        28,
+        20,
+        10,
+        21,
+        22,
+        6
+      ],
+      "stock_needed": [],
+      "animation_caption": "A building rising from foundation to roof as a crane works"
+    },
+    {
+      "slug": "13-material-supply",
+      "title": "Material Supply",
+      "content_source": "recording-7 (+draft wording)",
+      "bullets": [
+        "Cement from leading brands",
+        "Crush (aggregate): Sargodha, Margalla, Taxila",
+        "Sand: Chenab and other sources",
+        "Bricks, concrete blocks and kerb stones",
+        "Tiles and marble",
+        "Steel bars and sections",
+        "Electrical items",
+        "Doors, windows, aluminium and railings"
+      ],
+      "how_it_works": [
+        "Share your list and quantities",
+        "We source and quote",
+        "We deliver to site"
+      ],
+      "what_we_use": [
+        "Trucks and loaders",
+        "Cranes and lifting gear",
+        "Storage yards",
+        "Quality checks"
+      ],
+      "photo_ids": [
+        19,
+        1,
+        2,
+        7,
+        57,
+        58,
+        59,
+        60,
+        61,
+        62,
+        63,
+        81,
+        82,
+        83,
+        84,
+        85,
+        86,
+        87,
+        88,
+        89,
+        90,
+        92,
+        93,
+        106
+      ],
+      "stock_needed": [
+        {
+          "query": "cement bags construction",
+          "pexels": "https://www.pexels.com/search/cement%20bags%20construction/",
+          "unsplash": "https://unsplash.com/s/photos/cement-bags-construction"
+        },
+        {
+          "query": "crushed stone aggregate",
+          "pexels": "https://www.pexels.com/search/crushed%20stone%20aggregate/",
+          "unsplash": "https://unsplash.com/s/photos/crushed-stone-aggregate"
+        },
+        {
+          "query": "construction sand",
+          "pexels": "https://www.pexels.com/search/construction%20sand/",
+          "unsplash": "https://unsplash.com/s/photos/construction-sand"
+        },
+        {
+          "query": "red clay bricks",
+          "pexels": "https://www.pexels.com/search/red%20clay%20bricks/",
+          "unsplash": "https://unsplash.com/s/photos/red-clay-bricks"
+        },
+        {
+          "query": "concrete blocks",
+          "pexels": "https://www.pexels.com/search/concrete%20blocks/",
+          "unsplash": "https://unsplash.com/s/photos/concrete-blocks"
+        },
+        {
+          "query": "kerb stones paving",
+          "pexels": "https://www.pexels.com/search/kerb%20stones%20paving/",
+          "unsplash": "https://unsplash.com/s/photos/kerb-stones-paving"
+        },
+        {
+          "query": "steel rebar bundles",
+          "pexels": "https://www.pexels.com/search/steel%20rebar%20bundles/",
+          "unsplash": "https://unsplash.com/s/photos/steel-rebar-bundles"
+        },
+        {
+          "query": "aluminium windows doors",
+          "pexels": "https://www.pexels.com/search/aluminium%20windows%20doors/",
+          "unsplash": "https://unsplash.com/s/photos/aluminium-windows-doors"
+        },
+        {
+          "query": "metal railing",
+          "pexels": "https://www.pexels.com/search/metal%20railing/",
+          "unsplash": "https://unsplash.com/s/photos/metal-railing"
+        },
+        {
+          "query": "electrical cables switches",
+          "pexels": "https://www.pexels.com/search/electrical%20cables%20switches/",
+          "unsplash": "https://unsplash.com/s/photos/electrical-cables-switches"
+        }
+      ],
+      "animation_caption": "A truck delivering and a crane stacking materials"
+    },
+    {
+      "slug": "14-horticulture",
+      "title": "Horticulture",
+      "content_source": "draft",
+      "bullets": [
+        "Hedges and shrubs",
+        "Plant selection for your climate",
+        "Sprinkler and irrigation set-up",
+        "Seasonal care and maintenance"
+      ],
+      "how_it_works": [
+        "Choose the right plants",
+        "Plant and set up watering",
+        "Maintain through the seasons"
+      ],
+      "what_we_use": [
+        "Plants and shrubs",
+        "Sprinklers",
+        "Pruning tools",
+        "Soil and compost"
+      ],
+      "photo_ids": [
+        70,
+        72,
+        73,
+        105
+      ],
+      "stock_needed": [
+        {
+          "query": "hedge trimming garden",
+          "pexels": "https://www.pexels.com/search/hedge%20trimming%20garden/",
+          "unsplash": "https://unsplash.com/s/photos/hedge-trimming-garden"
+        },
+        {
+          "query": "sprinkler garden lawn",
+          "pexels": "https://www.pexels.com/search/sprinkler%20garden%20lawn/",
+          "unsplash": "https://unsplash.com/s/photos/sprinkler-garden-lawn"
+        }
+      ],
+      "animation_caption": "A hedge growing, a sprinkler and leaves unfurling"
+    },
+    {
+      "slug": "15-area-land-development",
+      "title": "Area and Land Development",
+      "content_source": "draft",
+      "bullets": [
+        "Land survey and contour mapping",
+        "Earthwork, cutting and terracing",
+        "Road network layout",
+        "Compaction and grading",
+        "Plot and park development"
+      ],
+      "how_it_works": [
+        "Survey and map the land",
+        "Cut, fill and compact",
+        "Lay roads and plots"
+      ],
+      "what_we_use": [
+        "Survey instruments",
+        "Excavators and bulldozers",
+        "Road rollers",
+        "Layout drawings"
+      ],
+      "photo_ids": [
+        24,
+        13,
+        15,
+        14,
+        30
+      ],
+      "stock_needed": [],
+      "animation_caption": "Contours, terraces and road layout on a plot"
+    },
+    {
+      "slug": "16-engineering-tools-mechanics",
+      "title": "Engineering Tools and Mechanics",
+      "content_source": "recording-5 (+draft wording)",
+      "bullets": [
+        "Engineering tools and measuring instruments",
+        "Machinery and heavy equipment: supply or arrange",
+        "Spare parts for machines",
+        "Calibration and maintenance",
+        "Fabrication support"
+      ],
+      "how_it_works": [
+        "Tell us the tool or machine needed",
+        "We source or arrange it",
+        "Delivery, set-up and maintenance"
+      ],
+      "what_we_use": [
+        "Calipers and gauges",
+        "Gears and fasteners",
+        "Torque wrenches",
+        "Road rollers and excavators"
+      ],
+      "photo_ids": [
+        13,
+        24,
+        19,
+        64,
+        65,
+        104,
+        107
+      ],
+      "stock_needed": [
+        {
+          "query": "engineering measuring tools caliper",
+          "pexels": "https://www.pexels.com/search/engineering%20measuring%20tools%20caliper/",
+          "unsplash": "https://unsplash.com/s/photos/engineering-measuring-tools-caliper"
+        },
+        {
+          "query": "machine spare parts workshop",
+          "pexels": "https://www.pexels.com/search/machine%20spare%20parts%20workshop/",
+          "unsplash": "https://unsplash.com/s/photos/machine-spare-parts-workshop"
+        }
+      ],
+      "animation_caption": "A caliper measuring, gears meshing and a torque wrench"
+    },
+    {
+      "slug": "17-training-and-internships",
+      "title": "Training and Internships (separate section)",
+      "content_source": "recording-4",
+      "bullets": [
+        "Technical trade training: carpentry, masonry, plumbing",
+        "Internships for students and fresh engineers",
+        "Certificate programmes in Civil, Mechanical and Electrical",
+        "Hands-on learning on real sites",
+        "Register your interest through the contact form"
+      ],
+      "how_it_works": [
+        "Register your interest",
+        "Train on real projects",
+        "Receive your certificate"
+      ],
+      "what_we_use": [
+        "Real site work",
+        "Qualified supervisors",
+        "Tools and safety gear",
+        "Certificates"
+      ],
+      "photo_ids": [
+        20,
+        10,
+        74,
+        75,
+        76,
+        77
+      ],
+      "stock_needed": [
+        {
+          "query": "construction apprentice training",
+          "pexels": "https://www.pexels.com/search/construction%20apprentice%20training/",
+          "unsplash": "https://unsplash.com/s/photos/construction-apprentice-training"
+        },
+        {
+          "query": "vocational training carpentry",
+          "pexels": "https://www.pexels.com/search/vocational%20training%20carpentry/",
+          "unsplash": "https://unsplash.com/s/photos/vocational-training-carpentry"
+        }
+      ],
+      "animation_caption": "Bricklaying, skill steps and a certificate"
+    }
+  ]
+}

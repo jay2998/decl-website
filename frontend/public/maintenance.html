@@ -1,80 +1,343 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Under Maintenance — DECL</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Barlow:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
-  <style>
-    *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
-    :root {
-      --navy: #1a3a5c; --navy-dark: #0f2a44;
-      --amber: #c8762a; --amber-dark: #a85f1e;
-      --white: #ffffff; --bg: #f8f9fb;
-      --text: #111827; --text-muted: #4b5563;
-      --radius-md: 10px;
-    }
-    html, body { height: 100%; }
-    body {
-      font-family: 'Inter', -apple-system, sans-serif;
-      background: var(--bg); color: var(--text);
-      display: flex; align-items: center; justify-content: center;
-      -webkit-font-smoothing: antialiased; padding: 24px;
-    }
-    .card {
-      background: var(--white);
-      border-radius: var(--radius-md);
-      box-shadow: 0 8px 28px rgba(26,58,92,0.12);
-      text-align: center; padding: 64px 48px;
-      max-width: 520px; width: 100%;
-    }
-    .logo { height: 64px; margin-bottom: 32px; }
-    .icon {
-      width: 72px; height: 72px; margin: 0 auto 24px;
-      background: #fef3e7; border-radius: 50%;
-      display: flex; align-items: center; justify-content: center;
-    }
-    .icon svg { width: 36px; height: 36px; fill: var(--amber); }
-    h1 {
-      font-family: 'Barlow', sans-serif;
-      font-size: 28px; font-weight: 800;
-      color: var(--navy-dark); margin-bottom: 12px;
-    }
-    p {
-      font-size: 15px; color: var(--text-muted);
-      line-height: 1.7; margin-bottom: 6px;
-    }
-    .divider {
-      width: 48px; height: 3px; background: var(--amber);
-      margin: 24px auto; border-radius: 2px;
-    }
-    .email {
-      display: inline-block; margin-top: 16px;
-      font-size: 14px; font-weight: 500; color: var(--navy);
-      text-decoration: none; border-bottom: 2px solid transparent;
-      transition: border-color 0.25s ease;
-    }
-    .email:hover { border-color: var(--amber); }
-    @media (max-width: 480px) {
-      .card { padding: 40px 24px; }
-      h1 { font-size: 22px; }
-    }
-  </style>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="robots" content="noindex, nofollow, noarchive">
+<meta name="theme-color" content="#4a0809">
+<title>Work in Progress &mdash; DECL</title>
+<!--
+  Served with HTTP 503 by the private preview gate in .htaccess.
+
+  Deliberately self-contained: no external font, stylesheet or script. This is
+  the page every visitor outside the allowlist sees, so it must render even if
+  a CDN is blocked, slow or offline. The logo is /media/LogoDECL-mark.png, a
+  transparent circular render derived from media/LogoDECL.png by
+  tools/make-logo-assets.ps1.
+  (maroon #53090a, champagne gold #e8cd8b).
+-->
+<style>
+  *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+  :root {
+    --maroon-900: #4a0809;
+    --maroon-700: #53090a;
+    --maroon-600: #7a151b;
+    --gold-300: #e8cd8b;
+    --gold-500: #c8a45a;
+    --navy: #1a3a5c;
+    --text: #111827;
+    --text-muted: #4b5563;
+    --border: #e5e7eb;
+    --bg: #f6f7f9;
+    --white: #ffffff;
+  }
+
+  html { -webkit-text-size-adjust: 100%; }
+
+  body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 32px 20px;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto,
+                 "Helvetica Neue", Arial, "Noto Sans", sans-serif;
+    color: var(--text);
+    background-color: var(--bg);
+    background-image:
+      radial-gradient(1100px 520px at 50% -12%, rgba(83, 9, 10, 0.07), transparent 60%),
+      radial-gradient(760px 420px at 50% 112%, rgba(26, 58, 92, 0.06), transparent 62%);
+    -webkit-font-smoothing: antialiased;
+    -moz-osx-font-smoothing: grayscale;
+  }
+
+  .wrap { width: 100%; max-width: 560px; }
+
+  .card {
+    background: var(--white);
+    border: 1px solid var(--border);
+    border-radius: 16px;
+    box-shadow: 0 18px 48px rgba(26, 58, 92, 0.10);
+    padding: 44px 40px 36px;
+    text-align: center;
+  }
+
+  /* ---- brand lockup ---- */
+
+  /* The mark is already a transparent circle with the outer lettering intact,
+     so it is presented on the white card directly. A clipping plate would cut
+     the "DEVELOPEX ENGINEERING & CONSTRUCTION" ring off at the edges. */
+  .logo {
+    display: block;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 18px;
+    object-fit: contain;
+  }
+
+  /* If the image cannot be fetched, fall back to a wordmark rather than a
+     broken-image icon. */
+  .logo-fallback {
+    display: none;
+    width: 150px;
+    height: 150px;
+    margin: 0 auto 18px;
+    border-radius: 50%;
+    border: 2px solid var(--gold-300);
+    box-shadow: 0 8px 24px rgba(83, 9, 10, 0.12);
+    align-items: center;
+    justify-content: center;
+  }
+
+  .logo-fallback::after {
+    content: "DECL";
+    font-size: 34px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    color: var(--maroon-700);
+  }
+
+  .brand-fallback .logo { display: none; }
+  .brand-fallback .logo-fallback { display: flex; }
+
+  .legal {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--maroon-600);
+  }
+
+  .tagline {
+    margin-top: 5px;
+    font-size: 12px;
+    font-style: italic;
+    color: var(--text-muted);
+  }
+
+  .rule {
+    display: block;
+    width: 54px;
+    height: 3px;
+    margin: 22px auto 24px;
+    border-radius: 2px;
+    background: linear-gradient(90deg, var(--gold-500), var(--maroon-600));
+  }
+
+  /* ---- headline ---- */
+
+  h1 {
+    font-size: 30px;
+    font-weight: 800;
+    letter-spacing: -0.4px;
+    line-height: 1.18;
+    color: var(--navy);
+  }
+
+  .lead {
+    margin-top: 12px;
+    font-size: 15px;
+    line-height: 1.65;
+    color: var(--text-muted);
+  }
+
+  /* ---- indeterminate progress ---- */
+
+  .progress {
+    position: relative;
+    height: 5px;
+    margin: 28px 0 0;
+    border-radius: 999px;
+    background: #eceef1;
+    overflow: hidden;
+  }
+
+  .progress .bar {
+    position: absolute;
+    top: 0;
+    left: 0;
+    height: 100%;
+    width: 42%;
+    border-radius: 999px;
+    background: linear-gradient(90deg, var(--maroon-700), var(--gold-500));
+    animation: sweep 1.5s cubic-bezier(0.65, 0, 0.35, 1) infinite;
+  }
+
+  @keyframes sweep {
+    0%   { transform: translateX(-100%); }
+    100% { transform: translateX(340%); }
+  }
+
+  .status {
+    margin-top: 14px;
+    font-size: 13px;
+    font-weight: 600;
+    color: var(--maroon-600);
+  }
+
+  /* ---- contact fallback ---- */
+
+  .divider {
+    height: 1px;
+    margin: 30px 0 22px;
+    background: var(--border);
+  }
+
+  .contact-title {
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: 1.3px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .contact-row {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 14px;
+    padding: 11px 16px;
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    text-decoration: none;
+    background: var(--white);
+    transition: border-color 0.18s ease, background-color 0.18s ease;
+  }
+
+  .contact-row + .contact-row { margin-top: 10px; }
+
+  .contact-row:hover,
+  .contact-row:focus-visible {
+    border-color: var(--maroon-600);
+    background: #fdf7f7;
+  }
+
+  .contact-row:focus-visible {
+    outline: 2px solid var(--maroon-600);
+    outline-offset: 2px;
+  }
+
+  .contact-row .dot { color: var(--gold-500); font-size: 17px; line-height: 1; }
+
+  /* Two numbers are shown, so each row is labelled rather than relying on the
+     icon alone to say which is which. */
+  .contact-text {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    line-height: 1.35;
+  }
+
+  .contact-label {
+    font-size: 10px;
+    font-weight: 700;
+    letter-spacing: 0.9px;
+    text-transform: uppercase;
+    color: var(--text-muted);
+  }
+
+  .contact-value {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--navy);
+  }
+
+  /* ---- footer ---- */
+
+  footer {
+    margin-top: 22px;
+    text-align: center;
+    font-size: 12px;
+    line-height: 1.7;
+    color: var(--text-muted);
+  }
+
+  footer .site { color: var(--maroon-600); font-weight: 600; }
+
+  /* ---- responsive ---- */
+
+  @media (max-width: 480px) {
+    body { padding: 20px 14px; }
+    .card { padding: 32px 22px 28px; border-radius: 14px; }
+    .logo, .logo-fallback { width: 118px; height: 118px; margin-bottom: 14px; }
+    h1 { font-size: 24px; }
+    .lead { font-size: 14px; }
+    .contact-row { padding: 10px 12px; }
+    .contact-value { font-size: 13px; }
+    .contact-label { font-size: 9px; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .progress .bar { animation: none; width: 100%; opacity: 0.55; }
+    .contact-row { transition: none; }
+  }
+</style>
 </head>
 <body>
-  <div class="card">
-    <img class="logo" src="/media/LogoDECL.png" alt="DECL Logo" onerror="this.style.display='none'">
-    <div class="icon">
-      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/></svg>
-    </div>
-    <h1>Under Maintenance</h1>
-    <p>We are performing scheduled maintenance to improve your experience.</p>
-    <p>We'll be back shortly. Thank you for your patience.</p>
-    <div class="divider"></div>
-    <p style="font-size:13px">For urgent inquiries, reach us at</p>
-    <a class="email" href="mailto:info@decl.com.pk">info@decl.com.pk</a>
+  <div class="wrap">
+    <main class="card">
+      <div class="brand">
+        <img class="logo" src="/media/LogoDECL-mark.png" width="150" height="150"
+             alt="DECL &mdash; Developex Engineering &amp; Construction (Pvt) Ltd"
+             onerror="var b=document.querySelector('.brand');if(b){b.className='brand brand-fallback';}">
+        <div class="logo-fallback"></div>
+      </div>
+
+      <p class="legal">Developex Engineering &amp; Construction (Pvt) Ltd</p>
+      <p class="tagline">Building a better future</p>
+
+      <span class="rule"></span>
+
+      <h1>Work in Progress</h1>
+      <p class="lead">
+        We are rebuilding the DECL website. The new experience is being
+        designed, built and tested right now &mdash; and we want it right
+        before you see it.
+      </p>
+
+      <div class="progress" aria-hidden="true"><span class="bar"></span></div>
+      <p class="status">We&rsquo;ll be back online shortly.</p>
+
+      <div class="divider"></div>
+
+      <p class="contact-title">For urgent enquiries</p>
+      <a class="contact-row"
+         href="https://wa.me/923377486486?text=Hello%20DECL%20-%20I%20saw%20your%20website%20is%20under%20maintenance"
+         target="_blank" rel="noopener">
+        <span class="dot" aria-hidden="true">&#9742;</span>
+        <span class="contact-text">
+          <span class="contact-label">Mobile / WhatsApp</span>
+          <span class="contact-value">+92 337 7486486</span>
+        </span>
+      </a>
+      <a class="contact-row" href="tel:+924237180101">
+        <span class="dot" aria-hidden="true">&#9742;</span>
+        <span class="contact-text">
+          <span class="contact-label">Telephone</span>
+          <span class="contact-value">+92 42 37180101</span>
+        </span>
+      </a>
+      <a class="contact-row" href="mailto:declpk@gmail.com">
+        <span class="dot" aria-hidden="true">&#9993;</span>
+        <span class="contact-text">
+          <span class="contact-label">Email</span>
+          <span class="contact-value">declpk@gmail.com</span>
+        </span>
+      </a>
+    </main>
+
+    <footer>
+      &copy; <span id="year">2026</span> Developex Engineering &amp; Construction (Pvt) Ltd<br>
+      <span class="site">www.decl.com.pk</span> &nbsp;&middot;&nbsp; Lahore, Pakistan
+    </footer>
   </div>
+
+  <script>
+    // Inline and dependency-free on purpose: keeps the copyright year current
+    // without an external request on the one page that must always render.
+    document.getElementById('year').textContent = new Date().getFullYear();
+  </script>
 </body>
 </html>

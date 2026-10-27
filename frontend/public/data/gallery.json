@@ -1,0 +1,1822 @@
+[
+  {
+    "id": 1,
+    "thumb_webp": "/assets/photos/thumb/DECL-01-polished-marble-tile-flooring.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-01-polished-marble-tile-flooring.jpg",
+    "full_webp": "/assets/photos/full/DECL-01-polished-marble-tile-flooring.webp",
+    "full_jpg": "/assets/photos/full/DECL-01-polished-marble-tile-flooring.jpg",
+    "caption": "Polished marble and tile flooring finish",
+    "alt": "Polished marble and tile flooring finish by DECL",
+    "services": [
+      "10-architectural",
+      "13-material-supply"
+    ],
+    "full_size": [
+      1094,
+      804
+    ]
+  },
+  {
+    "id": 2,
+    "thumb_webp": "/assets/photos/thumb/DECL-02-marble-staircase.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-02-marble-staircase.jpg",
+    "full_webp": "/assets/photos/full/DECL-02-marble-staircase.webp",
+    "full_jpg": "/assets/photos/full/DECL-02-marble-staircase.jpg",
+    "caption": "Polished marble staircase",
+    "alt": "Polished marble staircase by DECL",
+    "services": [
+      "10-architectural",
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1552
+    ]
+  },
+  {
+    "id": 3,
+    "thumb_webp": "/assets/photos/thumb/DECL-03-bathroom-tile-fitout.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-03-bathroom-tile-fitout.jpg",
+    "full_webp": "/assets/photos/full/DECL-03-bathroom-tile-fitout.webp",
+    "full_jpg": "/assets/photos/full/DECL-03-bathroom-tile-fitout.jpg",
+    "caption": "Bathroom fit-out with wall tiles and vanity",
+    "alt": "Bathroom fit-out with wall tiles and vanity by DECL",
+    "services": [
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      1164
+    ]
+  },
+  {
+    "id": 4,
+    "thumb_webp": "/assets/photos/thumb/DECL-04-bathroom-wall-tiling.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-04-bathroom-wall-tiling.jpg",
+    "full_webp": "/assets/photos/full/DECL-04-bathroom-wall-tiling.webp",
+    "full_jpg": "/assets/photos/full/DECL-04-bathroom-wall-tiling.jpg",
+    "caption": "Bathroom wall and floor tiling",
+    "alt": "Bathroom wall and floor tiling by DECL",
+    "services": [
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      1144
+    ]
+  },
+  {
+    "id": 5,
+    "thumb_webp": "/assets/photos/thumb/DECL-05-ceiling-lighting-fans.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-05-ceiling-lighting-fans.jpg",
+    "full_webp": "/assets/photos/full/DECL-05-ceiling-lighting-fans.webp",
+    "full_jpg": "/assets/photos/full/DECL-05-ceiling-lighting-fans.jpg",
+    "caption": "Ceiling fans and chandelier installation",
+    "alt": "Ceiling fans and chandelier installation by DECL",
+    "services": [
+      "05-electrical"
+    ],
+    "full_size": [
+      1600,
+      1454
+    ]
+  },
+  {
+    "id": 6,
+    "thumb_webp": "/assets/photos/thumb/DECL-06-brick-masonry-superstructure.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-06-brick-masonry-superstructure.jpg",
+    "full_webp": "/assets/photos/full/DECL-06-brick-masonry-superstructure.webp",
+    "full_jpg": "/assets/photos/full/DECL-06-brick-masonry-superstructure.jpg",
+    "caption": "Brick masonry superstructure under construction",
+    "alt": "Brick masonry superstructure under construction by DECL",
+    "services": [
+      "12-construction-management",
+      "03-structural"
+    ],
+    "full_size": [
+      964,
+      930
+    ]
+  },
+  {
+    "id": 7,
+    "thumb_webp": "/assets/photos/thumb/DECL-07-green-wall-tile-detail.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-07-green-wall-tile-detail.jpg",
+    "full_webp": "/assets/photos/full/DECL-07-green-wall-tile-detail.webp",
+    "full_jpg": "/assets/photos/full/DECL-07-green-wall-tile-detail.jpg",
+    "caption": "Glazed wall tile with border detail",
+    "alt": "Glazed wall tile with border detail by DECL",
+    "services": [
+      "13-material-supply",
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      1245
+    ]
+  },
+  {
+    "id": 8,
+    "thumb_webp": "/assets/photos/thumb/DECL-08-foundation-footings-layout.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-08-foundation-footings-layout.jpg",
+    "full_webp": "/assets/photos/full/DECL-08-foundation-footings-layout.webp",
+    "full_jpg": "/assets/photos/full/DECL-08-foundation-footings-layout.jpg",
+    "caption": "Foundation footings with reinforcement laid out",
+    "alt": "Foundation footings with reinforcement laid out by DECL",
+    "services": [
+      "03-structural",
+      "12-construction-management"
+    ],
+    "full_size": [
+      960,
+      887
+    ]
+  },
+  {
+    "id": 10,
+    "thumb_webp": "/assets/photos/thumb/DECL-10-brick-boundary-wall.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-10-brick-boundary-wall.jpg",
+    "full_webp": "/assets/photos/full/DECL-10-brick-boundary-wall.webp",
+    "full_jpg": "/assets/photos/full/DECL-10-brick-boundary-wall.jpg",
+    "caption": "Mason building a brick wall",
+    "alt": "Mason building a brick wall by DECL",
+    "services": [
+      "12-construction-management",
+      "17-training-and-internships"
+    ],
+    "full_size": [
+      1568,
+      1164
+    ]
+  },
+  {
+    "id": 11,
+    "thumb_webp": "/assets/photos/thumb/DECL-11-excavated-foundation-trench.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-11-excavated-foundation-trench.jpg",
+    "full_webp": "/assets/photos/full/DECL-11-excavated-foundation-trench.webp",
+    "full_jpg": "/assets/photos/full/DECL-11-excavated-foundation-trench.jpg",
+    "caption": "Excavated foundation trench with exposed soil profile",
+    "alt": "Excavated foundation trench with exposed soil profile by DECL",
+    "services": [
+      "02-geotechnical"
+    ],
+    "full_size": [
+      1094,
+      819
+    ]
+  },
+  {
+    "id": 12,
+    "thumb_webp": "/assets/photos/thumb/DECL-12-soil-profile-trench.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-12-soil-profile-trench.jpg",
+    "full_webp": "/assets/photos/full/DECL-12-soil-profile-trench.webp",
+    "full_jpg": "/assets/photos/full/DECL-12-soil-profile-trench.jpg",
+    "caption": "Trench excavation showing soil layers",
+    "alt": "Trench excavation showing soil layers by DECL",
+    "services": [
+      "02-geotechnical"
+    ],
+    "full_size": [
+      1094,
+      819
+    ]
+  },
+  {
+    "id": 13,
+    "thumb_webp": "/assets/photos/thumb/DECL-13-road-roller-compaction.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-13-road-roller-compaction.jpg",
+    "full_webp": "/assets/photos/full/DECL-13-road-roller-compaction.webp",
+    "full_jpg": "/assets/photos/full/DECL-13-road-roller-compaction.jpg",
+    "caption": "Road roller compacting the road base",
+    "alt": "Road roller compacting the road base by DECL",
+    "services": [
+      "15-area-land-development",
+      "16-engineering-tools-mechanics"
+    ],
+    "full_size": [
+      1560,
+      1176
+    ]
+  },
+  {
+    "id": 14,
+    "thumb_webp": "/assets/photos/thumb/DECL-14-concrete-park-path.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-14-concrete-park-path.jpg",
+    "full_webp": "/assets/photos/full/DECL-14-concrete-park-path.webp",
+    "full_jpg": "/assets/photos/full/DECL-14-concrete-park-path.jpg",
+    "caption": "Concrete walkway through a landscaped park",
+    "alt": "Concrete walkway through a landscaped park by DECL",
+    "services": [
+      "09-environmental",
+      "15-area-land-development"
+    ],
+    "full_size": [
+      1600,
+      1248
+    ]
+  },
+  {
+    "id": 15,
+    "thumb_webp": "/assets/photos/thumb/DECL-15-excavator-earthwork.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-15-excavator-earthwork.jpg",
+    "full_webp": "/assets/photos/full/DECL-15-excavator-earthwork.webp",
+    "full_jpg": "/assets/photos/full/DECL-15-excavator-earthwork.jpg",
+    "caption": "Excavator and loader doing earthwork",
+    "alt": "Excavator and loader doing earthwork by DECL",
+    "services": [
+      "15-area-land-development"
+    ],
+    "full_size": [
+      1572,
+      1176
+    ]
+  },
+  {
+    "id": 16,
+    "thumb_webp": "/assets/photos/thumb/DECL-16-elevated-water-tank-structure.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-16-elevated-water-tank-structure.jpg",
+    "full_webp": "/assets/photos/full/DECL-16-elevated-water-tank-structure.webp",
+    "full_jpg": "/assets/photos/full/DECL-16-elevated-water-tank-structure.jpg",
+    "caption": "RCC elevated water tank staging",
+    "alt": "RCC elevated water tank staging by DECL",
+    "services": [
+      "03-structural",
+      "08-water-resources"
+    ],
+    "full_size": [
+      1316,
+      988
+    ]
+  },
+  {
+    "id": 17,
+    "thumb_webp": "/assets/photos/thumb/DECL-17-rcc-framed-building.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-17-rcc-framed-building.jpg",
+    "full_webp": "/assets/photos/full/DECL-17-rcc-framed-building.webp",
+    "full_jpg": "/assets/photos/full/DECL-17-rcc-framed-building.jpg",
+    "caption": "RCC framed building shell",
+    "alt": "RCC framed building shell by DECL",
+    "services": [
+      "03-structural"
+    ],
+    "full_size": [
+      1492,
+      1076
+    ]
+  },
+  {
+    "id": 19,
+    "thumb_webp": "/assets/photos/thumb/DECL-19-aluminium-profiles-fabrication.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-19-aluminium-profiles-fabrication.jpg",
+    "full_webp": "/assets/photos/full/DECL-19-aluminium-profiles-fabrication.webp",
+    "full_jpg": "/assets/photos/full/DECL-19-aluminium-profiles-fabrication.jpg",
+    "caption": "Aluminium profiles for doors, windows and railings",
+    "alt": "Aluminium profiles for doors, windows and railings by DECL",
+    "services": [
+      "13-material-supply",
+      "16-engineering-tools-mechanics",
+      "04-mechanical"
+    ],
+    "full_size": [
+      1600,
+      1120
+    ]
+  },
+  {
+    "id": 20,
+    "thumb_webp": "/assets/photos/thumb/DECL-20-foundation-brickwork.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-20-foundation-brickwork.jpg",
+    "full_webp": "/assets/photos/full/DECL-20-foundation-brickwork.webp",
+    "full_jpg": "/assets/photos/full/DECL-20-foundation-brickwork.jpg",
+    "caption": "Masons laying foundation brickwork",
+    "alt": "Masons laying foundation brickwork by DECL",
+    "services": [
+      "12-construction-management",
+      "17-training-and-internships"
+    ],
+    "full_size": [
+      1532,
+      1124
+    ]
+  },
+  {
+    "id": 21,
+    "thumb_webp": "/assets/photos/thumb/DECL-21-site-columns-masonry.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-21-site-columns-masonry.jpg",
+    "full_webp": "/assets/photos/full/DECL-21-site-columns-masonry.webp",
+    "full_jpg": "/assets/photos/full/DECL-21-site-columns-masonry.jpg",
+    "caption": "Site with RCC columns and brick walls",
+    "alt": "Site with RCC columns and brick walls by DECL",
+    "services": [
+      "12-construction-management"
+    ],
+    "full_size": [
+      1600,
+      730
+    ]
+  },
+  {
+    "id": 22,
+    "thumb_webp": "/assets/photos/thumb/DECL-22-brick-masonry-structure.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-22-brick-masonry-structure.jpg",
+    "full_webp": "/assets/photos/full/DECL-22-brick-masonry-structure.webp",
+    "full_jpg": "/assets/photos/full/DECL-22-brick-masonry-structure.jpg",
+    "caption": "Brick masonry structure with hoisting beam",
+    "alt": "Brick masonry structure with hoisting beam by DECL",
+    "services": [
+      "12-construction-management"
+    ],
+    "full_size": [
+      953,
+      653
+    ]
+  },
+  {
+    "id": 24,
+    "thumb_webp": "/assets/photos/thumb/DECL-24-excavator-loading-truck.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-24-excavator-loading-truck.jpg",
+    "full_webp": "/assets/photos/full/DECL-24-excavator-loading-truck.webp",
+    "full_jpg": "/assets/photos/full/DECL-24-excavator-loading-truck.jpg",
+    "caption": "Excavator loading a dump truck on site",
+    "alt": "Excavator loading a dump truck on site by DECL",
+    "services": [
+      "15-area-land-development",
+      "16-engineering-tools-mechanics"
+    ],
+    "full_size": [
+      1600,
+      1373
+    ]
+  },
+  {
+    "id": 25,
+    "thumb_webp": "/assets/photos/thumb/DECL-25-rebar-column-cage.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-25-rebar-column-cage.jpg",
+    "full_webp": "/assets/photos/full/DECL-25-rebar-column-cage.webp",
+    "full_jpg": "/assets/photos/full/DECL-25-rebar-column-cage.jpg",
+    "caption": "Reinforcement cage for an RCC column",
+    "alt": "Reinforcement cage for an RCC column by DECL",
+    "services": [
+      "03-structural"
+    ],
+    "full_size": [
+      823,
+      1600
+    ]
+  },
+  {
+    "id": 27,
+    "thumb_webp": "/assets/photos/thumb/DECL-27-anti-termite-treatment.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-27-anti-termite-treatment.jpg",
+    "full_webp": "/assets/photos/full/DECL-27-anti-termite-treatment.webp",
+    "full_jpg": "/assets/photos/full/DECL-27-anti-termite-treatment.jpg",
+    "caption": "Anti-termite chemical treatment in a foundation trench",
+    "alt": "Anti-termite chemical treatment in a foundation trench by DECL",
+    "services": [
+      "06-chemical"
+    ],
+    "full_size": [
+      1600,
+      1165
+    ]
+  },
+  {
+    "id": 28,
+    "thumb_webp": "/assets/photos/thumb/DECL-28-brick-foundation-walls.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-28-brick-foundation-walls.jpg",
+    "full_webp": "/assets/photos/full/DECL-28-brick-foundation-walls.webp",
+    "full_jpg": "/assets/photos/full/DECL-28-brick-foundation-walls.jpg",
+    "caption": "Brick foundation walls being built",
+    "alt": "Brick foundation walls being built by DECL",
+    "services": [
+      "12-construction-management"
+    ],
+    "full_size": [
+      720,
+      944
+    ]
+  },
+  {
+    "id": 30,
+    "thumb_webp": "/assets/photos/thumb/DECL-30-strip-trench-excavation.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-30-strip-trench-excavation.jpg",
+    "full_webp": "/assets/photos/full/DECL-30-strip-trench-excavation.webp",
+    "full_jpg": "/assets/photos/full/DECL-30-strip-trench-excavation.jpg",
+    "caption": "Strip trench excavation for footings",
+    "alt": "Strip trench excavation for footings by DECL",
+    "services": [
+      "02-geotechnical",
+      "15-area-land-development"
+    ],
+    "full_size": [
+      1600,
+      1001
+    ]
+  },
+  {
+    "id": 31,
+    "thumb_webp": "/assets/photos/stock/stock-01-project-management-project-manager-reviewing-construction-p-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-01-project-management-project-manager-reviewing-construction-p-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-01-project-management-project-manager-reviewing-construction-p-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-01-project-management-project-manager-reviewing-construction-p-1-full.jpg",
+    "caption": "Project manager reviewing site plans (illustrative)",
+    "alt": "Project manager reviewing site plans by Unknown (Pexels) via Pexels",
+    "services": [
+      "01-project-management"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "9405517",
+    "photographer": "Gerzon Piñata"
+  },
+  {
+    "id": 32,
+    "thumb_webp": "/assets/photos/stock/stock-01-project-management-project-manager-reviewing-construction-p-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-01-project-management-project-manager-reviewing-construction-p-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-01-project-management-project-manager-reviewing-construction-p-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-01-project-management-project-manager-reviewing-construction-p-2-full.jpg",
+    "caption": "Project manager reviewing site plans (illustrative)",
+    "alt": "Project manager reviewing site plans by IHSAN ADITYA via Pexels",
+    "services": [
+      "01-project-management"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "28196526",
+    "photographer": "IHSAN ADITYA"
+  },
+  {
+    "id": 33,
+    "thumb_webp": "/assets/photos/stock/stock-01-project-management-construction-schedule-gantt-chart-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-01-project-management-construction-schedule-gantt-chart-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-01-project-management-construction-schedule-gantt-chart-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-01-project-management-construction-schedule-gantt-chart-1-full.jpg",
+    "caption": "Construction project schedule on screen (illustrative)",
+    "alt": "Construction project schedule on screen by Unknown (Pexels) via Pexels",
+    "services": [
+      "01-project-management"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": "8062353",
+    "photographer": "Nataliya Vaitkevich"
+  },
+  {
+    "id": 34,
+    "thumb_webp": "/assets/photos/stock/stock-01-project-management-construction-schedule-gantt-chart-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-01-project-management-construction-schedule-gantt-chart-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-01-project-management-construction-schedule-gantt-chart-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-01-project-management-construction-schedule-gantt-chart-2-full.jpg",
+    "caption": "Construction project schedule on screen (illustrative)",
+    "alt": "Construction project schedule on screen by Unknown (Pexels) via Pexels",
+    "services": [
+      "01-project-management"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "372787",
+    "photographer": "Pixabay"
+  },
+  {
+    "id": 35,
+    "thumb_webp": "/assets/photos/stock/stock-04-mechanical-mechanical-engineering-machinery-parts-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-04-mechanical-mechanical-engineering-machinery-parts-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-04-mechanical-mechanical-engineering-machinery-parts-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-04-mechanical-mechanical-engineering-machinery-parts-1-full.jpg",
+    "caption": "Mechanical engineering machinery parts (illustrative)",
+    "alt": "Mechanical engineering machinery parts by Unknown (Pexels) via Pexels",
+    "services": [
+      "04-mechanical"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": "239419",
+    "photographer": "Markus Spiske"
+  },
+  {
+    "id": 36,
+    "thumb_webp": "/assets/photos/stock/stock-04-mechanical-mechanical-engineering-machinery-parts-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-04-mechanical-mechanical-engineering-machinery-parts-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-04-mechanical-mechanical-engineering-machinery-parts-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-04-mechanical-mechanical-engineering-machinery-parts-2-full.jpg",
+    "caption": "Mechanical engineering machinery parts (illustrative)",
+    "alt": "Mechanical engineering machinery parts by Chiglintsev Maksim via Pexels",
+    "services": [
+      "04-mechanical"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "18540320",
+    "photographer": "Chiglintsev Maksim"
+  },
+  {
+    "id": 37,
+    "thumb_webp": "/assets/photos/stock/stock-06-chemical-waterproofing-membrane-construction-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-06-chemical-waterproofing-membrane-construction-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-06-chemical-waterproofing-membrane-construction-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-06-chemical-waterproofing-membrane-construction-1-full.jpg",
+    "caption": "Waterproofing membrane being applied (illustrative)",
+    "alt": "Waterproofing membrane being applied by Unknown (Pexels) via Pexels",
+    "services": [
+      "06-chemical"
+    ],
+    "full_size": [
+      1600,
+      2844
+    ],
+    "source": "pexels",
+    "pexels_id": "39238314",
+    "photographer": "Bulat843 🌙"
+  },
+  {
+    "id": 38,
+    "thumb_webp": "/assets/photos/stock/stock-06-chemical-waterproofing-membrane-construction-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-06-chemical-waterproofing-membrane-construction-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-06-chemical-waterproofing-membrane-construction-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-06-chemical-waterproofing-membrane-construction-2-full.jpg",
+    "caption": "Waterproofing membrane being applied (illustrative)",
+    "alt": "Waterproofing membrane being applied by Unknown (Pexels) via Pexels",
+    "services": [
+      "06-chemical"
+    ],
+    "full_size": [
+      1600,
+      2845
+    ],
+    "source": "pexels",
+    "pexels_id": "36884223",
+    "photographer": "Bulat843 🌙"
+  },
+  {
+    "id": 39,
+    "thumb_webp": "/assets/photos/stock/stock-08-water-resources-reservoir-dam-water-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-08-water-resources-reservoir-dam-water-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-08-water-resources-reservoir-dam-water-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-08-water-resources-reservoir-dam-water-1-full.jpg",
+    "caption": "Reservoir and dam holding water (illustrative)",
+    "alt": "Reservoir and dam holding water by Unknown (Pexels) via Pexels",
+    "services": [
+      "08-water-resources"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": "13543724",
+    "photographer": "Vadym Alyekseyenko"
+  },
+  {
+    "id": 40,
+    "thumb_webp": "/assets/photos/stock/stock-08-water-resources-reservoir-dam-water-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-08-water-resources-reservoir-dam-water-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-08-water-resources-reservoir-dam-water-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-08-water-resources-reservoir-dam-water-2-full.jpg",
+    "caption": "Reservoir and dam holding water (illustrative)",
+    "alt": "Reservoir and dam holding water by Unknown (Pexels) via Pexels",
+    "services": [
+      "08-water-resources"
+    ],
+    "full_size": [
+      1600,
+      2405
+    ],
+    "source": "pexels",
+    "pexels_id": "38714300",
+    "photographer": "Christian Palau"
+  },
+  {
+    "id": 41,
+    "thumb_webp": "/assets/photos/stock/stock-08-water-resources-drainage-channel-construction-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-08-water-resources-drainage-channel-construction-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-08-water-resources-drainage-channel-construction-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-08-water-resources-drainage-channel-construction-1-full.jpg",
+    "caption": "Drainage channel under construction (illustrative)",
+    "alt": "Drainage channel under construction by Unknown (Pexels) via Pexels",
+    "services": [
+      "08-water-resources"
+    ],
+    "full_size": [
+      1600,
+      1190
+    ],
+    "source": "pexels",
+    "pexels_id": "32257223",
+    "photographer": "女子 正真"
+  },
+  {
+    "id": 42,
+    "thumb_webp": "/assets/photos/stock/stock-08-water-resources-drainage-channel-construction-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-08-water-resources-drainage-channel-construction-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-08-water-resources-drainage-channel-construction-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-08-water-resources-drainage-channel-construction-2-full.jpg",
+    "caption": "Drainage channel under construction (illustrative)",
+    "alt": "Drainage channel under construction by OX ZANTE via Pexels",
+    "services": [
+      "08-water-resources"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "6240578",
+    "photographer": "OX ZANTE"
+  },
+  {
+    "id": 43,
+    "thumb_webp": "/assets/photos/stock/stock-09-environmental-landscape-garden-lawn-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-09-environmental-landscape-garden-lawn-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-09-environmental-landscape-garden-lawn-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-09-environmental-landscape-garden-lawn-1-full.jpg",
+    "caption": "Landscaped garden with green lawn (illustrative)",
+    "alt": "Landscaped garden with green lawn by Unknown (Pexels) via Pexels",
+    "services": [
+      "09-environmental"
+    ],
+    "full_size": [
+      1600,
+      3578
+    ],
+    "source": "pexels",
+    "pexels_id": "23408532",
+    "photographer": "Hand$ome BØY"
+  },
+  {
+    "id": 44,
+    "thumb_webp": "/assets/photos/stock/stock-09-environmental-landscape-garden-lawn-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-09-environmental-landscape-garden-lawn-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-09-environmental-landscape-garden-lawn-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-09-environmental-landscape-garden-lawn-2-full.jpg",
+    "caption": "Landscaped garden with green lawn (illustrative)",
+    "alt": "Landscaped garden with green lawn by Unknown (Pexels) via Pexels",
+    "services": [
+      "09-environmental"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "17782978",
+    "photographer": "Veronika Bykovich"
+  },
+  {
+    "id": 45,
+    "thumb_webp": "/assets/photos/stock/stock-09-environmental-rockery-garden-design-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-09-environmental-rockery-garden-design-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-09-environmental-rockery-garden-design-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-09-environmental-rockery-garden-design-1-full.jpg",
+    "caption": "Rockery garden with ornamental plants (illustrative)",
+    "alt": "Rockery garden with ornamental plants by Unknown (Pexels) via Pexels",
+    "services": [
+      "09-environmental"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "8189102",
+    "photographer": "ROMAN ODINTSOV"
+  },
+  {
+    "id": 46,
+    "thumb_webp": "/assets/photos/stock/stock-09-environmental-rockery-garden-design-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-09-environmental-rockery-garden-design-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-09-environmental-rockery-garden-design-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-09-environmental-rockery-garden-design-2-full.jpg",
+    "caption": "Rockery garden with ornamental plants (illustrative)",
+    "alt": "Rockery garden with ornamental plants by Unknown (Pexels) via Pexels",
+    "services": [
+      "09-environmental"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "23070382",
+    "photographer": "Emre Simsek"
+  },
+  {
+    "id": 47,
+    "thumb_webp": "/assets/photos/stock/stock-09-environmental-fountain-garden-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-09-environmental-fountain-garden-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-09-environmental-fountain-garden-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-09-environmental-fountain-garden-1-full.jpg",
+    "caption": "Decorative fountain in a garden setting (illustrative)",
+    "alt": "Decorative fountain in a garden setting by Unknown (Pexels) via Pexels",
+    "services": [
+      "09-environmental"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": "11651964",
+    "photographer": "Justin Wolfert"
+  },
+  {
+    "id": 48,
+    "thumb_webp": "/assets/photos/stock/stock-09-environmental-fountain-garden-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-09-environmental-fountain-garden-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-09-environmental-fountain-garden-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-09-environmental-fountain-garden-2-full.jpg",
+    "caption": "Decorative fountain in a garden setting (illustrative)",
+    "alt": "Decorative fountain in a garden setting by BORIS HAMER via Pexels",
+    "services": [
+      "09-environmental"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "33130942",
+    "photographer": "BORIS HAMER"
+  },
+  {
+    "id": 49,
+    "thumb_webp": "/assets/photos/stock/stock-09-environmental-solid-waste-management-recycling-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-09-environmental-solid-waste-management-recycling-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-09-environmental-solid-waste-management-recycling-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-09-environmental-solid-waste-management-recycling-1-full.jpg",
+    "caption": "Solid waste management and recycling (illustrative)",
+    "alt": "Solid waste management and recycling by Unknown (Pexels) via Pexels",
+    "services": [
+      "09-environmental"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": "6591167",
+    "photographer": "cottonbro studio"
+  },
+  {
+    "id": 50,
+    "thumb_webp": "/assets/photos/stock/stock-09-environmental-solid-waste-management-recycling-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-09-environmental-solid-waste-management-recycling-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-09-environmental-solid-waste-management-recycling-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-09-environmental-solid-waste-management-recycling-2-full.jpg",
+    "caption": "Solid waste management and recycling (illustrative)",
+    "alt": "Solid waste management and recycling by Unknown (Pexels) via Pexels",
+    "services": [
+      "09-environmental"
+    ],
+    "full_size": [
+      1600,
+      2845
+    ],
+    "source": "pexels",
+    "pexels_id": "6990241",
+    "photographer": "Artem Podrez"
+  },
+  {
+    "id": 51,
+    "thumb_webp": "/assets/photos/stock/stock-10-architectural-office-furniture-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-10-architectural-office-furniture-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-10-architectural-office-furniture-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-10-architectural-office-furniture-1-full.jpg",
+    "caption": "Office furniture and workspace setup (illustrative)",
+    "alt": "Office furniture and workspace setup by Unknown (Pexels) via Pexels",
+    "services": [
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": "9300768",
+    "photographer": "Mikhail Nilov"
+  },
+  {
+    "id": 52,
+    "thumb_webp": "/assets/photos/stock/stock-10-architectural-office-furniture-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-10-architectural-office-furniture-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-10-architectural-office-furniture-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-10-architectural-office-furniture-2-full.jpg",
+    "caption": "Office furniture and workspace setup (illustrative)",
+    "alt": "Office furniture and workspace setup by MAXArtbovich via Pexels",
+    "services": [
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      1082
+    ],
+    "source": "pexels",
+    "pexels_id": "6580377",
+    "photographer": "MAXArtbovich"
+  },
+  {
+    "id": 53,
+    "thumb_webp": "/assets/photos/stock/stock-10-architectural-home-furniture-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-10-architectural-home-furniture-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-10-architectural-home-furniture-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-10-architectural-home-furniture-1-full.jpg",
+    "caption": "Home furniture arrangement in living space (illustrative)",
+    "alt": "Home furniture arrangement in living space by Unknown (Pexels) via Pexels",
+    "services": [
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      1074
+    ],
+    "source": "pexels",
+    "pexels_id": "1648776",
+    "photographer": "Vika Glitter"
+  },
+  {
+    "id": 54,
+    "thumb_webp": "/assets/photos/stock/stock-10-architectural-home-furniture-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-10-architectural-home-furniture-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-10-architectural-home-furniture-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-10-architectural-home-furniture-2-full.jpg",
+    "caption": "Home furniture arrangement in living space (illustrative)",
+    "alt": "Home furniture arrangement in living space by Unknown (Pexels) via Pexels",
+    "services": [
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      1082
+    ],
+    "source": "pexels",
+    "pexels_id": "6580377",
+    "photographer": "MAXArtbovich"
+  },
+  {
+    "id": 55,
+    "thumb_webp": "/assets/photos/stock/stock-11-engineering-management-engineering-team-meeting-plans-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-11-engineering-management-engineering-team-meeting-plans-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-11-engineering-management-engineering-team-meeting-plans-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-11-engineering-management-engineering-team-meeting-plans-1-full.jpg",
+    "caption": "Engineering team reviewing project plans (illustrative)",
+    "alt": "Engineering team reviewing project plans by FaustFoto via Pexels",
+    "services": [
+      "11-engineering-management"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "6285147",
+    "photographer": "FaustFoto"
+  },
+  {
+    "id": 56,
+    "thumb_webp": "/assets/photos/stock/stock-11-engineering-management-engineering-team-meeting-plans-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-11-engineering-management-engineering-team-meeting-plans-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-11-engineering-management-engineering-team-meeting-plans-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-11-engineering-management-engineering-team-meeting-plans-2-full.jpg",
+    "caption": "Engineering team reviewing project plans (illustrative)",
+    "alt": "Engineering team reviewing project plans by Unknown (Pexels) via Pexels",
+    "services": [
+      "11-engineering-management"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": "12903168",
+    "photographer": "Mizuno K"
+  },
+  {
+    "id": 57,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-kerb-stones-paving-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-kerb-stones-paving-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-kerb-stones-paving-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-kerb-stones-paving-1-full.jpg",
+    "caption": "Kerb stones for road paving (illustrative)",
+    "alt": "Kerb stones for road paving by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": "36779943",
+    "photographer": "Sergej *****"
+  },
+  {
+    "id": 58,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-aluminium-windows-doors-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-aluminium-windows-doors-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-aluminium-windows-doors-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-aluminium-windows-doors-1-full.jpg",
+    "caption": "Aluminium windows and doors (illustrative)",
+    "alt": "Aluminium windows and doors by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "9729601",
+    "photographer": "Francesca Cinel"
+  },
+  {
+    "id": 59,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-aluminium-windows-doors-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-aluminium-windows-doors-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-aluminium-windows-doors-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-aluminium-windows-doors-2-full.jpg",
+    "caption": "Aluminium windows and doors (illustrative)",
+    "alt": "Aluminium windows and doors by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1069
+    ],
+    "source": "pexels",
+    "pexels_id": "17041922",
+    "photographer": "Erik Mclean"
+  },
+  {
+    "id": 60,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-metal-railing-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-metal-railing-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-metal-railing-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-metal-railing-1-full.jpg",
+    "caption": "Metal railing for stairs and balconies (illustrative)",
+    "alt": "Metal railing for stairs and balconies by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "9092285",
+    "photographer": "Jan van der Wolf"
+  },
+  {
+    "id": 61,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-metal-railing-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-metal-railing-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-metal-railing-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-metal-railing-2-full.jpg",
+    "caption": "Metal railing for stairs and balconies (illustrative)",
+    "alt": "Metal railing for stairs and balconies by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1065
+    ],
+    "source": "pexels",
+    "pexels_id": "35382732",
+    "photographer": "Diana ✨"
+  },
+  {
+    "id": 62,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-electrical-cables-switches-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-electrical-cables-switches-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-electrical-cables-switches-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-electrical-cables-switches-1-full.jpg",
+    "caption": "Electrical cables and switch boards (illustrative)",
+    "alt": "Electrical cables and switch boards by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": "12380719",
+    "photographer": "Swastik Arora"
+  },
+  {
+    "id": 63,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-electrical-cables-switches-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-electrical-cables-switches-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-electrical-cables-switches-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-electrical-cables-switches-2-full.jpg",
+    "caption": "Electrical cables and switch boards (illustrative)",
+    "alt": "Electrical cables and switch boards by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "5658532",
+    "photographer": "cottonbro studio"
+  },
+  {
+    "id": 64,
+    "thumb_webp": "/assets/photos/stock/stock-16-engineering-tools-mechanics-machine-spare-parts-workshop-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-16-engineering-tools-mechanics-machine-spare-parts-workshop-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-16-engineering-tools-mechanics-machine-spare-parts-workshop-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-16-engineering-tools-mechanics-machine-spare-parts-workshop-1-full.jpg",
+    "caption": "Machine spare parts in a workshop (illustrative)",
+    "alt": "Machine spare parts in a workshop by Unknown (Pexels) via Pexels",
+    "services": [
+      "16-engineering-tools-mechanics"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": "7565157",
+    "photographer": "cottonbro studio"
+  },
+  {
+    "id": 65,
+    "thumb_webp": "/assets/photos/stock/stock-16-engineering-tools-mechanics-machine-spare-parts-workshop-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-16-engineering-tools-mechanics-machine-spare-parts-workshop-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-16-engineering-tools-mechanics-machine-spare-parts-workshop-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-16-engineering-tools-mechanics-machine-spare-parts-workshop-2-full.jpg",
+    "caption": "Machine spare parts in a workshop (illustrative)",
+    "alt": "Machine spare parts in a workshop by Unknown (Pexels) via Pexels",
+    "services": [
+      "16-engineering-tools-mechanics"
+    ],
+    "full_size": [
+      1600,
+      2847
+    ],
+    "source": "pexels",
+    "pexels_id": "35828170",
+    "photographer": "Marcel Condurachi"
+  },
+  {
+    "id": 66,
+    "thumb_webp": "/assets/photos/stock/stock-07-agricultural-drip-irrigation-field-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-07-agricultural-drip-irrigation-field-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-07-agricultural-drip-irrigation-field-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-07-agricultural-drip-irrigation-field-1-full.jpg",
+    "caption": "Drip irrigation system in a field (illustrative)",
+    "alt": "Drip irrigation system in a field by ANIL SHARMA via Pexels",
+    "services": [
+      "07-agricultural"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 10606633,
+    "photographer": "ANIL SHARMA"
+  },
+  {
+    "id": 67,
+    "thumb_webp": "/assets/photos/stock/stock-07-agricultural-drip-irrigation-field-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-07-agricultural-drip-irrigation-field-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-07-agricultural-drip-irrigation-field-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-07-agricultural-drip-irrigation-field-2-full.jpg",
+    "caption": "Drip irrigation system in a field (illustrative)",
+    "alt": "Drip irrigation system in a field by Unknown (Pexels) via Pexels",
+    "services": [
+      "07-agricultural"
+    ],
+    "full_size": [
+      1600,
+      1198
+    ],
+    "source": "pexels",
+    "pexels_id": 34732063,
+    "photographer": "Vladimir Srajber"
+  },
+  {
+    "id": 68,
+    "thumb_webp": "/assets/photos/stock/stock-07-agricultural-sprinkler-irrigation-crops-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-07-agricultural-sprinkler-irrigation-crops-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-07-agricultural-sprinkler-irrigation-crops-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-07-agricultural-sprinkler-irrigation-crops-1-full.jpg",
+    "caption": "Sprinkler irrigation system over crops (illustrative)",
+    "alt": "Sprinkler irrigation system over crops by Unknown (Pexels) via Pexels",
+    "services": [
+      "07-agricultural"
+    ],
+    "full_size": [
+      1600,
+      994
+    ],
+    "source": "pexels",
+    "pexels_id": 3351909,
+    "photographer": "Q. Hưng Phạm"
+  },
+  {
+    "id": 69,
+    "thumb_webp": "/assets/photos/stock/stock-07-agricultural-sprinkler-irrigation-crops-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-07-agricultural-sprinkler-irrigation-crops-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-07-agricultural-sprinkler-irrigation-crops-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-07-agricultural-sprinkler-irrigation-crops-2-full.jpg",
+    "caption": "Sprinkler irrigation system over crops (illustrative)",
+    "alt": "Sprinkler irrigation system over crops by Unknown (Pexels) via Pexels",
+    "services": [
+      "07-agricultural"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 17765487,
+    "photographer": "Mark Stebnicki"
+  },
+  {
+    "id": 70,
+    "thumb_webp": "/assets/photos/stock/stock-14-horticulture-hedge-trimming-garden-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-14-horticulture-hedge-trimming-garden-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-14-horticulture-hedge-trimming-garden-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-14-horticulture-hedge-trimming-garden-1-full.jpg",
+    "caption": "Hedge trimming in a garden (illustrative)",
+    "alt": "Hedge trimming in a garden by Unknown (Pexels) via Pexels",
+    "services": [
+      "14-horticulture"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 24595771,
+    "photographer": "Aleksander Dumała"
+  },
+  {
+    "id": 72,
+    "thumb_webp": "/assets/photos/stock/stock-14-horticulture-sprinkler-garden-lawn-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-14-horticulture-sprinkler-garden-lawn-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-14-horticulture-sprinkler-garden-lawn-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-14-horticulture-sprinkler-garden-lawn-1-full.jpg",
+    "caption": "Sprinkler system watering a lawn garden (illustrative)",
+    "alt": "Sprinkler system watering a lawn garden by Soc Nang Dong via Pexels",
+    "services": [
+      "14-horticulture"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 37720375,
+    "photographer": "Soc Nang Dong"
+  },
+  {
+    "id": 73,
+    "thumb_webp": "/assets/photos/stock/stock-14-horticulture-sprinkler-garden-lawn-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-14-horticulture-sprinkler-garden-lawn-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-14-horticulture-sprinkler-garden-lawn-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-14-horticulture-sprinkler-garden-lawn-2-full.jpg",
+    "caption": "Sprinkler system watering a lawn garden (illustrative)",
+    "alt": "Sprinkler system watering a lawn garden by Soc Nang Dong via Pexels",
+    "services": [
+      "14-horticulture"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": 34319684,
+    "photographer": "Soc Nang Dong"
+  },
+  {
+    "id": 74,
+    "thumb_webp": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-1-full.jpg",
+    "caption": "Construction apprentice receiving training (illustrative)",
+    "alt": "Construction apprentice receiving training by Unknown (Pexels) via Pexels",
+    "services": [
+      "17-training-and-internships"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 6790090,
+    "photographer": "Tima Miroshnichenko"
+  },
+  {
+    "id": 75,
+    "thumb_webp": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-2-full.jpg",
+    "caption": "Construction apprentice receiving training (illustrative)",
+    "alt": "Construction apprentice receiving training by Dimenshtein Olga via Pexels",
+    "services": [
+      "17-training-and-internships"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 7480718,
+    "photographer": "Dimenshtein Olga"
+  },
+  {
+    "id": 76,
+    "thumb_webp": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-1-full.jpg",
+    "caption": "Vocational carpentry training session (illustrative)",
+    "alt": "Vocational carpentry training session by Dimenshtein Olga via Pexels",
+    "services": [
+      "17-training-and-internships"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 7480718,
+    "photographer": "Dimenshtein Olga"
+  },
+  {
+    "id": 77,
+    "thumb_webp": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-2-full.jpg",
+    "caption": "Vocational carpentry training session (illustrative)",
+    "alt": "Vocational carpentry training session by Joshua Yule 0778405162 via Pexels",
+    "services": [
+      "17-training-and-internships"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": 20853660,
+    "photographer": "Joshua Yule 0778405162"
+  },
+  {
+    "id": 79,
+    "thumb_webp": "/assets/photos/stock/stock-09-environmental-water-filtration-plant-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-09-environmental-water-filtration-plant-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-09-environmental-water-filtration-plant-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-09-environmental-water-filtration-plant-1-full.jpg",
+    "caption": "Water filtration and treatment plant (illustrative)",
+    "alt": "Water filtration and treatment plant by Unknown (Pexels) via Pexels",
+    "services": [
+      "09-environmental"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 12726229,
+    "photographer": "Alexey Demidov"
+  },
+  {
+    "id": 80,
+    "thumb_webp": "/assets/photos/stock/stock-09-environmental-water-filtration-plant-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-09-environmental-water-filtration-plant-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-09-environmental-water-filtration-plant-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-09-environmental-water-filtration-plant-2-full.jpg",
+    "caption": "Water filtration and treatment plant (illustrative)",
+    "alt": "Water filtration and treatment plant by Unknown (Pexels) via Pexels",
+    "services": [
+      "09-environmental"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 36926327,
+    "photographer": "Peter Dyllong"
+  },
+  {
+    "id": 81,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-cement-bags-construction-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-cement-bags-construction-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-cement-bags-construction-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-cement-bags-construction-1-full.jpg",
+    "caption": "Cement bags stacked for construction (illustrative)",
+    "alt": "Cement bags stacked for construction by Aliaksei Smalenski via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 29817952,
+    "photographer": "Aliaksei Smalenski"
+  },
+  {
+    "id": 82,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-cement-bags-construction-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-cement-bags-construction-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-cement-bags-construction-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-cement-bags-construction-2-full.jpg",
+    "caption": "Cement bags stacked for construction (illustrative)",
+    "alt": "Cement bags stacked for construction by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": 36847988,
+    "photographer": "Ümit Tektaş"
+  },
+  {
+    "id": 83,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-crushed-stone-aggregate-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-crushed-stone-aggregate-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-crushed-stone-aggregate-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-crushed-stone-aggregate-1-full.jpg",
+    "caption": "Crushed stone aggregate material (illustrative)",
+    "alt": "Crushed stone aggregate material by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 5799727,
+    "photographer": "anni"
+  },
+  {
+    "id": 84,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-crushed-stone-aggregate-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-crushed-stone-aggregate-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-crushed-stone-aggregate-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-crushed-stone-aggregate-2-full.jpg",
+    "caption": "Crushed stone aggregate material (illustrative)",
+    "alt": "Crushed stone aggregate material by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1200
+    ],
+    "source": "pexels",
+    "pexels_id": 10921738,
+    "photographer": "Ta nya"
+  },
+  {
+    "id": 85,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-construction-sand-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-construction-sand-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-construction-sand-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-construction-sand-1-full.jpg",
+    "caption": "Clean construction sand being measured (illustrative)",
+    "alt": "Clean construction sand being measured by Iloba David via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1068
+    ],
+    "source": "pexels",
+    "pexels_id": 17268238,
+    "photographer": "Iloba David"
+  },
+  {
+    "id": 86,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-construction-sand-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-construction-sand-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-construction-sand-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-construction-sand-2-full.jpg",
+    "caption": "Clean construction sand being measured (illustrative)",
+    "alt": "Clean construction sand being measured by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 9653855,
+    "photographer": "Atahan Demir"
+  },
+  {
+    "id": 87,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-red-clay-bricks-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-red-clay-bricks-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-red-clay-bricks-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-red-clay-bricks-1-full.jpg",
+    "caption": "Red clay bricks for masonry work (illustrative)",
+    "alt": "Red clay bricks for masonry work by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 39370865,
+    "photographer": "Eudes cs"
+  },
+  {
+    "id": 88,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-red-clay-bricks-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-red-clay-bricks-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-red-clay-bricks-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-red-clay-bricks-2-full.jpg",
+    "caption": "Red clay bricks for masonry work (illustrative)",
+    "alt": "Red clay bricks for masonry work by Aaron Fiora\\nwww.recalmedia.com via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 4509112,
+    "photographer": "Aaron Fiora\\nwww.recalmedia.com"
+  },
+  {
+    "id": 89,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-concrete-blocks-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-concrete-blocks-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-concrete-blocks-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-concrete-blocks-1-full.jpg",
+    "caption": "Concrete blocks for building construction (illustrative)",
+    "alt": "Concrete blocks for building construction by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      2400
+    ],
+    "source": "pexels",
+    "pexels_id": 16594605,
+    "photographer": "Wallace Chuck"
+  },
+  {
+    "id": 90,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-concrete-blocks-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-concrete-blocks-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-concrete-blocks-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-concrete-blocks-2-full.jpg",
+    "caption": "Concrete blocks for building construction (illustrative)",
+    "alt": "Concrete blocks for building construction by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      2397
+    ],
+    "source": "pexels",
+    "pexels_id": 31061855,
+    "photographer": "Julia Bataeva"
+  },
+  {
+    "id": 92,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-steel-rebar-bundles-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-steel-rebar-bundles-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-steel-rebar-bundles-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-steel-rebar-bundles-1-full.jpg",
+    "caption": "Steel rebar bundles for reinforcement (illustrative)",
+    "alt": "Steel rebar bundles for reinforcement by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      2133
+    ],
+    "source": "pexels",
+    "pexels_id": 8117035,
+    "photographer": "Dhananjay Sharma"
+  },
+  {
+    "id": 93,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-steel-rebar-bundles-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-steel-rebar-bundles-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-steel-rebar-bundles-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-steel-rebar-bundles-2-full.jpg",
+    "caption": "Steel rebar bundles for reinforcement (illustrative)",
+    "alt": "Steel rebar bundles for reinforcement by Unknown (Pexels) via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      2133
+    ],
+    "source": "pexels",
+    "pexels_id": 29404039,
+    "photographer": "Muharrem Alper"
+  },
+  {
+    "id": 94,
+    "thumb_webp": "/assets/photos/stock/stock-10-architectural-interior-design-living-room-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-10-architectural-interior-design-living-room-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-10-architectural-interior-design-living-room-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-10-architectural-interior-design-living-room-1-full.jpg",
+    "caption": "Modern living room interior design (illustrative)",
+    "alt": "Modern living room interior design by Unknown (Pexels) via Pexels",
+    "services": [
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      2133
+    ],
+    "source": "pexels",
+    "pexels_id": 20418771,
+    "photographer": "Sandeep Lasar"
+  },
+  {
+    "id": 95,
+    "thumb_webp": "/assets/photos/stock/stock-10-architectural-interior-design-living-room-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-10-architectural-interior-design-living-room-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-10-architectural-interior-design-living-room-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-10-architectural-interior-design-living-room-2-full.jpg",
+    "caption": "Modern living room interior design (illustrative)",
+    "alt": "Modern living room interior design by Unknown (Pexels) via Pexels",
+    "services": [
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      1270
+    ],
+    "source": "pexels",
+    "pexels_id": 6903157,
+    "photographer": "Max Vakhtbovych"
+  },
+  {
+    "id": 96,
+    "thumb_webp": "/assets/photos/stock/stock-10-architectural-house-renovation-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-10-architectural-house-renovation-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-10-architectural-house-renovation-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-10-architectural-house-renovation-1-full.jpg",
+    "caption": "House renovation in progress (illustrative)",
+    "alt": "House renovation in progress by Unknown (Pexels) via Pexels",
+    "services": [
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      2397
+    ],
+    "source": "pexels",
+    "pexels_id": 5691533,
+    "photographer": "Ksenia Chernaya"
+  },
+  {
+    "id": 97,
+    "thumb_webp": "/assets/photos/stock/stock-10-architectural-house-renovation-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-10-architectural-house-renovation-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-10-architectural-house-renovation-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-10-architectural-house-renovation-2-full.jpg",
+    "caption": "House renovation in progress (illustrative)",
+    "alt": "House renovation in progress by Unknown (Pexels) via Pexels",
+    "services": [
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 36035073,
+    "photographer": "Valentin Ivantsov"
+  },
+  {
+    "id": 98,
+    "thumb_webp": "/assets/photos/stock/stock-11-engineering-management-safety-inspection-construction-site-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-11-engineering-management-safety-inspection-construction-site-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-11-engineering-management-safety-inspection-construction-site-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-11-engineering-management-safety-inspection-construction-site-1-full.jpg",
+    "caption": "Safety inspection on a construction site (illustrative)",
+    "alt": "Safety inspection on a construction site by Unknown (Pexels) via Pexels",
+    "services": [
+      "11-engineering-management"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 8960942,
+    "photographer": "Mikael Blomkvist"
+  },
+  {
+    "id": 99,
+    "thumb_webp": "/assets/photos/stock/stock-11-engineering-management-safety-inspection-construction-site-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-11-engineering-management-safety-inspection-construction-site-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-11-engineering-management-safety-inspection-construction-site-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-11-engineering-management-safety-inspection-construction-site-2-full.jpg",
+    "caption": "Safety inspection on a construction site (illustrative)",
+    "alt": "Safety inspection on a construction site by Unknown (Pexels) via Pexels",
+    "services": [
+      "11-engineering-management"
+    ],
+    "full_size": [
+      1600,
+      2000
+    ],
+    "source": "pexels",
+    "pexels_id": 33914927,
+    "photographer": "Shivang kushwaha"
+  },
+  {
+    "id": 100,
+    "thumb_webp": "/assets/photos/stock/stock-04-mechanical-hvac-air-handling-unit-ductwork-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-04-mechanical-hvac-air-handling-unit-ductwork-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-04-mechanical-hvac-air-handling-unit-ductwork-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-04-mechanical-hvac-air-handling-unit-ductwork-1-full.jpg",
+    "caption": "HVAC air handling unit and ductwork (illustrative)",
+    "alt": "HVAC air handling unit and ductwork by Unknown (Pexels) via Pexels",
+    "services": [
+      "04-mechanical"
+    ],
+    "full_size": [
+      1600,
+      2028
+    ],
+    "source": "pexels",
+    "pexels_id": 16145690,
+    "photographer": "Crab Lens"
+  },
+  {
+    "id": 101,
+    "thumb_webp": "/assets/photos/stock/stock-04-mechanical-hvac-air-handling-unit-ductwork-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-04-mechanical-hvac-air-handling-unit-ductwork-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-04-mechanical-hvac-air-handling-unit-ductwork-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-04-mechanical-hvac-air-handling-unit-ductwork-2-full.jpg",
+    "caption": "HVAC air handling unit and ductwork (illustrative)",
+    "alt": "HVAC air handling unit and ductwork by Tayssir Kadamany via Pexels",
+    "services": [
+      "04-mechanical"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 37913513,
+    "photographer": "Tayssir Kadamany"
+  },
+  {
+    "id": 102,
+    "thumb_webp": "/assets/photos/stock/stock-06-chemical-paint-buckets-and-brushes-construction-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-06-chemical-paint-buckets-and-brushes-construction-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-06-chemical-paint-buckets-and-brushes-construction-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-06-chemical-paint-buckets-and-brushes-construction-1-full.jpg",
+    "caption": "Paint buckets and brushes for construction (illustrative)",
+    "alt": "Paint buckets and brushes for construction by Unknown (Pexels) via Pexels",
+    "services": [
+      "06-chemical"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 5583129,
+    "photographer": "Polina Tankilevitch"
+  },
+  {
+    "id": 103,
+    "thumb_webp": "/assets/photos/stock/stock-06-chemical-paint-buckets-and-brushes-construction-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-06-chemical-paint-buckets-and-brushes-construction-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-06-chemical-paint-buckets-and-brushes-construction-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-06-chemical-paint-buckets-and-brushes-construction-2-full.jpg",
+    "caption": "Paint buckets and brushes for construction (illustrative)",
+    "alt": "Paint buckets and brushes for construction by Unknown (Pexels) via Pexels",
+    "services": [
+      "06-chemical"
+    ],
+    "full_size": [
+      1600,
+      1198
+    ],
+    "source": "pexels",
+    "pexels_id": 6082416,
+    "photographer": "CONSTRUCCIÓN  TOTAL"
+  },
+  {
+    "id": 104,
+    "thumb_webp": "/assets/photos/stock/stock-16-engineering-tools-mechanics-engineering-measuring-tools-caliper-1-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-16-engineering-tools-mechanics-engineering-measuring-tools-caliper-1-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-16-engineering-tools-mechanics-engineering-measuring-tools-caliper-1-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-16-engineering-tools-mechanics-engineering-measuring-tools-caliper-1-full.jpg",
+    "caption": "Engineering measuring tools and calipers (illustrative)",
+    "alt": "Engineering measuring tools and calipers by Unknown (Pexels) via Pexels",
+    "services": [
+      "16-engineering-tools-mechanics"
+    ],
+    "full_size": [
+      1600,
+      901
+    ],
+    "source": "pexels",
+    "pexels_id": 28231807,
+    "photographer": "Ahmet Çiftçi"
+  },
+  {
+    "id": 105,
+    "thumb_webp": "/assets/photos/stock/stock-14-horticulture-hedge-trimming-garden-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-14-horticulture-hedge-trimming-garden-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-14-horticulture-hedge-trimming-garden-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-14-horticulture-hedge-trimming-garden-2-full.jpg",
+    "caption": "Hedge trimming in a garden (illustrative)",
+    "alt": "Hedge trimming in a garden by Aleksander Dumała via Pexels",
+    "services": [
+      "14-horticulture"
+    ],
+    "full_size": [
+      1600,
+      1067
+    ],
+    "source": "pexels",
+    "pexels_id": 24595769,
+    "photographer": "Aleksander Dumała"
+  },
+  {
+    "id": 106,
+    "thumb_webp": "/assets/photos/stock/stock-13-material-supply-kerb-stones-paving-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-13-material-supply-kerb-stones-paving-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-13-material-supply-kerb-stones-paving-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-13-material-supply-kerb-stones-paving-2-full.jpg",
+    "caption": "Kerb stones for road paving (illustrative)",
+    "alt": "Kerb stones for road paving by Tom  Shamberger via Pexels",
+    "services": [
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1200
+    ],
+    "source": "pexels",
+    "pexels_id": 34053335,
+    "photographer": "Tom  Shamberger"
+  },
+  {
+    "id": 107,
+    "thumb_webp": "/assets/photos/stock/stock-16-engineering-tools-mechanics-engineering-measuring-tools-caliper-2-thumb.webp",
+    "thumb_jpg": "/assets/photos/stock/stock-16-engineering-tools-mechanics-engineering-measuring-tools-caliper-2-thumb.jpg",
+    "full_webp": "/assets/photos/stock/stock-16-engineering-tools-mechanics-engineering-measuring-tools-caliper-2-full.webp",
+    "full_jpg": "/assets/photos/stock/stock-16-engineering-tools-mechanics-engineering-measuring-tools-caliper-2-full.jpg",
+    "caption": "Engineering measuring tools and calipers (illustrative)",
+    "alt": "Engineering measuring tools and calipers by Michael Orshan via Pexels",
+    "services": [
+      "16-engineering-tools-mechanics"
+    ],
+    "full_size": [
+      1600,
+      1069
+    ],
+    "source": "pexels",
+    "pexels_id": 36003970,
+    "photographer": "Michael Orshan"
+  }
+]

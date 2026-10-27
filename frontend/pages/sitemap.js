@@ -26,9 +26,8 @@ export default function Sitemap() {
               <ul>
                 <li><Link href="/"><i className="fa-solid fa-house"></i> Home</Link></li>
                 <li><Link href="/services"><i className="fa-solid fa-building"></i> Services</Link></li>
-                <li><Link href="/about"><i className="fa-solid fa-users"></i> About Us</Link></li>
-                <li><Link href="/portfolio"><i className="fa-solid fa-briefcase"></i> Portfolio</Link></li>
-                <li><Link href="/contact"><i className="fa-solid fa-envelope"></i> Contact Us</Link></li>
+              <li><Link href="/about"><i className="fa-solid fa-users"></i> About Us</Link></li>
+              <li><Link href="/contact"><i className="fa-solid fa-envelope"></i> Contact Us</Link></li>
               </ul>
             </div>
             <div className="sitemap-col">

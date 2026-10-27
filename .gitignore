@@ -6,3 +6,24 @@ out/
 *.log
 .DS_Store
 Thumbs.db
+
+# Build output and release artifacts
+.release/
+*.tar.gz
+release-manifest.json
+
+# Stale archives from the pre-tar pipeline
+*.zip
+
+# Server-side repair helpers. These are uploaded by hand and deleted again
+# immediately - they must never be committed or shipped.
+tools/fixperms.php
+cleanup.php
+delete_next.php
+diagnose.php
+fixperms.php
+
+# Tooling
+.kilo/
+.vscode/
+desktop.ini

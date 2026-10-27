@@ -1,6 +1,9 @@
-import { useState, useEffect, useRef } from 'react'
 import Layout from '../components/Layout'
+import BackgroundVideo from '../components/BackgroundVideo'
+import MediaVideo from '../components/MediaVideo'
 import Link from 'next/link'
+
+const SITE_URL = 'https://www.decl.com.pk'
 
 const SERVICES = [
   { icon: 'fa-building', name: 'Structural Engineering', desc: 'Resilient, code-compliant structures for commercial, industrial, and residential projects across Pakistan.' },
@@ -13,165 +16,94 @@ const SERVICES = [
   { icon: 'fa-shield-halved', name: 'Safety Management', desc: 'Stringent safety protocols, regular workforce training, and a zero-incident culture on every project site.' },
 ]
 
-const PORTFOLIO = [
-  {
-    img: 'https://images.pexels.com/photos/15767414/pexels-photo-15767414.jpeg?auto=compress&cs=tinysrgb&w=800',
-    cat: 'Residential Construction',
-    name: 'Gulshan Apartments, Lahore',
-    desc: 'A G+3 residential building comprising 8 modern two-bedroom apartments in Gulshan-e-Ravi, Lahore. Completed within 14 months with RCC framed structure and quality finishes.',
-    details: [
-      'G+3 residential building, 8 apartment units',
-      'RCC framed structure with brick masonry',
-      'Terrazzo flooring & quality sanitary fixtures',
-      'Dedicated parking area & backup generator',
-    ],
-    img2: 'https://images.pexels.com/photos/14546924/pexels-photo-14546924.jpeg?auto=compress&cs=tinysrgb&w=800',
-    scope: '3,200 sq.ft · Gulshan-e-Ravi · Turnkey',
-  },
-  {
-    img: 'https://images.pexels.com/photos/12843084/pexels-photo-12843084.jpeg?auto=compress&cs=tinysrgb&w=800',
-    cat: 'Educational Infrastructure',
-    name: 'Allied School Building, Gujranwala',
-    desc: 'Designed and constructed a 2-storey school building with 12 classrooms, admin block, and library for a private school chain. Delivered in 10 months from groundbreaking.',
-    details: [
-      '2-storey RCC framed building',
-      '12 classrooms + admin & staff rooms',
-      'Library, computer lab & science room',
-      'Completed in 10 months on budget',
-    ],
-    img2: 'https://images.pexels.com/photos/14546924/pexels-photo-14546924.jpeg?auto=compress&cs=tinysrgb&w=800',
-    scope: '8,000 sq.ft · Gujranwala · Structural',
-  },
-  {
-    img: 'https://images.pexels.com/photos/37687676/pexels-photo-37687676.jpeg?auto=compress&cs=tinysrgb&w=800',
-    cat: 'Commercial Construction',
-    name: 'City Plaza, Sialkot',
-    desc: 'A G+3 commercial plaza featuring 16 retail shops with glass front fa\u00e7ade and basement storage. Developed for a private investor in Sialkot\u2019s growing commercial district.',
-    details: [
-      'G+3 commercial building, 16 retail shops',
-      'Glass front fa\u00e7ade with modern signage',
-      'Basement storage area for tenants',
-      'Dedicated service entrance & parking',
-    ],
-    img2: 'https://images.pexels.com/photos/30991704/pexels-photo-30991704.jpeg?auto=compress&cs=tinysrgb&w=800',
-    scope: '6,400 sq.ft · Sialkot · Turnkey',
-  },
+const PROCESS_STEPS = [
+  { num: '01', icon: 'fa-handshake', title: 'Consultation & Planning', desc: 'We begin with a thorough needs assessment, site evaluation, and feasibility study — aligning your vision with engineering reality.' },
+  { num: '02', icon: 'fa-pen-ruler', title: 'Design & Engineering', desc: 'Our engineering team develops detailed structural designs, MEP plans, and cost estimates — approved by PEC-certified professionals.' },
+  { num: '03', icon: 'fa-helmet-safety', title: 'Construction & Execution', desc: 'On-site execution begins with rigorous safety protocols, quality control, and regular progress reporting throughout the build phase.' },
+  { num: '04', icon: 'fa-circle-check', title: 'Handover & Support', desc: 'We deliver a fully documented project with post-construction support, maintenance guidance, and warranty assurance.' },
 ]
 
-const STATS = [
-  { num: 10, suffix: '+', label: 'Years of Experience', desc: 'A decade of delivering engineering excellence across Pakistan.' },
-  { num: 35, suffix: '+', label: 'Projects Completed', desc: 'Successful multi-million rupee projects spanning public and private sectors.' },
-  { num: 80, suffix: '+', label: 'Skilled Professionals', desc: 'Highly qualified engineers, project managers, and technical workforce.' },
-  { num: 95, suffix: '%', label: 'Client Satisfaction', desc: 'Consistently exceeding expectations across every phase of delivery.' },
-  { num: 40, suffix: '+', label: 'Happy Clients', desc: 'Trusted by leading developers, government agencies, and private firms.' },
+const WHY_DECL = [
+  {
+    icon: 'fa-helmet-safety',
+    title: 'Turnkey Delivery',
+    desc: 'Design, construction and handover run by one accountable team — so you are not coordinating between contractors.',
+  },
+  {
+    icon: 'fa-layer-group',
+    title: 'In-House Disciplines',
+    desc: 'Structural, civil, mechanical and electrical work executed by our own engineers and site crews.',
+  },
+  {
+    icon: 'fa-clipboard-check',
+    title: 'Documented Quality',
+    desc: 'Material checks and inspection records at every stage, issued in writing before work moves to the next trade.',
+  },
+  {
+    icon: 'fa-location-dot',
+    title: 'National Reach',
+    desc: 'Head office in Wapda Town, Lahore, with branch offices in DHA Phase 8, Lahore and DHA, Gujranwala — and projects delivered nationwide.',
+  },
 ]
-
-function AnimatedStat({ stat }) {
-  const [count, setCount] = useState(0)
-  const ref = useRef(null)
-  const counted = useRef(false)
-
-  useEffect(() => {
-    const el = ref.current
-    if (!el) return
-    const obs = new IntersectionObserver(([entry]) => {
-      if (entry.isIntersecting && !counted.current) {
-        counted.current = true
-        const target = stat.num
-        const step = Math.max(1, Math.floor(target / 40))
-        let current = 0
-        const interval = setInterval(() => {
-          current += step
-          if (current >= target) {
-            setCount(target)
-            clearInterval(interval)
-          } else {
-            setCount(current)
-          }
-        }, 30)
-      }
-    }, { threshold: 0.5 })
-    obs.observe(el)
-    return () => obs.disconnect()
-  }, [stat.num])
-
-  return (
-    <div className="stat-card reveal" ref={ref}>
-      <div className="stat-num">{count || stat.num}<span className="acc">{stat.suffix}</span></div>
-      <div className="stat-label">{stat.label}</div>
-      <div className="stat-desc">{stat.desc}</div>
-    </div>
-  )
-}
-
-function PortfolioModal({ project, onClose }) {
-  if (!project) return null
-  return (
-    <div className="modal-overlay" onClick={onClose}>
-      <div className="modal-content" onClick={e => e.stopPropagation()}>
-        <button className="modal-close" onClick={onClose}><i className="fa-solid fa-xmark"></i></button>
-        <div className="modal-grid">
-          <div className="modal-images">
-            <img src={project.img} alt={project.name} />
-            {project.img2 && <img src={project.img2} alt={project.name} />}
-          </div>
-          <div className="modal-info">
-            <span className="modal-cat">{project.cat}</span>
-            <h3 className="modal-title">{project.name}</h3>
-            <p className="modal-desc">{project.desc}</p>
-            <ul className="modal-details">
-              {project.details.map((d, i) => (
-                <li key={i}><i className="fa-solid fa-check"></i> {d}</li>
-              ))}
-            </ul>
-            {project.video && (
-              <video className="modal-video" autoPlay muted loop playsInline>
-                <source src={project.video} type="video/mp4" />
-              </video>
-            )}
-          </div>
-        </div>
-      </div>
-    </div>
-  )
-}
 
 export default function Home() {
-  const [selected, setSelected] = useState(null)
-
   return (
-    <Layout title="DECL – Developex Engineering & Construction (Pvt) Ltd">
+    <Layout
+      title="DECL – Developex Engineering & Construction (Pvt) Ltd"
+      description="DECL is a Pakistan-based engineering and construction firm delivering turnkey infrastructure, structural engineering, and facility management from Lahore. Registered with PEC, SECP and FBR."
+      canonicalUrl={SITE_URL + '/'}
+      ogImage="/media/hero-services.jpg"
+      ogType="website"
+      breadcrumbs={[
+        { name: 'Home', url: SITE_URL + '/' },
+      ]}
+      structuredData={[
+        {
+          '@context': 'https://schema.org',
+          '@type': 'Organization',
+          name: 'Developex Engineering & Construction (Private) Limited',
+          alternateName: 'DECL',
+          url: SITE_URL,
+          email: 'declpk@gmail.com',
+          telephone: '+92 42 37180101',
+          address: {
+            '@type': 'PostalAddress',
+            streetAddress: 'Wapda Town',
+            addressLocality: 'Lahore',
+            addressRegion: 'Punjab',
+            addressCountry: 'PK',
+          },
+        },
+      ]}
+    >
       {/* HERO */}
       <section className="hero">
         <div className="hero-bg">
-          <video autoPlay muted loop playsInline poster="https://images.pexels.com/photos/4170184/pexels-photo-4170184.jpeg?auto=compress&cs=tinysrgb&w=1600">
-            <source src="https://videos.pexels.com/video-files/16227945/16227945-hd_1920_1080_25fps.mp4" type="video/mp4" />
-          </video>
+          <BackgroundVideo
+            src="https://videos.pexels.com/video-files/16227945/16227945-hd_1920_1080_25fps.mp4"
+            objectPosition="center"
+          />
         </div>
         <div className="hero-overlay"></div>
         <div className="hero-content">
-          <div className="hero-brand">
-            <div className="hero-logo-circle">
-              <img src="/media/LogoDECL.png" alt="DECL Logo" />
-            </div>
-            <div className="hero-brand-text">
-              <div className="hero-company-name">Developex Engineering {'&'} Construction Pvt Ltd</div>
-              <div className="hero-eyebrow">Engineering Excellence · Lahore, Pakistan</div>
-            </div>
+          <div className="hero-brandline">Developex Engineering {'&'} Construction Pvt Ltd <span className="hero-branddot">·</span> Modern Engineering <span className="hero-branddot">·</span> Pakistan</div>
+          <div className="hero-values">
+            <span>Innovation</span>
+            <span>Quality</span>
+            <span>Optimization</span>
           </div>
           <h1 className="hero-title">Building Pakistan's<br /><span className="accent">Future</span> Infrastructure</h1>
-          <p className="hero-desc">DECL delivers turnkey construction, heavy civil engineering, and professional facility management — built to international safety and quality standards.</p>
+          <p className="hero-desc">A modern engineering firm delivering turnkey construction, heavy civil engineering, and facility management — agile teams, international standards, and a client-first approach for projects of any scale.</p>
           <div className="hero-actions">
-            <Link href="/contact" className="btn-primary">Get a Quote <i className="fa-solid fa-arrow-right"></i></Link>
+            <Link href="/contact" className="btn-primary">Start a Project <i className="fa-solid fa-arrow-right"></i></Link>
             <a href="#services" className="btn-secondary">Explore Services</a>
-            <Link href="/portfolio" className="btn-ghost">View Portfolio</Link>
           </div>
           <div className="hero-trust">
             <span className="hero-trust-item"><i className="fa-solid fa-circle-check"></i> International Safety Compliance</span>
             <span className="hero-trust-sep"></span>
             <span className="hero-trust-item"><i className="fa-solid fa-circle-check"></i> Nationwide Coverage</span>
             <span className="hero-trust-sep"></span>
-            <span className="hero-trust-item"><i className="fa-solid fa-circle-check"></i> Turnkey Delivery</span>
+            <span className="hero-trust-item"><i className="fa-solid fa-circle-check"></i> Agile Delivery</span>
           </div>
         </div>
       </section>
@@ -203,6 +135,14 @@ export default function Home() {
               </div>
             ))}
           </div>
+
+          <div className="services-media reveal">
+            <BackgroundVideo
+              src="/media/DECL_Website_Video_01_Engineering.mp4"
+              className="services-video"
+              objectPosition="center"
+            />
+          </div>
         </div>
       </section>
 
@@ -214,13 +154,6 @@ export default function Home() {
           <div className="overview-grid">
             <div className="overview-img-wrap reveal">
               <img src="/media/ConstructionDECL.png" alt="DECL construction project" loading="lazy" />
-              <div className="overview-badge">
-                <div className="overview-badge-icon"><i className="fa-solid fa-building-columns"></i></div>
-                <div>
-                  <div className="overview-badge-num">35+</div>
-                  <div className="overview-badge-text">Projects Delivered</div>
-                </div>
-              </div>
             </div>
             <div className="reveal">
               <span className="section-label">Who We Are</span>
@@ -242,13 +175,6 @@ export default function Home() {
                   </div>
                 </div>
                 <div className="feature-item">
-                  <div className="feature-icon"><i className="fa-solid fa-user-tie"></i></div>
-                  <div>
-                    <div className="feature-name">Led by Atiq Ur Rehman</div>
-                    <div className="feature-desc">Visionary leadership with decades of experience in Pakistan's construction sector.</div>
-                  </div>
-                </div>
-                <div className="feature-item">
                   <div className="feature-icon"><i className="fa-solid fa-leaf"></i></div>
                   <div>
                     <div className="feature-name">Sustainable Engineering</div>
@@ -262,6 +188,8 @@ export default function Home() {
         </div>
       </section>
 
+      <div className="section-divider"></div>
+
       {/* PROCESS */}
       <section className="process-section">
         <div className="container">
@@ -270,115 +198,85 @@ export default function Home() {
             <h2 className="section-title">Our Process</h2>
             <p className="section-intro">A structured approach from concept to completion — ensuring quality, transparency, and timely delivery at every stage.</p>
           </div>
-          <div className="process-grid reveal">
-            <div className="process-step">
-              <div className="process-num">01</div>
-              <div className="process-body">
-                <div className="process-icon"><i className="fa-solid fa-handshake"></i></div>
-                <h3 className="process-title">Consultation {'&'} Planning</h3>
-                <p className="process-desc">We begin with a thorough needs assessment, site evaluation, and feasibility study — aligning your vision with engineering reality.</p>
-              </div>
+          <div className="process-layout">
+            <div className="process-media reveal">
+              <BackgroundVideo
+                src="/media/DECL_Website_Video_02_Process.mp4"
+                className="process-video"
+                objectPosition="center"
+              />
             </div>
-            <div className="process-arrow"><i className="fa-solid fa-chevron-right"></i></div>
-            <div className="process-step">
-              <div className="process-num">02</div>
-              <div className="process-body">
-                <div className="process-icon"><i className="fa-solid fa-pen-ruler"></i></div>
-                <h3 className="process-title">Design {'&'} Engineering</h3>
-                <p className="process-desc">Our engineering team develops detailed structural designs, MEP plans, and cost estimates — approved by PEC-certified professionals.</p>
-              </div>
-            </div>
-            <div className="process-arrow"><i className="fa-solid fa-chevron-right"></i></div>
-            <div className="process-step">
-              <div className="process-num">03</div>
-              <div className="process-body">
-                <div className="process-icon"><i className="fa-solid fa-helmet-safety"></i></div>
-                <h3 className="process-title">Construction {'&'} Execution</h3>
-                <p className="process-desc">On-site execution begins with rigorous safety protocols, quality control, and regular progress reporting throughout the build phase.</p>
-              </div>
-            </div>
-            <div className="process-arrow"><i className="fa-solid fa-chevron-right"></i></div>
-            <div className="process-step">
-              <div className="process-num">04</div>
-              <div className="process-body">
-                <div className="process-icon"><i className="fa-solid fa-circle-check"></i></div>
-                <h3 className="process-title">Handover {'&'} Support</h3>
-                <p className="process-desc">We deliver a fully documented project with post-construction support, maintenance guidance, and warranty assurance.</p>
-              </div>
-            </div>
+            <ol className="process-list reveal">
+              {PROCESS_STEPS.map((step) => (
+                <li className="process-row" key={step.num}>
+                  <div className="process-row-icon"><i className={`fa-solid ${step.icon}`}></i></div>
+                  <div className="process-row-body">
+                    <div className="process-row-num">{step.num}</div>
+                    <h3 className="process-row-title">{step.title}</h3>
+                    <p className="process-row-desc">{step.desc}</p>
+                  </div>
+                </li>
+              ))}
+            </ol>
           </div>
         </div>
       </section>
 
       <div className="section-divider"></div>
 
-      {/* VIDEO SHOWCASE */}
-      <section style={{ padding: '80px 0', background: '#fff' }}>
-        <div className="container" style={{ textAlign: 'center' }}>
-          <div className="section-header reveal">
-            <span className="section-label">Our Work In Action</span>
-            <h2 className="section-title">Project Showcase</h2>
-          </div>
-          <div className="reveal" style={{ display: 'flex', gap: 24, flexWrap: 'wrap', justifyContent: 'center', maxWidth: 1100, margin: '0 auto' }}>
-            <div style={{ flex: '1 1 300px', minWidth: 280, maxWidth: 540 }}>
-              <video autoPlay muted loop playsInline style={{ width: '100%', borderRadius: 12, boxShadow: '0 4px 20px rgba(0,0,0,0.12)' }}>
-                <source src="/media/DECLConstructionVideo.mp4" type="video/mp4" />
-              </video>
-            </div>
-            <div style={{ flex: '1 1 300px', minWidth: 280, maxWidth: 540 }}>
-              <video autoPlay muted loop playsInline style={{ width: '100%', borderRadius: 12, boxShadow: '0 4px 20px rgba(0,0,0,0.12)' }}>
-                <source src="/media/DECLVideo1.mp4" type="video/mp4" />
-              </video>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      <div className="section-divider"></div>
-
-      {/* PORTFOLIO */}
-      <section className="portfolio-section" id="portfolio">
+      {/* WHY DECL */}
+      <section className="why-section">
         <div className="container">
           <div className="section-header reveal">
-            <span className="section-label">Our Work</span>
-            <h2 className="section-title">Featured Portfolio</h2>
-            <p className="section-intro">A selection of projects that define our standard of engineering and construction excellence across Pakistan. Click on any project to learn more.</p>
+            <span className="section-label">Why DECL</span>
+            <h2 className="section-title">Built for Real-World Delivery</h2>
+            <p className="section-intro">Headquartered in Lahore, serving major cities across Pakistan — what that means for the way we work.</p>
           </div>
-          <div className="portfolio-grid">
-            {PORTFOLIO.map((p, i) => (
-              <div className="portfolio-card reveal" key={i} onClick={() => setSelected(p)}>
-                <img src={p.img} alt={p.name} loading="lazy" />
-                <div className="portfolio-overlay">
-                  <span className="portfolio-cat">{p.cat}</span>
-                  <span className="portfolio-name">{p.name}</span>
-                  {p.scope && <span className="portfolio-scope">{p.scope}</span>}
-                  <span className="portfolio-hint"><i className="fa-solid fa-plus-circle"></i> View project details</span>
-                </div>
+          <div className="why-grid reveal">
+            {WHY_DECL.map((item) => (
+              <div className="why-card" key={item.title}>
+                <div className="why-card-icon"><i className={`fa-solid ${item.icon}`}></i></div>
+                <h3 className="why-card-title">{item.title}</h3>
+                <p className="why-card-desc">{item.desc}</p>
               </div>
             ))}
           </div>
-          <div className="portfolio-cta reveal">
-            <Link href="/portfolio" className="btn-secondary">View Full Portfolio <i className="fa-solid fa-arrow-right"></i></Link>
+          <div className="why-cta reveal">
+            <p className="why-cta-text">
+              Have a site in mind? Send us the drawings or a rough brief — we will
+              come back with feasibility, scope and cost.
+            </p>
+            <Link href="/contact" className="btn-primary">Talk to an Engineer <i className="fa-solid fa-arrow-right"></i></Link>
           </div>
         </div>
       </section>
 
-      <PortfolioModal project={selected} onClose={() => setSelected(null)} />
-
       <div className="section-divider"></div>
 
-      {/* STATS */}
-      <section className="stats-section" id="features">
+      {/* OUR WORK */}
+      <section className="showcase-section">
         <div className="container">
-          <div className="section-header reveal">
-            <span className="section-label">By the Numbers</span>
-            <h2 className="section-title">Key Features {'&'} Standards</h2>
-            <p className="section-intro">The benchmarks that define our commitment to engineering excellence and client satisfaction across every project.</p>
-          </div>
-          <div className="stats-grid">
-            {STATS.map((s, i) => (
-              <AnimatedStat stat={s} key={i} />
-            ))}
+          <div className="showcase reveal">
+            <div className="showcase-media">
+              <MediaVideo
+                src="/media/property-showcase.mp4"
+                className="showcase-video"
+                controls
+                label="DECL property showcase: completed residential and commercial work"
+              />
+            </div>
+            <div className="showcase-body">
+              <span className="section-label">Our Work</span>
+              <h2 className="showcase-title">See the work, not just the list</h2>
+              <p className="showcase-text">
+                A short walkthrough of finished properties — the finishes, the
+                facades and the detailing our teams handle from first drawing to
+                final handover.
+              </p>
+              <Link href="/services" className="btn-primary">
+                What We Do <i className="fa-solid fa-arrow-right"></i>
+              </Link>
+            </div>
           </div>
         </div>
       </section>
@@ -395,7 +293,7 @@ export default function Home() {
               <div className="cert-icon"><i className="fa-solid fa-certificate"></i></div>
               <div>
                 <div className="cert-name">Pakistan Engineering Council</div>
-                <div className="cert-desc">PEC Registered · Category C-A</div>
+                <div className="cert-desc">PEC Registered · Category C-4</div>
               </div>
             </div>
             <div className="cert-item">
@@ -423,11 +321,11 @@ export default function Home() {
         <div className="cta-inner reveal">
           <div>
             <h2 className="cta-title">Ready to build something exceptional?</h2>
-            <p className="cta-sub">Partner with DECL for your next infrastructure or construction project. Our teams are ready to deliver — on time, on budget, and to the highest international standards.</p>
+            <p className="cta-sub">We're taking on new projects. Whether it's a commercial build, infrastructure upgrade, or facility management — our teams are ready to deliver on time, on budget, to international standards.</p>
           </div>
           <div className="cta-actions">
-            <a href="mailto:declpk@gmail.com" className="btn-white"><i className="fa-solid fa-envelope"></i> Contact Us Today</a>
-            <span className="cta-note">declpk@gmail.com{'\u00A0'}·{'\u00A0'}(042) 37180101{'\u00A0'}·{'\u00A0'}Lahore</span>
+            <a href="mailto:declpk@gmail.com" className="btn-white"><i className="fa-solid fa-envelope"></i> Start a Conversation</a>
+            <span className="cta-note">declpk@gmail.com{'\u00A0'}·{'\u00A0'}+92 42 37180101{'\u00A0'}·{'\u00A0'}Lahore</span>
           </div>
         </div>
       </section>

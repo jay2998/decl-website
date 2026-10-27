@@ -1,3 +1,4 @@
+import { useState, useEffect, useRef } from 'react'
 import Layout from '../components/Layout'
 import Link from 'next/link'
 
@@ -21,42 +22,78 @@ const SvgIcon = ({ name, size }) => {
 
 const LOCATIONS = [
   {
-    city: 'Lahore',
+    city: 'Wapda Town, Lahore',
     tag: '(Head Office)',
-    address: '19 D, Commercial Area, Sector D DHA Phase 6, Lahore, Pakistan',
-    phone: '(042) 37180101',
+    address: 'Wapda Town, Lahore, Punjab, Pakistan',
+    phone: '+92 42 37180101',
     email: 'declpk@gmail.com',
     mobile: '+92 337 7486486',
   },
   {
-    city: 'Islamabad',
-    address: '45-B, Sector G-11/3, Islamabad 44000',
-    phone: '+92 337 7486486',
+    city: 'DHA Phase 8, Lahore',
+    tag: '(Branch Office)',
+    address: '137 A, Phase 8 DHA, Lahore, Pakistan',
+    phone: '+92 42 37180101',
     email: 'declpk@gmail.com',
+    mobile: '+92 337 7486486',
   },
   {
-    city: 'Karachi',
-    address: '78-C, Clifton Block 5, Karachi 75600',
-    phone: '+92 337 7486486',
+    city: 'DHA, Gujranwala',
+    tag: '(Branch Office)',
+    address: 'DHA, Gujranwala, Punjab, Pakistan',
+    phone: '+92 42 37180101',
     email: 'declpk@gmail.com',
-  },
-  {
-    city: 'Peshawar',
-    address: '12-A, University Road, Peshawar 25000',
-    phone: '+92 337 7486486',
-    email: 'declpk@gmail.com',
+    mobile: '+92 337 7486486',
   },
 ]
 
+const SUBJECT_LABELS = {
+  general: 'General Inquiry',
+  project: 'Project Discussion',
+  partnership: 'Partnership',
+  training: 'Training / Internship enquiry',
+}
+
 export default function Contact() {
+  const subjectRef = useRef(null)
+
+  useEffect(() => {
+    if (typeof window === 'undefined') return
+    const params = new URLSearchParams(window.location.search)
+    const subject = params.get('subject')
+    if (subject && subjectRef.current) {
+      // Select the matching option if it exists
+      const select = subjectRef.current
+      const option = Array.from(select.options).find((o) => o.value === subject)
+      if (option) {
+        select.value = subject
+      } else {
+        // If the query param value doesn't match an existing option,
+        // add a temporary option at the top
+        const tempOption = document.createElement('option')
+        tempOption.value = subject
+        tempOption.textContent = SUBJECT_LABELS[subject] || subject
+        tempOption.selected = true
+        select.insertBefore(tempOption, select.firstChild)
+      }
+    }
+  }, [])
+
   return (
     <Layout
       title="Contact Us – DECL | Developex Engineering & Construction (Pvt) Ltd"
-      description="Get in touch with DECL — 19 D, Commercial Area, Sector D DHA Phase 6, Lahore. Call (042) 37180101 or email declpk@gmail.com."
+      description="Get in touch with DECL — head office in Wapda Town, Lahore, branch office in DHA Phase 8, Lahore. Call +92 42 37180101 or email declpk@gmail.com."
+      canonicalUrl="https://www.decl.com.pk/contact/"
+      ogImage="/media/hero-contact.jpg"
+      ogType="website"
+      breadcrumbs={[
+        { name: 'Home', url: 'https://www.decl.com.pk/' },
+        { name: 'Contact', url: 'https://www.decl.com.pk/contact/' },
+      ]}
     >
       {/* PAGE HERO */}
       <section className="page-hero">
-        <div className="page-hero-bg"></div>
+        <div className="page-hero-bg page-hero-contact"></div>
         <div className="page-hero-overlay"></div>
         <div className="page-hero-inner">
           <div className="page-hero-breadcrumb">
@@ -90,7 +127,7 @@ export default function Contact() {
                 <div className="contact-info-icon"><SvgIcon name="phone" size={16} /></div>
                 <div>
                   <div className="contact-info-label">Phone</div>
-                  <div className="contact-info-value">(042) 37180101</div>
+                  <div className="contact-info-value">+92 42 37180101</div>
                 </div>
               </div>
               <div className="contact-info-item">
@@ -104,7 +141,7 @@ export default function Contact() {
                 <div className="contact-info-icon"><SvgIcon name="location-dot" size={16} /></div>
                 <div>
                   <div className="contact-info-label">Address</div>
-                  <div className="contact-info-value">19 D, Commercial Area, Sector D DHA Phase 6, Lahore, Pakistan</div>
+                  <div className="contact-info-value">Wapda Town, Lahore, Punjab, Pakistan (Head Office)</div>
                 </div>
               </div>
               <div className="contact-info-item">
@@ -152,11 +189,17 @@ export default function Contact() {
                   </div>
                   <div className="form-group">
                     <label className="form-label" htmlFor="subject">Subject</label>
-                    <select id="subject" name="subject" className="form-select">
+                    <select
+                      id="subject"
+                      name="subject"
+                      className="form-select"
+                      ref={subjectRef}
+                    >
                       <option value="">Select a subject</option>
                       <option value="general">General Inquiry</option>
                       <option value="project">Project Discussion</option>
                       <option value="partnership">Partnership</option>
+                      <option value="training">Training / Internship enquiry</option>
                     </select>
                   </div>
                 </div>
@@ -226,18 +269,18 @@ export default function Contact() {
           <div className="section-header reveal">
             <span className="section-label">Find Us</span>
             <h2 className="section-title">Our Location</h2>
-            <p className="section-intro">Visit our head office at 19 D, Commercial Area, Sector D DHA Phase 6, Lahore — we're ready to discuss your next project.</p>
+            <p className="section-intro">Visit our head office in Wapda Town, Lahore — we're ready to discuss your next project.</p>
           </div>
           <div className="reveal" style={{ borderRadius: 14, overflow: 'hidden', boxShadow: '0 8px 28px rgba(26,58,92,0.12)' }}>
             <iframe
-              src="https://www.google.com/maps?q=Developex+Engineering+%26+Construction+(Pvt)+Ltd+(DECL),+Lahore,+Pakistan&output=embed&z=17"
+              src="https://www.google.com/maps?q=Developex+Engineering+%26+Construction+(Pvt)+Ltd+(DECL),+Wapda+Town,+Lahore,+Pakistan&output=embed&z=15"
               width="100%"
               height="400"
               style={{ border: 0, display: 'block' }}
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="DECL Head Office - 19 D, Commercial Area, Sector D DHA Phase 6, Lahore"
+              title="DECL Head Office - Wapda Town, Lahore"
             ></iframe>
           </div>
         </div>
@@ -254,7 +297,7 @@ export default function Contact() {
           </div>
           <div className="cta-actions">
             <a href="mailto:declpk@gmail.com" className="btn-white">Get in Touch <SvgIcon name="arrow-right" size={16} /></a>
-            <span className="cta-note">declpk@gmail.com{'\u00A0'}·{'\u00A0'}(042) 37180101{'\u00A0'}·{'\u00A0'}DHA Phase 6, Lahore</span>
+            <span className="cta-note">declpk@gmail.com{'\u00A0'}·{'\u00A0'}+92 42 37180101{'\u00A0'}·{'\u00A0'}Wapda Town, Lahore</span>
           </div>
         </div>
       </section>

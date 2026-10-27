@@ -1,6 +1,8 @@
-import { useState, useEffect } from 'react'
 import Layout from '../components/Layout'
+import MediaVideo from '../components/MediaVideo'
 import Link from 'next/link'
+
+const SITE_URL = 'https://www.decl.com.pk'
 
 const SvgIcon = ({ name, size }) => {
   const s = size || 20
@@ -9,14 +11,11 @@ const SvgIcon = ({ name, size }) => {
     'fa-bullseye': <svg {...props}><circle cx="12" cy="12" r="10" /><circle cx="12" cy="12" r="6" /><circle cx="12" cy="12" r="2" /></svg>,
     'fa-eye': <svg {...props}><path d="M1 12s4-8 11-8 11 8 11 8-4 8-11 8-11-8-11-8z" /><circle cx="12" cy="12" r="3" /></svg>,
     'fa-handshake': <svg {...props}><path d="M20.42 4.58a5.4 5.4 0 0 0-7.65 0l-.77.78-.77-.78a5.4 5.4 0 0 0-7.65 0C1.46 6.7 1.33 10.28 4 13l8 8 8-8c2.67-2.72 2.54-6.3.42-8.42z" /></svg>,
-    'fa-trophy': <svg {...props}><path d="M6 9H4.5a2.5 2.5 0 0 1 0-5H6" /><path d="M18 9h1.5a2.5 2.5 0 0 0 0-5H18" /><path d="M6 5V3h12v2" /><path d="M6 5a6 6 0 0 0 12 0" /><path d="M12 15v3" /><path d="M8 21h8" /><path d="M12 18a4 4 0 0 0 4-4" /><path d="M8 14a4 4 0 0 0 4 4" /></svg>,
     'fa-shield': <svg {...props}><path d="M12 2l8 3v7a8 8 0 0 1-8 7 8 8 0 0 1-8-7V5l8-3z" /></svg>,
-    'fa-user-tie': <svg {...props}><path d="M16 21v-2a4 4 0 0 0-4-4H6a4 4 0 0 0-4 4v2" /><circle cx="8" cy="7" r="4" /><path d="M16 11l2 2 4-4" /><path d="M16 21v-2" /></svg>,
     'fa-clock': <svg {...props}><circle cx="12" cy="12" r="10" /><polyline points="12 6 12 12 16 14" /></svg>,
     'fa-leaf': <svg {...props}><path d="M12 3c0 0 8 2 8 9s-8 9-8 9" /><path d="M12 3c0 0-8 2-8 9s8 9 8 9" /><path d="M12 3v18" /></svg>,
     'fa-hand-holding-dollar': <svg {...props}><path d="M4 14h-1a2 2 0 0 0-2 2v5a2 2 0 0 0 2 2h2" /><path d="M20 14h1a2 2 0 0 1 2 2v5a2 2 0 0 1-2 2h-2" /><path d="M12 7a3 3 0 1 0 0-6 3 3 0 0 0 0 6z" /><path d="M12 7v10" /><path d="M9 11h6" /></svg>,
-    'fa-star': <svg {...props}><polygon points="12 2 15.09 8.26 22 9.27 17 14.14 18.18 21.02 12 17.77 5.82 21.02 7 14.14 2 9.27 8.91 8.26 12 2" /></svg>,
-    'fa-location-dot': <svg {...props}><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" /><circle cx="12" cy="10" r="3" /></svg>,
+    'fa-location-dot': <svg {...props}><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"/><circle cx="12" cy="10" r="3"/></svg>,
     'fa-phone': <svg {...props}><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z" /></svg>,
     'fa-envelope': <svg {...props}><rect x="2" y="4" width="20" height="16" rx="2" /><path d="M2 4l10 8 10-8" /></svg>,
     'fa-arrow-right': <svg {...props}><line x1="5" y1="12" x2="19" y2="12" /><polyline points="12 5 19 12 12 19" /></svg>,
@@ -27,50 +26,43 @@ const SvgIcon = ({ name, size }) => {
   return icons[name] || <svg {...props}><circle cx="12" cy="12" r="10" /></svg>
 }
 
-const TESTIMONIALS = [
-  {
-    quote: 'DECL transformed our vision into reality. Their team\'s professionalism and attention to detail on our Gulberg commercial project was exceptional. Completed 3 weeks ahead of schedule.',
-    name: 'Muhammad Ali',
-    role: 'CEO, Al-Rashid Developers',
-    location: 'Lahore',
-    avatar: '',
-  },
-  {
-    quote: 'Having served 30 years in FWO, I know quality infrastructure when I see it. DECL\'s work on the Rawalpindi Cantonment project stands out for its durability and timely execution. Highly recommended.',
-    name: 'Brig (R) Tariq Mahmood',
-    role: 'Former Director',
-    location: 'FWO, Rawalpindi',
-    avatar: '',
-  },
-  {
-    quote: 'DECL provided specialized manpower for our Clifton high-rise in Karachi. Skilled, punctual, and safety-conscious — exactly what my site needed. Will definitely work with them again.',
-    name: 'Engr. Shahid Javed',
-    role: 'Managing Director',
-    location: 'Sindh Infrastructure Co., Karachi',
-    avatar: '',
-  },
-]
-
 export default function About() {
-  const [testIndex, setTestIndex] = useState(0)
-
-  useEffect(() => {
-    const interval = setInterval(() => {
-      setTestIndex(prev => (prev + 1) % TESTIMONIALS.length)
-    }, 5000)
-    return () => clearInterval(interval)
-  }, [])
-
-  const t = TESTIMONIALS[testIndex]
-
   return (
     <Layout
       title="About Us – DECL | Developex Engineering & Construction (Pvt) Ltd"
-      description="Learn about DECL — our mission, team, and track record in engineering and construction across Pakistan."
+      description="Learn about DECL — a Pakistan-based engineering and construction firm registered with PEC, SECP and FBR. Headquartered in Wapda Town, Lahore with branches in DHA Phase 8 and Gujranwala."
+      canonicalUrl={SITE_URL + '/about/'}
+      ogImage="/media/hero-about.jpg"
+      ogType="website"
+      breadcrumbs={[
+        { name: 'Home', url: SITE_URL + '/' },
+        { name: 'About Us', url: SITE_URL + '/about/' },
+      ]}
+      structuredData={[
+        {
+          '@context': 'https://schema.org',
+          '@type': 'AboutPage',
+          name: 'About DECL',
+          description: 'Learn about Developex Engineering & Construction (Private) Limited — who we are, what we do, and how to reach us.',
+          mainEntity: {
+            '@type': 'Organization',
+            name: 'Developex Engineering & Construction (Private) Limited',
+            alternateName: 'DECL',
+            foundingDate: '2020',
+            address: {
+              '@type': 'PostalAddress',
+              streetAddress: 'Wapda Town',
+              addressLocality: 'Lahore',
+              addressRegion: 'Punjab',
+              addressCountry: 'PK',
+            },
+          },
+        },
+      ]}
     >
       {/* PAGE HERO */}
       <section className="page-hero">
-        <div className="page-hero-bg"></div>
+        <div className="page-hero-bg page-hero-about"></div>
         <div className="page-hero-overlay"></div>
         <div className="page-hero-inner">
           <div className="page-hero-breadcrumb">
@@ -86,20 +78,30 @@ export default function About() {
         <div className="container">
           <div className="about-intro-grid reveal">
             <div className="about-intro-img">
-              <img src="/media/garden.png" alt="DECL garden and landscaping project" loading="lazy" />
-            </div>
-            <div className="about-intro-img tall">
-              <img src="/media/housekitchen.png" alt="DECL residential interior project" loading="lazy" />
+              <img src="/media/ConstructionDECL.png" alt="DECL reinforced concrete structure under construction" loading="lazy" width="939" height="553" />
             </div>
             <div className="about-intro-content">
               <span className="section-label">Who We Are</span>
               <h2 className="section-title">Company Overview</h2>
-              <p className="section-intro">Headquartered at 19 D, Commercial Area, Sector D DHA Phase 6, Lahore, Developex Engineering {'&'} Construction (Private) Limited delivers turnkey construction, infrastructure development, and professional facility management across Pakistan. Under the leadership of our CEO, <strong>Atiq Ur Rehman</strong>, DECL bridges heavy civil engineering with elite project execution, unmatched safety, and complete client satisfaction.</p>
-              <p className="section-intro" style={{ marginTop: 16 }}>Founded on a commitment to quality and innovation, we have grown into a trusted partner for government agencies, private developers, and industrial clients. Our team of experienced engineers, project managers, and skilled workforce brings world-class standards to every project we undertake.</p>
+              <p className="section-intro">Headquartered in Wapda Town, Lahore, Developex Engineering {'&'} Construction (Private) Limited delivers turnkey construction, infrastructure development, and professional facility management across Pakistan. DECL bridges heavy civil engineering with modern project execution, rigorous safety, and complete client satisfaction.</p>
+              <p className="section-intro" style={{ marginTop: 16 }}>Founded in 2020 on a commitment to quality and innovation, we've grown into a trusted partner for government agencies, private developers, and industrial clients. Our team of experienced engineers, project managers, and skilled workforce brings world-class standards to every project we undertake — with the agility and client focus of a modern firm.</p>
               <div style={{ marginTop: 28 }}>
                 <Link href="/contact" className="btn-primary">Get in Touch <SvgIcon name="fa-arrow-right" size={14} /></Link>
               </div>
             </div>
+          </div>
+
+          <div className="brand-film reveal">
+            <MediaVideo
+              src="/media/decl-logo-intro.mp4"
+              className="brand-film-video"
+              loop={false}
+              playOnce
+              label="DECL brand introduction: the Developex Engineering and Construction logo"
+            />
+            <p className="brand-film-caption">
+              Our identity in one short film — Developex Engineering {'&'} Construction (Pvt) Ltd.
+            </p>
           </div>
         </div>
       </section>
@@ -134,30 +136,6 @@ export default function About() {
 
       <div className="section-divider"></div>
 
-      {/* STATS */}
-      <section className="stats-banner">
-        <div className="stats-grid reveal">
-          <div className="stat-item">
-            <div className="stat-num"><span style={{ whiteSpace: 'nowrap' }}>10<span className="acc">+</span></span></div>
-            <div className="stat-label">Years of Experience</div>
-          </div>
-          <div className="stat-item">
-            <div className="stat-num"><span style={{ whiteSpace: 'nowrap' }}>35<span className="acc">+</span></span></div>
-            <div className="stat-label">Projects Delivered</div>
-          </div>
-          <div className="stat-item">
-            <div className="stat-num"><span style={{ whiteSpace: 'nowrap' }}>80<span className="acc">+</span></span></div>
-            <div className="stat-label">Skilled Professionals</div>
-          </div>
-          <div className="stat-item">
-            <div className="stat-num"><span style={{ whiteSpace: 'nowrap' }}>8<span className="acc">+</span></span></div>
-            <div className="stat-label">Industry Awards</div>
-          </div>
-        </div>
-      </section>
-
-      <div className="section-divider"></div>
-
       {/* KEY FEATURES */}
       <section className="features-section">
         <div className="container">
@@ -168,19 +146,9 @@ export default function About() {
           </div>
           <div className="features-grid reveal">
             <div className="feature-card">
-              <div className="feature-card-icon"><SvgIcon name="fa-trophy" size={18} /></div>
-              <div className="feature-card-title">Proven Track Record</div>
-              <div className="feature-card-desc">10+ years of successful project delivery across Pakistan's most demanding infrastructure and construction sectors.</div>
-            </div>
-            <div className="feature-card">
               <div className="feature-card-icon"><SvgIcon name="fa-shield" size={18} /></div>
               <div className="feature-card-title">Safety First Culture</div>
               <div className="feature-card-desc">Internationally recognized safety protocols and a zero-incident approach on every project site.</div>
-            </div>
-            <div className="feature-card">
-              <div className="feature-card-icon"><SvgIcon name="fa-user-tie" size={18} /></div>
-              <div className="feature-card-title">Expert Leadership</div>
-              <div className="feature-card-desc">Atiq Ur Rehman leads a highly qualified team of engineers, project managers, and skilled workforce.</div>
             </div>
             <div className="feature-card">
               <div className="feature-card-icon"><SvgIcon name="fa-clock" size={18} /></div>
@@ -203,114 +171,40 @@ export default function About() {
 
       <div className="section-divider"></div>
 
-      {/* FEATURED SUCCESS STORY — NHA */}
-      <section style={{ padding: '96px 0', background: '#fff' }}>
-        <div className="container">
-          <div className="reveal" style={{ maxWidth: 900, margin: '0 auto' }}>
-            <div style={{ display: 'flex', alignItems: 'flex-start', gap: 36, background: 'var(--navy-light)', borderRadius: 'var(--radius-lg)', padding: 44, border: '1px solid var(--border)' }}>
-              <div style={{ flexShrink: 0, width: 100, height: 100, background: 'var(--navy)', borderRadius: 'var(--radius-md)', display: 'flex', alignItems: 'center', justifyContent: 'center', flexDirection: 'column', color: '#fff', textAlign: 'center', padding: 12 }}>
-                <SvgIcon name="fa-certificate" size={28} />
-                <div style={{ fontSize: 9, fontWeight: 700, letterSpacing: 1.5, textTransform: 'uppercase', color: 'var(--amber)', marginTop: 6 }}>NHA</div>
-              </div>
-              <div style={{ flex: 1 }}>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 12, marginBottom: 8 }}>
-                  <span style={{ fontSize: 10, fontWeight: 700, letterSpacing: 2.5, textTransform: 'uppercase', color: 'var(--amber)' }}>Featured Success Story</span>
-                  <span style={{ fontSize: 10, fontWeight: 600, color: 'var(--text-muted)', background: 'var(--bg)', padding: '3px 10px', borderRadius: 'var(--radius-sm)' }}>Public Sector</span>
-                </div>
-                <h3 style={{ fontFamily: "'Barlow',sans-serif", fontSize: 24, fontWeight: 700, color: 'var(--navy)', marginBottom: 12, lineHeight: 1.2 }}>G-11 Road Infrastructure — Islamabad</h3>
-                <blockquote style={{ fontSize: 16, color: 'var(--text)', lineHeight: 1.8, fontStyle: 'italic', marginBottom: 20, borderLeft: '3px solid var(--amber)', paddingLeft: 20 }}>
-                  &ldquo;We partnered with DECL for the G-11 road infrastructure project in Islamabad. Their engineering precision and safety standards exceeded NHA requirements. A reliable partner for public-sector work.&rdquo;
-                </blockquote>
-                <div style={{ display: 'flex', alignItems: 'center', gap: 14 }}>
-                  <div style={{ width: 48, height: 48, borderRadius: '50%', background: 'var(--amber)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: 18, color: '#fff', flexShrink: 0 }}>A</div>
-                  <div>
-                    <div style={{ fontSize: 15, fontWeight: 700, color: 'var(--navy)' }}>Ayesha Khan</div>
-                    <div style={{ fontSize: 12, color: 'var(--text-muted)' }}>Project Director, National Highway Authority</div>
-                  </div>
-                </div>
-              </div>
-            </div>
-          </div>
-        </div>
-      </section>
-
-      {/* TESTIMONIALS */}
-      <section className="testimonials-section">
-        <div className="testimonials-bg"></div>
-        <div className="testimonials-overlay"></div>
-        <div className="testimonials-inner reveal">
-          <div className="testimonials-label">Client Testimonials</div>
-          <h2 className="testimonials-title">What Our Clients Say</h2>
-          <div className="testimonial-card">
-            <div className="testimonial-stars">
-              <SvgIcon name="fa-star" size={16} />
-              <SvgIcon name="fa-star" size={16} />
-              <SvgIcon name="fa-star" size={16} />
-              <SvgIcon name="fa-star" size={16} />
-              <SvgIcon name="fa-star" size={16} />
-            </div>
-            <div className="testimonial-quote">{t.quote}</div>
-            <div className="testimonial-author">
-              {t.avatar && <img className="testimonial-avatar" src={t.avatar} alt={t.name} />}
-              {!t.avatar && <div style={{ width: 52, height: 52, borderRadius: '50%', background: 'var(--amber)', display: 'flex', alignItems: 'center', justifyContent: 'center', fontWeight: 700, fontSize: 20, color: '#fff', flexShrink: 0 }}>{t.name.charAt(0)}</div>}
-              <div>
-                <div className="testimonial-name">{t.name}</div>
-                <div className="testimonial-role">{t.role}</div>
-                <div className="testimonial-location">{t.location}</div>
-              </div>
-            </div>
-          </div>
-          <div className="testimonial-nav">
-            {TESTIMONIALS.map((_, i) => (
-              <button
-                key={i}
-                className={`testimonial-dot${i === testIndex ? ' active' : ''}`}
-                onClick={() => setTestIndex(i)}
-              ></button>
-            ))}
-          </div>
-        </div>
-      </section>
-
-      <div className="section-divider"></div>
-
       {/* LOCATIONS */}
       <section className="locations-section">
         <div className="container">
           <div className="section-header reveal">
             <span className="section-label">Our Offices</span>
             <h2 className="section-title">Our Locations</h2>
-            <p className="section-intro">Visit our offices across Pakistan or get in touch with our team for your next project.</p>
+            <p className="section-intro">Our head office and branch offices across Punjab, with projects delivered nationwide. Visit an office or get in touch with our team for your next project.</p>
           </div>
           <div className="locations-grid reveal">
             <div className="location-card">
-              <div className="location-city">Lahore <span style={{ fontSize: 13, color: 'var(--amber)', fontWeight: 600 }}>(Head Office)</span></div>
-              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>19 D, Commercial Area, Sector D DHA Phase 6, Lahore, Pakistan</span></div>
-              <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>(042) 37180101</span></div>
+              <div className="location-city">Wapda Town, Lahore <span style={{ fontSize: 13, color: 'var(--amber)', fontWeight: 600 }}>(Head Office)</span></div>
+              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>Wapda Town, Lahore, Punjab, Pakistan</span></div>
+              <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>+92 42 37180101</span></div>
               <div className="location-detail"><SvgIcon name="fa-envelope" size={13} /><span>declpk@gmail.com</span></div>
               <a href="https://wa.me/923377486486" className="location-btn">Get In Touch <SvgIcon name="fa-arrow-right" size={13} /></a>
             </div>
             <div className="location-card">
-              <div className="location-city">Islamabad</div>
-              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>45-B, Sector G-11/3, Islamabad 44000</span></div>
-              <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>+92-51-1234567</span></div>
+              <div className="location-city">DHA Phase 8, Lahore <span style={{ fontSize: 13, color: 'var(--amber)', fontWeight: 600 }}>(Branch Office)</span></div>
+              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>137 A, Phase 8 DHA, Lahore, Pakistan</span></div>
+              <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>+92 42 37180101</span></div>
               <div className="location-detail"><SvgIcon name="fa-envelope" size={13} /><span>declpk@gmail.com</span></div>
               <a href="https://wa.me/923377486486" className="location-btn">Get In Touch <SvgIcon name="fa-arrow-right" size={13} /></a>
             </div>
             <div className="location-card">
-              <div className="location-city">Karachi</div>
-              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>78-C, Clifton Block 5, Karachi 75600</span></div>
-              <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>+92-21-1234567</span></div>
+              <div className="location-city">DHA, Gujranwala <span style={{ fontSize: 13, color: 'var(--amber)', fontWeight: 600 }}>(Branch Office)</span></div>
+              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>DHA, Gujranwala, Punjab, Pakistan</span></div>
+              <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>+92 337 7486486</span></div>
               <div className="location-detail"><SvgIcon name="fa-envelope" size={13} /><span>declpk@gmail.com</span></div>
               <a href="https://wa.me/923377486486" className="location-btn">Get In Touch <SvgIcon name="fa-arrow-right" size={13} /></a>
             </div>
-            <div className="location-card">
-              <div className="location-city">Peshawar</div>
-              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>12-A, University Road, Peshawar 25000</span></div>
-              <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>+92-91-1234567</span></div>
-              <div className="location-detail"><SvgIcon name="fa-envelope" size={13} /><span>declpk@gmail.com</span></div>
-              <a href="https://wa.me/923377486486" className="location-btn">Get In Touch <SvgIcon name="fa-arrow-right" size={13} /></a>
-            </div>
+          </div>
+          <div className="locations-note reveal">
+            <SvgIcon name="fa-location-dot" size={14} />
+            <span>These are our offices. We also take on projects in cities and regions across Pakistan — reach out and we will confirm whether we can service your location.</span>
           </div>
         </div>
       </section>
@@ -327,7 +221,7 @@ export default function About() {
               <div className="cert-icon"><SvgIcon name="fa-certificate" size={20} /></div>
               <div>
                 <div className="cert-name">Pakistan Engineering Council</div>
-                <div className="cert-desc">PEC Registered · Category C-A</div>
+                <div className="cert-desc">PEC Registered · Category C-4</div>
               </div>
             </div>
             <div className="cert-item">
@@ -355,11 +249,11 @@ export default function About() {
         <div className="cta-inner reveal">
           <div>
             <h2 className="cta-title">Ready to work with us?</h2>
-            <p className="cta-sub">Partner with DECL for your next infrastructure or construction project. Our teams are ready to deliver — on time, on budget, and to the highest international standards.</p>
+            <p className="cta-sub">We're taking on new projects. Whether it's a commercial build, infrastructure upgrade, or specialized manpower — our teams are ready to deliver on time, on budget, to international standards.</p>
           </div>
           <div className="cta-actions">
-            <a href="mailto:declpk@gmail.com" className="btn-white">Get in Touch <SvgIcon name="fa-arrow-right" size={14} /></a>
-            <span className="cta-note">declpk@gmail.com{'\u00A0'}·{'\u00A0'}(042) 37180101{'\u00A0'}·{'\u00A0'}Lahore</span>
+            <a href="mailto:declpk@gmail.com" className="btn-white">Start a Conversation <SvgIcon name="fa-arrow-right" size={14} /></a>
+            <span className="cta-note">declpk@gmail.com{'\u00A0'}·{'\u00A0'}+92 42 37180101{'\u00A0'}·{'\u00A0'}Lahore</span>
           </div>
         </div>
       </section>

@@ -1,14 +1,23 @@
 import Layout from '../components/Layout'
 import Link from 'next/link'
 
+const SITE_URL = 'https://www.decl.com.pk'
+
 export default function Privacy() {
   return (
     <Layout
       title="Privacy Policy – DECL | Developex Engineering & Construction (Pvt) Ltd"
-      description="Privacy Policy for Developex Engineering & Construction (Pvt) Ltd."
+      description="Privacy Policy for Developex Engineering & Construction (Private) Limited. Learn how DECL collects, uses, and protects your personal data."
+      canonicalUrl={SITE_URL + '/privacy/'}
+      ogImage="/media/hero-services.jpg"
+      ogType="website"
+      breadcrumbs={[
+        { name: 'Home', url: SITE_URL + '/' },
+        { name: 'Privacy Policy', url: SITE_URL + '/privacy/' },
+      ]}
     >
       <section className="page-hero">
-        <div className="page-hero-bg"></div>
+        <div className="page-hero-bg page-hero-privacy"></div>
         <div className="page-hero-overlay"></div>
         <div className="page-hero-inner">
           <div className="page-hero-breadcrumb">
@@ -46,7 +55,7 @@ export default function Privacy() {
             <p>You have the right to request access to, correction of, or deletion of your personal data held by us. To exercise these rights, please contact us at declpk@gmail.com.</p>
 
             <h2>Contact Us</h2>
-            <p>If you have any questions about this Privacy Policy, please contact us at declpk@gmail.com or call (042) 37180101.</p>
+            <p>If you have any questions about this Privacy Policy, please contact us at declpk@gmail.com or call +92 42 37180101.</p>
           </div>
         </div>
       </section>

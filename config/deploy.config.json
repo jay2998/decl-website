@@ -1,0 +1,95 @@
+{
+  "_comment": [
+    "SINGLE SOURCE OF TRUTH for the cPanel deployment.",
+    "Everything below is consumed by scripts/post-build.ps1 (which generates",
+    "frontend/out/.htaccess) and scripts/package-deploy.ps1 (which builds the",
+    "two .tar.gz upload artifacts).",
+    "Do NOT hand-edit .htaccess on the server - change it here and redeploy,",
+    "otherwise the next build silently overwrites your change."
+  ],
+
+  "site": {
+    "host": "decl.com.pk",
+    "documentRoot": "public_html",
+    "indexFile": "index.html"
+  },
+
+  "maintenance": {
+    "_comment": [
+      "enabled: true  -> every visitor who is NOT on the allowlist sees the",
+      "                  maintenance page. You and your devices see the site.",
+      "enabled: false -> the whole site is public (go live).",
+      "",
+      "allowlist: add your own public IP or subnet, e.g.",
+      "            \"203.0.113.10\"      exact address",
+      "            \"203.0.113.0/24\"    whole /24 subnet",
+      "            \"::1\"              IPv6 loopback",
+      "            \"re:^2001:db8\"     raw regex escape hatch",
+      "Run  .\\tools\\allow-ip.ps1 -Ip <your-ip>  to add one and rebuild."
+    ],
+
+    "enabled": true,
+    "page": "/maintenance.html",
+    "statusCode": 503,
+    "retryAfterSeconds": 3600,
+    "noindex": true,
+
+    "allowlist": [
+      "127.0.0.1",
+      "::1",
+      "205.164.152.89",
+      "205.164.154.117",
+      "59.103.118.209"
+    ],
+
+    "_allowlistExtraRegex_comment": "Advanced escape hatch. Use sparingly; every entry here is trusted verbatim as a regex fragment.",
+    "allowlistExtraRegex": [],
+
+    "_trustProxyHeaders_comment": [
+      "true adds Cloudflare / reverse-proxy aware checks so the allowlist still",
+      "works if the new host sits behind a proxy. This makes a spoofed",
+      "X-Forwarded-For header sufficient to bypass the gate, so it stays false",
+      "while the maintenance gate is on: strict gating only works when",
+      "REMOTE_ADDR is the only thing trusted.",
+      "Set true ONLY if decl.com.pk is served through Cloudflare or a load",
+      "balancer, and only if that proxy overwrites (not appends to) the client",
+      "headers."
+    ],
+    "trustProxyHeaders": false,
+
+    "bypassPaths": [
+      "/maintenance.html",
+      "/api/config.php"
+    ],
+
+    "bypassExtensions": [
+      "css", "js", "mjs", "map",
+      "png", "jpg", "jpeg", "gif", "ico", "svg", "webp", "avif",
+      "woff", "woff2", "ttf", "eot",
+      "mp4", "webm", "mp3",
+      "pdf", "txt", "xml", "webmanifest"
+    ]
+  },
+
+  "assets": {
+    "_comment": [
+      "Next.js emits its JS/CSS into _next/. Some shared hosts 404 on that",
+      "directory, so post-build.ps1 relocates it to media/next/ and rewrites",
+      "every reference. The .htaccess also keeps 301 redirects for the old",
+      "_next/, next-assets/ and app/ prefixes so stale cached pages still work."
+    ],
+    "sourceDir": "_next",
+    "targetDir": "media/next",
+    "legacyRedirects": [
+      { "from": "_next/", "to": "media/next/" },
+      { "from": "next-assets/", "to": "media/next/" },
+      { "from": "app/", "to": "media/next/" }
+    ]
+  },
+
+  "caching": {
+    "_comment": "Long immutable cache on fingerprinted assets only. HTML must stay revalidated or deploys will not appear.",
+    "assetMaxAge": 31536000,
+    "htmlMaxAge": 0
+  }
+}

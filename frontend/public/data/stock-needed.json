@@ -1,0 +1,232 @@
+{
+  "status": "completed_download",
+  "note": "Stock images have been downloaded, processed, and added to gallery.json. Photographer credits are in stock-credits.json.",
+  "required": [
+    {
+      "service": "01-project-management",
+      "queries": [
+        "project manager reviewing construction plans",
+        "construction schedule gantt chart"
+      ],
+      "count_per_query": "1-2",
+      "links": [
+        "https://www.pexels.com/search/project%20manager%20reviewing%20construction%20plans/",
+        "https://unsplash.com/s/photos/project-manager-reviewing-construction-plans",
+        "https://www.pexels.com/search/construction%20schedule%20gantt%20chart/",
+        "https://unsplash.com/s/photos/construction-schedule-gantt-chart"
+      ]
+    },
+    {
+      "service": "04-mechanical",
+      "queries": [
+        "mechanical engineering machinery parts",
+        "hvac air handling unit ductwork"
+      ],
+      "count_per_query": "1-2",
+      "links": [
+        "https://www.pexels.com/search/mechanical%20engineering%20machinery%20parts/",
+        "https://unsplash.com/s/photos/mechanical-engineering-machinery-parts",
+        "https://www.pexels.com/search/hvac%20air%20handling%20unit%20ductwork/",
+        "https://unsplash.com/s/photos/hvac-air-handling-unit-ductwork"
+      ]
+    },
+    {
+      "service": "06-chemical",
+      "queries": [
+        "paint buckets and brushes construction",
+        "waterproofing membrane construction"
+      ],
+      "count_per_query": "1-2",
+      "links": [
+        "https://www.pexels.com/search/paint%20buckets%20and%20brushes%20construction/",
+        "https://unsplash.com/s/photos/paint-buckets-and-brushes-construction",
+        "https://www.pexels.com/search/waterproofing%20membrane%20construction/",
+        "https://unsplash.com/s/photos/waterproofing-membrane-construction"
+      ]
+    },
+    {
+      "service": "07-agricultural",
+      "queries": [
+        "drip irrigation field",
+        "sprinkler irrigation crops"
+      ],
+      "count_per_query": "1-2",
+      "links": [
+        "https://www.pexels.com/search/drip%20irrigation%20field/",
+        "https://unsplash.com/s/photos/drip-irrigation-field",
+        "https://www.pexels.com/search/sprinkler%20irrigation%20crops/",
+        "https://unsplash.com/s/photos/sprinkler-irrigation-crops"
+      ]
+    },
+    {
+      "service": "08-water-resources",
+      "queries": [
+        "reservoir dam water",
+        "drainage channel construction"
+      ],
+      "count_per_query": "1-2",
+      "links": [
+        "https://www.pexels.com/search/reservoir%20dam%20water/",
+        "https://unsplash.com/s/photos/reservoir-dam-water",
+        "https://www.pexels.com/search/drainage%20channel%20construction/",
+        "https://unsplash.com/s/photos/drainage-channel-construction"
+      ]
+    },
+    {
+      "service": "09-environmental",
+      "queries": [
+        "landscape garden lawn",
+        "rockery garden design",
+        "fountain garden",
+        "water filtration plant",
+        "solid waste management recycling"
+      ],
+      "count_per_query": "1-2",
+      "gallery_target": "6-8 items",
+      "links": [
+        "https://www.pexels.com/search/landscape%20garden%20lawn/",
+        "https://unsplash.com/s/photos/landscape-garden-lawn",
+        "https://www.pexels.com/search/rockery%20garden%20design/",
+        "https://unsplash.com/s/photos/rockery-garden-design",
+        "https://www.pexels.com/search/fountain%20garden/",
+        "https://unsplash.com/s/photos/fountain-garden",
+        "https://www.pexels.com/search/water%20filtration%20plant/",
+        "https://unsplash.com/s/photos/water-filtration-plant",
+        "https://www.pexels.com/search/solid%20waste%20management%20recycling/",
+        "https://unsplash.com/s/photos/solid-waste-management-recycling"
+      ]
+    },
+    {
+      "service": "10-architectural",
+      "queries": [
+        "interior design living room",
+        "office furniture",
+        "home furniture",
+        "house renovation"
+      ],
+      "count_per_query": "1-2",
+      "links": [
+        "https://www.pexels.com/search/interior%20design%20living%20room/",
+        "https://unsplash.com/s/photos/interior-design-living-room",
+        "https://www.pexels.com/search/office%20furniture/",
+        "https://unsplash.com/s/photos/office-furniture",
+        "https://www.pexels.com/search/home%20furniture/",
+        "https://unsplash.com/s/photos/home-furniture",
+        "https://www.pexels.com/search/house%20renovation/",
+        "https://unsplash.com/s/photos/house-renovation"
+      ]
+    },
+    {
+      "service": "11-engineering-management",
+      "queries": [
+        "engineering team meeting plans",
+        "safety inspection construction site"
+      ],
+      "count_per_query": "1-2",
+      "links": [
+        "https://www.pexels.com/search/engineering%20team%20meeting%20plans/",
+        "https://unsplash.com/s/photos/engineering-team-meeting-plans",
+        "https://www.pexels.com/search/safety%20inspection%20construction%20site/",
+        "https://unsplash.com/s/photos/safety-inspection-construction-site"
+      ]
+    },
+    {
+      "service": "13-material-supply",
+      "queries": [
+        "cement bags construction",
+        "crushed stone aggregate",
+        "construction sand",
+        "red clay bricks",
+        "concrete blocks",
+        "kerb stones paving",
+        "steel rebar bundles",
+        "aluminium windows doors",
+        "metal railing",
+        "electrical cables switches"
+      ],
+      "count_per_query": "1",
+      "gallery_target": "10-12 items",
+      "links": [
+        "https://www.pexels.com/search/cement%20bags%20construction/",
+        "https://unsplash.com/s/photos/cement-bags-construction",
+        "https://www.pexels.com/search/crushed%20stone%20aggregate/",
+        "https://unsplash.com/s/photos/crushed-stone-aggregate",
+        "https://www.pexels.com/search/construction%20sand/",
+        "https://unsplash.com/s/photos/construction-sand",
+        "https://www.pexels.com/search/red%20clay%20bricks/",
+        "https://unsplash.com/s/photos/red-clay-bricks",
+        "https://www.pexels.com/search/concrete%20blocks/",
+        "https://unsplash.com/s/photos/concrete-blocks",
+        "https://www.pexels.com/search/kerb%20stones%20paving/",
+        "https://unsplash.com/s/photos/kerb-stones-paving",
+        "https://www.pexels.com/search/steel%20rebar%20bundles/",
+        "https://unsplash.com/s/photos/steel-rebar-bundles",
+        "https://www.pexels.com/search/aluminium%20windows%20doors/",
+        "https://unsplash.com/s/photos/aluminium-windows-doors",
+        "https://www.pexels.com/search/metal%20railing/",
+        "https://unsplash.com/s/photos/metal-railing",
+        "https://www.pexels.com/search/electrical%20cables%20switches/",
+        "https://unsplash.com/s/photos/electrical-cables-switches"
+      ]
+    },
+    {
+      "service": "14-horticulture",
+      "queries": [
+        "hedge trimming garden",
+        "sprinkler garden lawn"
+      ],
+      "count_per_query": "1-2",
+      "links": [
+        "https://www.pexels.com/search/hedge%20trimming%20garden/",
+        "https://unsplash.com/s/photos/hedge-trimming-garden",
+        "https://www.pexels.com/search/sprinkler%20garden%20lawn/",
+        "https://unsplash.com/s/photos/sprinkler-garden-lawn"
+      ]
+    },
+    {
+      "service": "16-engineering-tools-mechanics",
+      "queries": [
+        "engineering measuring tools caliper",
+        "machine spare parts workshop"
+      ],
+      "count_per_query": "1-2",
+      "links": [
+        "https://www.pexels.com/search/engineering%20measuring%20tools%20caliper/",
+        "https://unsplash.com/s/photos/engineering-measuring-tools-caliper",
+        "https://www.pexels.com/search/machine%20spare%20parts%20workshop/",
+        "https://unsplash.com/s/photos/machine-spare-parts-workshop"
+      ]
+    },
+    {
+      "service": "17-training-and-internships",
+      "queries": [
+        "construction apprentice training",
+        "vocational training carpentry"
+      ],
+      "count_per_query": "1-2",
+      "links": [
+        "https://www.pexels.com/search/construction%20apprentice%20training/",
+        "https://unsplash.com/s/photos/construction-apprentice-training",
+        "https://www.pexels.com/search/vocational%20training%20carpentry/",
+        "https://unsplash.com/s/photos/vocational-training-carpentry"
+      ]
+    }
+  ],
+  "processing_requirements": {
+    "destination": "/assets/photos/stock/",
+    "full_max_width": 1600,
+    "thumb_size": "640x480",
+    "thumb_aspect": "4:3",
+    "formats": [
+      "WebP quality ~82",
+      "JPG fallback"
+    ],
+    "sharpening": "light sharpening",
+    "naming_convention": "stock-<service-slug>-<query-slug>-<index>.webp/jpg"
+  },
+  "next_steps": [
+    "Verify images display correctly on the website",
+    "Confirm photographer credits are accurate",
+    "Remove this file after verification"
+  ]
+}

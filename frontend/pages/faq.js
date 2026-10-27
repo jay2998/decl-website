@@ -2,6 +2,8 @@ import { useState } from 'react'
 import Layout from '../components/Layout'
 import Link from 'next/link'
 
+const SITE_URL = 'https://www.decl.com.pk'
+
 const SvgIcon = ({ name, size }) => {
   const s = size || 20
   const props = { width: s, height: s, viewBox: '0 0 24 24', fill: 'none', stroke: 'currentColor', strokeWidth: 2, strokeLinecap: 'round', strokeLinejoin: 'round' }
@@ -23,11 +25,11 @@ const FAQS = [
   },
   {
     q: 'Where is DECL headquartered?',
-    a: 'Our head office is located at 19 D, Commercial Area, Sector D DHA Phase 6, Lahore, Pakistan. We also maintain project offices in Islamabad, Karachi, and Peshawar.',
+    a: 'Our head office is in Wapda Town, Lahore, Pakistan. We also have a branch office at 137 A, Phase 8 DHA, Lahore, and one in DHA, Gujranwala.',
   },
   {
     q: 'How can I request a quote for my project?',
-    a: 'You can call us at (042) 37180101, email declpk@gmail.com, or fill out the contact form on our website. Our team will respond within 24 hours with a preliminary assessment and quote.',
+    a: 'You can call us at +92 42 37180101, email declpk@gmail.com, or fill out the contact form on our website. Our team will respond within 24 hours with a preliminary assessment and quote.',
   },
   {
     q: 'Does DECL work on government and public-sector projects?',
@@ -73,11 +75,20 @@ export default function Faq() {
   const [openIndex, setOpenIndex] = useState(null)
 
   return (
-    <Layout title="FAQ – DECL | Developex Engineering & Construction (Pvt) Ltd"
-            description="Frequently asked questions about DECL's services, registration, project process, and more.">
+    <Layout
+      title="FAQ – DECL | Developex Engineering & Construction (Pvt) Ltd"
+      description="Frequently asked questions about DECL's services, PEC registration, project process, safety standards, contact details and more."
+      canonicalUrl={SITE_URL + '/faq/'}
+      ogImage="/media/hero-services.jpg"
+      ogType="website"
+      breadcrumbs={[
+        { name: 'Home', url: SITE_URL + '/' },
+        { name: 'FAQ', url: SITE_URL + '/faq/' },
+      ]}
+    >
       <section className="page-hero">
-        <div className="page-hero-bg"></div>
-        <div className="page-hero-overlay"></div>
+        <div className="page-hero-bg page-hero-faq"></div>
+        <div className="page-hero-overlay page-hero-overlay-strong"></div>
         <div className="page-hero-inner">
           <div className="page-hero-breadcrumb">
             <Link href="/">Home</Link> / <span>FAQ</span>
@@ -111,7 +122,7 @@ export default function Faq() {
           </div>
           <div className="cta-actions">
             <Link href="/contact" className="btn-white">Contact Us <SvgIcon name="fa-arrow-right" size={16} /></Link>
-            <span className="cta-note">declpk@gmail.com{'\u00A0'}·{'\u00A0'}(042) 37180101</span>
+            <span className="cta-note">declpk@gmail.com{'\u00A0'}·{'\u00A0'}+92 42 37180101</span>
           </div>
         </div>
       </section>

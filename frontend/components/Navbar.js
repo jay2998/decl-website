@@ -5,7 +5,6 @@ const NAV_ITEMS = [
   { label: 'Home', href: '/' },
   { label: 'Services', href: '/services' },
   { label: 'About', href: '/about' },
-  { label: 'Portfolio', href: '/portfolio' },
   { label: 'FAQ', href: '/faq' },
   { label: 'Contact', href: '/contact', cta: true },
 ]
@@ -25,80 +24,132 @@ export default function Navbar() {
   return (
     <nav className={`navbar${scrolled ? ' scrolled' : ''}`}>
       <div className="navbar-inner">
-        <Link href="/" aria-label="DECL Home" className="logo-link">
-          <div className="navbar-logo">
-            <div className="logo-circle">
-              <img src="/media/LogoDECL.png" alt="DECL Logo" />
-            </div>
+        {/* ── Row 1: logo + navigation ── */}
+        <div className="navbar-row">
+          <Link href="/" aria-label="DECL Home" className="logo-link">
+            <span className="logo-circle">
+              <img src="/media/LogoDECL-mark.png" alt="DECL Logo" width="112" height="112" />
+            </span>
             <span className="logo-title">DECL</span>
-            <span className="logo-divider">|</span>
-            <span className="logo-sub">Developex Engineering & Construction</span>
-          </div>
+          </Link>
+
+          <ul className={`nav-links${open ? ' open' : ''}`}>
+            {NAV_ITEMS.map((item) => (
+              <li key={item.href}>
+                {item.cta ? (
+                  <Link href={item.href} className="nav-cta" onClick={close}>
+                    {item.label}
+                  </Link>
+                ) : (
+                  <Link href={item.href} className="nav-link" onClick={close}>
+                    {item.label}
+                  </Link>
+                )}
+              </li>
+            ))}
+          </ul>
+
+          <button
+            className={`nav-toggle${open ? ' active' : ''}`}
+            onClick={() => setOpen(!open)}
+            aria-label="Toggle menu"
+          >
+            <span></span><span></span><span></span>
+          </button>
+        </div>
+
+        {/* ── Row 2 + 3: full company name, then the tagline ── */}
+        <Link href="/" className="navbar-identity">
+          <span className="navbar-company">Developex Engineering &amp; Construction (Pvt) Ltd</span>
+          <span className="navbar-tagline">Innovation &bull; Quality &bull; Optimization</span>
         </Link>
-
-        <ul className={`nav-links${open ? ' open' : ''}`}>
-          {NAV_ITEMS.map((item) => (
-            <li key={item.href}>
-              {item.cta ? (
-                <Link href={item.href} className="nav-cta" onClick={close}>
-                  {item.label}
-                </Link>
-              ) : (
-                <Link href={item.href} className="nav-link" onClick={close}>
-                  {item.label}
-                </Link>
-              )}
-            </li>
-          ))}
-        </ul>
-
-        <button
-          className={`nav-toggle${open ? ' active' : ''}`}
-          onClick={() => setOpen(!open)}
-          aria-label="Toggle menu"
-        >
-          <span></span><span></span><span></span>
-        </button>
       </div>
 
       <style jsx>{`
         .navbar {
           position: fixed; top: 0; left: 0; right: 0; z-index: 1000;
+          /* Solid, so nothing on the page shows through the header. */
           background: #0a1a2e;
           border-bottom: 1px solid rgba(255,255,255,0.06);
+          /* Lighter gold than --amber so the tagline clears WCAG AA on the
+             navy header (8.0:1) and reads as gold, like the badge lettering. */
+          --gold: #e8a13c;
+          --header-live: 190px;
           transition: box-shadow 0.3s ease;
         }
-        .navbar.scrolled { box-shadow: 0 4px 30px rgba(0,0,0,0.35); }
-        .navbar-inner {
-          max-width: 1200px; margin: 0 auto; padding: 0 48px;
-          display: flex; align-items: center; justify-content: space-between;
-          height: 80px;
+        .navbar.scrolled {
+          box-shadow: 0 4px 30px rgba(0,0,0,0.45);
+          --header-live: 148px;
         }
-        .navbar { min-height: 80px; }
+        .navbar-inner {
+          max-width: 1200px; margin: 0 auto; padding: 12px 48px 14px;
+          min-height: var(--header-live);
+          transition: padding 0.3s ease;
+        }
+        .navbar-row {
+          display: flex; align-items: center; justify-content: space-between;
+          gap: 24px; min-height: 112px;
+          transition: min-height 0.3s ease;
+        }
+
         /* ── Logo ── */
-        .logo-link { display: inline-flex; align-items: center; text-decoration: none; flex-shrink: 0; }
-        .navbar-logo {
-          display: flex; align-items: center; gap: 12px;
-          flex-wrap: nowrap; white-space: nowrap;
+        /* next/link does not receive the styled-jsx scoping class, so these two
+           anchors are styled through :global() like .nav-link below. */
+        .navbar-row :global(.logo-link) {
+          display: inline-flex; align-items: center; gap: 18px;
+          text-decoration: none; flex-shrink: 0;
         }
         .logo-circle {
-          width: 54px; height: 54px; flex-shrink: 0;
-          border-radius: 50%; background: #fff;
-          border: 3px solid #c8762a;
+          width: 112px; height: 112px; flex-shrink: 0;
+          border-radius: 50%;
+          /* The mark is already a circular seal, so it only needs a subtle
+             hairline to lift it off the dark navbar. */
+          border: 2px solid rgba(255,255,255,0.22);
           display: flex; align-items: center; justify-content: center;
-          overflow: hidden; padding: 5px;
+          padding: 5px;
+          transition: width 0.3s ease, height 0.3s ease, padding 0.3s ease;
         }
         .logo-circle img { width: 100%; height: 100%; object-fit: contain; border-radius: 50%; }
         .logo-title {
           font-family: 'Barlow', sans-serif;
-          font-size: 24px; font-weight: 800; color: #ffffff;
+          font-size: 42px; font-weight: 800; color: #ffffff;
           line-height: 1; letter-spacing: 1px;
+          transition: font-size 0.3s ease;
         }
-        .logo-divider { font-size: 18px; color: rgba(255,255,255,0.15); font-weight: 300; }
-        .logo-sub {
-          font-size: 12px; font-weight: 500; color: rgba(255,255,255,0.55);
-          letter-spacing: 0.5px; white-space: nowrap;
+
+        /* ── Company name + tagline ── */
+        .navbar-inner :global(.navbar-identity) {
+          display: block; margin-top: 6px; text-decoration: none;
+          transition: margin-top 0.3s ease;
         }
+        /* Fluid size, never wrapping: the string is ~26.5em wide, so
+           1.11vw + 6px always leaves it inside the padded column at every
+           width from 320px up, while still reaching 22px on a desktop. */
+        .navbar-company {
+          display: block;
+          font-family: 'Barlow', sans-serif;
+          font-size: clamp(10px, calc(1.11vw + 6px), 22px);
+          font-weight: 700; color: #ffffff;
+          line-height: 1.15; letter-spacing: 0.2px;
+          white-space: nowrap;
+          transition: font-size 0.3s ease;
+        }
+        .navbar-tagline {
+          display: block; margin-top: 2px;
+          font-family: 'Barlow', sans-serif;
+          font-size: clamp(9.5px, calc(0.62vw + 7px), 15px);
+          font-weight: 600; color: var(--gold);
+          line-height: 1.2; letter-spacing: 0.16em;
+          text-transform: uppercase; white-space: nowrap;
+          transition: font-size 0.3s ease;
+        }
+        /* Scrolled: keep the logo, name and tagline on screen but give the
+           page back some vertical room. */
+        .navbar.scrolled .navbar-row { min-height: 83px; }
+        .navbar.scrolled .navbar-inner { padding: 6px 48px 7px; }
+        .navbar.scrolled .logo-circle { width: 83px; height: 83px; padding: 4px; }
+        .navbar.scrolled .logo-title { font-size: 34px; }
+
         /* ── Nav links ── */
         .nav-links { display: flex; align-items: center; gap: 2px; list-style: none; flex-shrink: 0; }
         .nav-links :global(.nav-link) {
@@ -107,7 +158,7 @@ export default function Navbar() {
           padding: 10px 20px; border-radius: 6px;
           transition: all 0.2s ease;
         }
-        .nav-links :global(.nav-link:hover) { background: rgba(255,255,255,0.12); color: #c8762a; }
+        .nav-links :global(.nav-link:hover) { background: rgba(255,255,255,0.12); color: var(--gold); }
         .nav-links :global(.nav-cta) {
           font-size: 15px; font-weight: 700; color: #ffffff;
           text-decoration: none; white-space: nowrap;
@@ -124,23 +175,40 @@ export default function Navbar() {
         .nav-toggle.active span:nth-child(3) { transform: rotate(-45deg) translate(5px, -6px); }
 
         @media (max-width: 1100px) {
-          .navbar-inner { padding: 0 32px; }
-          .logo-circle { width: 46px; height: 46px; padding: 4px; }
-          .logo-title { font-size: 20px; }
-          .logo-sub { font-size: 10px; }
-          .logo-divider { font-size: 16px; }
+          .navbar { --header-live: 161px; }
+          .navbar.scrolled { --header-live: 126px; }
+          .navbar-inner { padding: 10px 32px 12px; }
+          .navbar-row { min-height: 94px; }
+          .navbar-row :global(.logo-link) { gap: 14px; }
+          .logo-circle { width: 94px; height: 94px; padding: 4px; }
+          .logo-title { font-size: 34px; }
           .nav-links :global(.nav-link) { font-size: 14px; padding: 8px 14px; }
           .nav-links :global(.nav-cta) { font-size: 14px; padding: 8px 18px; }
+          .navbar.scrolled .navbar-row { min-height: 70px; }
+          .navbar.scrolled .navbar-inner { padding: 5px 32px 6px; }
+          .navbar.scrolled .logo-circle { width: 70px; height: 70px; }
+          .navbar.scrolled .logo-title { font-size: 28px; }
         }
         @media (max-width: 768px) {
-          .navbar-inner { padding: 0 20px; height: 68px; }
-          .logo-circle { width: 48px; height: 48px; padding: 5px; border-width: 2px; }
-          .logo-title { font-size: 16px; }
-          .logo-sub { font-size: 9px; }
-          .logo-divider { display: none; }
-          .logo-sub { display: none; }
+          .navbar { --header-live: 135px; }
+          .navbar.scrolled { --header-live: 106px; }
+          .navbar-inner { padding: 8px 16px; }
+          .navbar-row { min-height: 82px; gap: 12px; }
+          .navbar-row :global(.logo-link) { gap: 10px; }
+          .logo-circle { width: 82px; height: 82px; padding: 4px; }
+          .logo-title { font-size: 26px; letter-spacing: 0.5px; }
+          .navbar-inner :global(.navbar-identity) { margin-top: 4px; }
+          /* Capped so the header is a predictable height across the whole
+             phone range, which is what --header-live promises. */
+          .navbar-company { font-size: clamp(10px, calc(1.11vw + 6px), 14.5px); }
+          .navbar-tagline { font-size: clamp(9.5px, calc(0.62vw + 7px), 11.8px); letter-spacing: 0.1em; }
+          /* Reclaim the row padding so the company name gets the full width. */
+          .navbar-company { margin-left: -8px; margin-right: -8px; }
+          .navbar-tagline { margin-left: -8px; margin-right: -8px; }
           .nav-links {
-            position: fixed; top: 68px; left: 0; right: 0;
+            /* Hangs off the live header height, so it stays flush whether or
+               not the header has shrunk. */
+            position: fixed; top: var(--header-live); left: 0; right: 0;
             background: #0a1a2e;
             flex-direction: column; padding: 20px; gap: 4px;
             border-bottom: 2px solid #c8762a;
@@ -150,9 +218,13 @@ export default function Navbar() {
           }
           .nav-links.open { transform: translateY(0); opacity: 1; pointer-events: auto; }
           .nav-links :global(.nav-link) { display: block; padding: 14px 20px; border-radius: 6px; font-size: 16px; color: #ffffff; }
-          .nav-links :global(.nav-link:hover) { background: rgba(255,255,255,0.1); color: #c8762a; }
+          .nav-links :global(.nav-link:hover) { background: rgba(255,255,255,0.1); color: var(--gold); }
           .nav-links :global(.nav-cta) { display: block; text-align: center; margin-top: 6px; font-size: 16px; }
           .nav-toggle { display: flex; }
+          .navbar.scrolled .navbar-row { min-height: 61px; }
+          .navbar.scrolled .navbar-inner { padding: 4px 16px; }
+          .navbar.scrolled .logo-circle { width: 61px; height: 61px; }
+          .navbar.scrolled .logo-title { font-size: 21px; }
         }
       `}</style>
     </nav>

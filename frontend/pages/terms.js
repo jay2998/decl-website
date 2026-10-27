@@ -1,14 +1,23 @@
 import Layout from '../components/Layout'
 import Link from 'next/link'
 
+const SITE_URL = 'https://www.decl.com.pk'
+
 export default function Terms() {
   return (
     <Layout
       title="Terms of Use – DECL | Developex Engineering & Construction (Pvt) Ltd"
-      description="Terms of Use for Developex Engineering & Construction (Pvt) Ltd."
+      description="Terms of Use for Developex Engineering & Construction (Private) Limited. Read our terms and conditions for using the DECL website and services."
+      canonicalUrl={SITE_URL + '/terms/'}
+      ogImage="/media/hero-services.jpg"
+      ogType="website"
+      breadcrumbs={[
+        { name: 'Home', url: SITE_URL + '/' },
+        { name: 'Terms of Use', url: SITE_URL + '/terms/' },
+      ]}
     >
       <section className="page-hero">
-        <div className="page-hero-bg"></div>
+        <div className="page-hero-bg page-hero-terms"></div>
         <div className="page-hero-overlay"></div>
         <div className="page-hero-inner">
           <div className="page-hero-breadcrumb">
@@ -43,7 +52,7 @@ export default function Terms() {
             <p>We reserve the right to update these Terms of Use at any time. Changes will be posted on this page, and continued use of the website constitutes acceptance of the updated terms.</p>
 
             <h2>Contact</h2>
-            <p>For questions about these Terms of Use, please contact us at declpk@gmail.com or call (042) 37180101.</p>
+            <p>For questions about these Terms of Use, please contact us at declpk@gmail.com or call +92 42 37180101.</p>
           </div>
         </div>
       </section>

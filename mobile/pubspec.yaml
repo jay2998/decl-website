@@ -1,0 +1,31 @@
+name: decl_mobile
+description: >-
+  DECL - Developex Engineering & Construction (Pvt) Ltd. Official Android app
+  for decl.com.pk.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.0.0 <4.0.0"
+  flutter: ">=3.10.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+
+  # Contact form transport. The site is a static export, so the only dynamic
+  # endpoint the app needs is the PHP contact form.
+  http: ^1.2.0
+
+  # tel:, mailto:, https://wa.me and map links.
+  url_launcher: ^6.2.5
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^3.0.0
+
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
