@@ -78,12 +78,7 @@ export default function Home() {
     >
       {/* HERO */}
       <section className="hero">
-        <div className="hero-bg">
-          <BackgroundVideo
-            src="/media/DECL_Website_Video_01_Engineering.mp4"
-            objectPosition="center"
-          />
-        </div>
+        <div className="hero-bg" aria-hidden="true"></div>
         <div className="hero-overlay"></div>
         <div className="hero-content">
           <div className="hero-brandline">Developex Engineering {'&'} Construction Pvt Ltd <span className="hero-branddot">·</span> Modern Engineering <span className="hero-branddot">·</span> Pakistan</div>
@@ -152,8 +147,8 @@ export default function Home() {
       <section className="overview-section" id="about">
         <div className="container">
           <div className="overview-grid">
-            <div className="overview-img-wrap reveal">
-              <img src="/media/ConstructionDECL.png" alt="DECL construction project" loading="lazy" />
+            <div className="overview-img-wrap overview-brand-wrap reveal">
+              <img src="/media/LogoDECL.png" alt="Developex Engineering & Construction (DECL) identity logo" loading="lazy" width="1268" height="1280" />
             </div>
             <div className="reveal">
               <span className="section-label">Who We Are</span>

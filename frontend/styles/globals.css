@@ -166,18 +166,30 @@ button, a, a:hover, a:focus, a:active {
 }
 .hero-bg {
   position: absolute; inset: 0; overflow: hidden;
-  background: var(--navy-dark);
+  background:
+    radial-gradient(ellipse at 78% 44%, rgba(54,126,183,0.32) 0%, rgba(54,126,183,0) 44%),
+    radial-gradient(ellipse at 84% 78%, rgba(200,118,42,0.20) 0%, rgba(200,118,42,0) 36%),
+    linear-gradient(125deg, #061428 0%, #0c2845 54%, #15395b 100%);
 }
-.hero-bg video {
-  position: absolute; inset: 0;
-  width: 100%; height: 100%;
-  object-fit: cover; object-position: center;
+.hero-bg::before {
+  content: ''; position: absolute; inset: 0;
+  background-image:
+    linear-gradient(rgba(255,255,255,0.035) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(255,255,255,0.035) 1px, transparent 1px);
+  background-size: 72px 72px;
+  mask-image: linear-gradient(90deg, transparent 28%, #000 100%);
 }
-/* Restrained scrim: heavy behind the copy on the left, light on the right so
-   the video stays visible without the logo or headline losing contrast. */
+.hero-bg::after {
+  content: ''; position: absolute;
+  width: min(62vw, 820px); aspect-ratio: 1;
+  right: -13vw; top: 50%; transform: translateY(-50%);
+  border: 1px solid rgba(255,255,255,0.10); border-radius: 50%;
+  box-shadow: 0 0 0 44px rgba(255,255,255,0.025), 0 0 0 108px rgba(255,255,255,0.018);
+}
+/* Keep the copy crisp against the abstract branded background. */
 .hero-overlay {
   position: absolute; inset: 0; z-index: 1;
-  background: linear-gradient(115deg, rgba(0,18,51,0.82) 0%, rgba(0,18,51,0.62) 45%, rgba(0,18,51,0.34) 100%);
+  background: linear-gradient(115deg, rgba(0,18,51,0.22) 0%, rgba(0,18,51,0.10) 58%, rgba(0,18,51,0.18) 100%);
 }
 .hero-content {
   position: relative; z-index: 2;
@@ -353,6 +365,26 @@ button, a, a:hover, a:focus, a:active {
   height: 460px; position: relative; box-shadow: var(--shadow-lg);
 }
 .overview-img-wrap img { width: 100%; height: 100%; object-fit: cover; }
+.overview-brand-wrap {
+  display: grid; place-items: center; padding: 34px;
+  background:
+    radial-gradient(circle at 50% 46%, rgba(200,118,42,0.24), transparent 38%),
+    repeating-linear-gradient(90deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 48px),
+    repeating-linear-gradient(0deg, rgba(255,255,255,0.035) 0 1px, transparent 1px 48px),
+    linear-gradient(145deg, #071629 0%, #102f50 62%, #17446b 100%);
+}
+.overview-brand-wrap::before {
+  content: ''; position: absolute; inset: 18px;
+  border: 1px solid rgba(255,255,255,0.16); border-radius: calc(var(--radius-lg) - 4px);
+  pointer-events: none;
+}
+.overview-brand-wrap img {
+  position: relative; z-index: 1;
+  width: min(86%, 390px); height: auto; max-height: 88%;
+  object-fit: contain; padding: 12px;
+  background: #fff; border: 3px solid rgba(200,118,42,0.75);
+  border-radius: 18px; box-shadow: 0 20px 48px rgba(0,0,0,0.32);
+}
 .overview-badge {
   position: absolute; bottom: 24px; left: 24px;
   background: #fff; border-radius: var(--radius-md);
@@ -901,7 +933,7 @@ button, a, a:hover, a:focus, a:active {
 }
 .page-hero-bg {
   position: absolute; inset: 0;
-  background: url('/media/ConstructionDECL.png') center/cover no-repeat;
+  background: var(--navy-dark);
 }
 .page-hero-overlay {
   position: absolute; inset: 0;
