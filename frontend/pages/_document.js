@@ -1,7 +1,7 @@
 import { Html, Head, Main, NextScript } from 'next/document'
 
 const SITE_URL = 'https://www.decl.com.pk'
-const DEFAULT_OG_IMAGE = '/media/hero-services.jpg'
+const DEFAULT_OG_IMAGE = '/media/LogoDECL.png'
 
 export default function Document() {
   return (

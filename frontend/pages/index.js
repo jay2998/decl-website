@@ -42,7 +42,7 @@ const WHY_DECL = [
   {
     icon: 'fa-location-dot',
     title: 'National Reach',
-    desc: 'Head office in Wapda Town, Lahore, with branch offices in DHA Phase 8, Lahore and DHA, Gujranwala — and projects delivered nationwide.',
+    desc: 'Office at 137A, Phase 8, DHA, Lahore, with engineering and construction services available nationwide.',
   },
 ]
 
@@ -52,7 +52,7 @@ export default function Home() {
       title="DECL – Developex Engineering & Construction (Pvt) Ltd"
       description="DECL is a Pakistan-based engineering and construction firm delivering turnkey infrastructure, structural engineering, and facility management from Lahore. Registered with PEC, SECP and FBR."
       canonicalUrl={SITE_URL + '/'}
-      ogImage="/media/hero-services.jpg"
+      ogImage="/media/LogoDECL.png"
       ogType="website"
       breadcrumbs={[
         { name: 'Home', url: SITE_URL + '/' },
@@ -68,7 +68,7 @@ export default function Home() {
           telephone: '+92 42 37180101',
           address: {
             '@type': 'PostalAddress',
-            streetAddress: 'Wapda Town',
+            streetAddress: '137A, Phase 8, DHA',
             addressLocality: 'Lahore',
             addressRegion: 'Punjab',
             addressCountry: 'PK',
@@ -80,7 +80,7 @@ export default function Home() {
       <section className="hero">
         <div className="hero-bg">
           <BackgroundVideo
-            src="https://videos.pexels.com/video-files/16227945/16227945-hd_1920_1080_25fps.mp4"
+            src="/media/DECL_Website_Video_01_Engineering.mp4"
             objectPosition="center"
           />
         </div>

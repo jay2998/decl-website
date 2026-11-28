@@ -1134,7 +1134,7 @@ export default function Services() {
       title="Our Services – DECL | Developex Engineering & Construction (Pvt) Ltd"
       description="Explore DECL's 16 specialised engineering and construction services — geotechnical, structural, mechanical, electrical, environmental and more. Data-driven service cards with animations and galleries."
       canonicalUrl="https://www.decl.com.pk/services/"
-      ogImage="/media/hero-services.jpg"
+      ogImage="/media/LogoDECL.png"
       ogType="website"
       breadcrumbs={[
         { name: 'Home', url: 'https://www.decl.com.pk/' },

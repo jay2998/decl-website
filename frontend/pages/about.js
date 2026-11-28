@@ -30,9 +30,9 @@ export default function About() {
   return (
     <Layout
       title="About Us – DECL | Developex Engineering & Construction (Pvt) Ltd"
-      description="Learn about DECL — a Pakistan-based engineering and construction firm registered with PEC, SECP and FBR. Headquartered in Wapda Town, Lahore with branches in DHA Phase 8 and Gujranwala."
+      description="Learn about DECL — a Pakistan-based engineering and construction firm registered with PEC, SECP and FBR, based at 137A, Phase 8, DHA, Lahore."
       canonicalUrl={SITE_URL + '/about/'}
-      ogImage="/media/hero-about.jpg"
+      ogImage="/media/LogoDECL.png"
       ogType="website"
       breadcrumbs={[
         { name: 'Home', url: SITE_URL + '/' },
@@ -51,7 +51,7 @@ export default function About() {
             foundingDate: '2020',
             address: {
               '@type': 'PostalAddress',
-              streetAddress: 'Wapda Town',
+              streetAddress: '137A, Phase 8, DHA',
               addressLocality: 'Lahore',
               addressRegion: 'Punjab',
               addressCountry: 'PK',
@@ -83,7 +83,7 @@ export default function About() {
             <div className="about-intro-content">
               <span className="section-label">Who We Are</span>
               <h2 className="section-title">Company Overview</h2>
-              <p className="section-intro">Headquartered in Wapda Town, Lahore, Developex Engineering {'&'} Construction (Private) Limited delivers turnkey construction, infrastructure development, and professional facility management across Pakistan. DECL bridges heavy civil engineering with modern project execution, rigorous safety, and complete client satisfaction.</p>
+              <p className="section-intro">Based at 137A, Phase 8, DHA, Lahore, Developex Engineering {'&'} Construction (Private) Limited delivers turnkey construction, infrastructure development, and professional facility management across Pakistan. DECL bridges heavy civil engineering with modern project execution, rigorous safety, and complete client satisfaction.</p>
               <p className="section-intro" style={{ marginTop: 16 }}>Founded in 2020 on a commitment to quality and innovation, we've grown into a trusted partner for government agencies, private developers, and industrial clients. Our team of experienced engineers, project managers, and skilled workforce brings world-class standards to every project we undertake — with the agility and client focus of a modern firm.</p>
               <div style={{ marginTop: 28 }}>
                 <Link href="/contact" className="btn-primary">Get in Touch <SvgIcon name="fa-arrow-right" size={14} /></Link>
@@ -175,36 +175,22 @@ export default function About() {
       <section className="locations-section">
         <div className="container">
           <div className="section-header reveal">
-            <span className="section-label">Our Offices</span>
-            <h2 className="section-title">Our Locations</h2>
-            <p className="section-intro">Our head office and branch offices across Punjab, with projects delivered nationwide. Visit an office or get in touch with our team for your next project.</p>
+            <span className="section-label">Our Office</span>
+            <h2 className="section-title">Our Location</h2>
+            <p className="section-intro">Our office is at 137A, Phase 8, DHA, Lahore, with projects delivered nationwide. Get in touch to discuss your next project.</p>
           </div>
           <div className="locations-grid reveal">
             <div className="location-card">
-              <div className="location-city">Wapda Town, Lahore <span style={{ fontSize: 13, color: 'var(--amber)', fontWeight: 600 }}>(Head Office)</span></div>
-              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>Wapda Town, Lahore, Punjab, Pakistan</span></div>
+              <div className="location-city">DHA Phase 8, Lahore <span style={{ fontSize: 13, color: 'var(--amber)', fontWeight: 600 }}>(Office)</span></div>
+              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>137A, Phase 8, DHA, Lahore, Pakistan</span></div>
               <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>+92 42 37180101</span></div>
-              <div className="location-detail"><SvgIcon name="fa-envelope" size={13} /><span>declpk@gmail.com</span></div>
-              <a href="https://wa.me/923377486486" className="location-btn">Get In Touch <SvgIcon name="fa-arrow-right" size={13} /></a>
-            </div>
-            <div className="location-card">
-              <div className="location-city">DHA Phase 8, Lahore <span style={{ fontSize: 13, color: 'var(--amber)', fontWeight: 600 }}>(Branch Office)</span></div>
-              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>137 A, Phase 8 DHA, Lahore, Pakistan</span></div>
-              <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>+92 42 37180101</span></div>
-              <div className="location-detail"><SvgIcon name="fa-envelope" size={13} /><span>declpk@gmail.com</span></div>
-              <a href="https://wa.me/923377486486" className="location-btn">Get In Touch <SvgIcon name="fa-arrow-right" size={13} /></a>
-            </div>
-            <div className="location-card">
-              <div className="location-city">DHA, Gujranwala <span style={{ fontSize: 13, color: 'var(--amber)', fontWeight: 600 }}>(Branch Office)</span></div>
-              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>DHA, Gujranwala, Punjab, Pakistan</span></div>
-              <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>+92 337 7486486</span></div>
               <div className="location-detail"><SvgIcon name="fa-envelope" size={13} /><span>declpk@gmail.com</span></div>
               <a href="https://wa.me/923377486486" className="location-btn">Get In Touch <SvgIcon name="fa-arrow-right" size={13} /></a>
             </div>
           </div>
           <div className="locations-note reveal">
             <SvgIcon name="fa-location-dot" size={14} />
-            <span>These are our offices. We also take on projects in cities and regions across Pakistan — reach out and we will confirm whether we can service your location.</span>
+            <span>We take on projects in cities and regions across Pakistan — contact us to discuss your location.</span>
           </div>
         </div>
       </section>

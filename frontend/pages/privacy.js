@@ -9,7 +9,7 @@ export default function Privacy() {
       title="Privacy Policy – DECL | Developex Engineering & Construction (Pvt) Ltd"
       description="Privacy Policy for Developex Engineering & Construction (Private) Limited. Learn how DECL collects, uses, and protects your personal data."
       canonicalUrl={SITE_URL + '/privacy/'}
-      ogImage="/media/hero-services.jpg"
+      ogImage="/media/LogoDECL.png"
       ogType="website"
       breadcrumbs={[
         { name: 'Home', url: SITE_URL + '/' },

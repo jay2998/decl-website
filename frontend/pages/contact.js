@@ -22,25 +22,9 @@ const SvgIcon = ({ name, size }) => {
 
 const LOCATIONS = [
   {
-    city: 'Wapda Town, Lahore',
-    tag: '(Head Office)',
-    address: 'Wapda Town, Lahore, Punjab, Pakistan',
-    phone: '+92 42 37180101',
-    email: 'declpk@gmail.com',
-    mobile: '+92 337 7486486',
-  },
-  {
     city: 'DHA Phase 8, Lahore',
-    tag: '(Branch Office)',
-    address: '137 A, Phase 8 DHA, Lahore, Pakistan',
-    phone: '+92 42 37180101',
-    email: 'declpk@gmail.com',
-    mobile: '+92 337 7486486',
-  },
-  {
-    city: 'DHA, Gujranwala',
-    tag: '(Branch Office)',
-    address: 'DHA, Gujranwala, Punjab, Pakistan',
+    tag: '(Office)',
+    address: '137A, Phase 8, DHA, Lahore, Pakistan',
     phone: '+92 42 37180101',
     email: 'declpk@gmail.com',
     mobile: '+92 337 7486486',
@@ -82,9 +66,9 @@ export default function Contact() {
   return (
     <Layout
       title="Contact Us – DECL | Developex Engineering & Construction (Pvt) Ltd"
-      description="Get in touch with DECL — head office in Wapda Town, Lahore, branch office in DHA Phase 8, Lahore. Call +92 42 37180101 or email declpk@gmail.com."
+      description="Get in touch with DECL at 137A, Phase 8, DHA, Lahore. Call +92 42 37180101 or email declpk@gmail.com."
       canonicalUrl="https://www.decl.com.pk/contact/"
-      ogImage="/media/hero-contact.jpg"
+      ogImage="/media/LogoDECL.png"
       ogType="website"
       breadcrumbs={[
         { name: 'Home', url: 'https://www.decl.com.pk/' },
@@ -141,7 +125,7 @@ export default function Contact() {
                 <div className="contact-info-icon"><SvgIcon name="location-dot" size={16} /></div>
                 <div>
                   <div className="contact-info-label">Address</div>
-                  <div className="contact-info-value">Wapda Town, Lahore, Punjab, Pakistan (Head Office)</div>
+                  <div className="contact-info-value">137A, Phase 8, DHA, Lahore, Pakistan</div>
                 </div>
               </div>
               <div className="contact-info-item">
@@ -223,9 +207,9 @@ export default function Contact() {
       <section className="locations-section">
         <div className="container">
           <div className="section-header reveal">
-            <span className="section-label">Our Offices</span>
-            <h2 className="section-title">Our Locations</h2>
-            <p className="section-intro">Visit our offices across Pakistan or get in touch with our team for your next project.</p>
+            <span className="section-label">Our Office</span>
+            <h2 className="section-title">Our Location</h2>
+            <p className="section-intro">Visit us at 137A, Phase 8, DHA, Lahore, or get in touch about your project.</p>
           </div>
           <div className="locations-grid reveal">
             {LOCATIONS.map((loc, i) => (
@@ -269,18 +253,18 @@ export default function Contact() {
           <div className="section-header reveal">
             <span className="section-label">Find Us</span>
             <h2 className="section-title">Our Location</h2>
-            <p className="section-intro">Visit our head office in Wapda Town, Lahore — we're ready to discuss your next project.</p>
+            <p className="section-intro">Visit our office at 137A, Phase 8, DHA, Lahore — we're ready to discuss your next project.</p>
           </div>
           <div className="reveal" style={{ borderRadius: 14, overflow: 'hidden', boxShadow: '0 8px 28px rgba(26,58,92,0.12)' }}>
             <iframe
-              src="https://www.google.com/maps?q=Developex+Engineering+%26+Construction+(Pvt)+Ltd+(DECL),+Wapda+Town,+Lahore,+Pakistan&output=embed&z=15"
+              src="https://www.google.com/maps?q=137A,+Phase+8,+DHA,+Lahore,+Pakistan&output=embed&z=15"
               width="100%"
               height="400"
               style={{ border: 0, display: 'block' }}
               allowFullScreen=""
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"
-              title="DECL Head Office - Wapda Town, Lahore"
+              title="DECL office - 137A, Phase 8, DHA, Lahore"
             ></iframe>
           </div>
         </div>
@@ -297,7 +281,7 @@ export default function Contact() {
           </div>
           <div className="cta-actions">
             <a href="mailto:declpk@gmail.com" className="btn-white">Get in Touch <SvgIcon name="arrow-right" size={16} /></a>
-            <span className="cta-note">declpk@gmail.com{'\u00A0'}·{'\u00A0'}+92 42 37180101{'\u00A0'}·{'\u00A0'}Wapda Town, Lahore</span>
+            <span className="cta-note">declpk@gmail.com{'\u00A0'}·{'\u00A0'}+92 42 37180101{'\u00A0'}·{'\u00A0'}137A, Phase 8, DHA, Lahore</span>
           </div>
         </div>
       </section>

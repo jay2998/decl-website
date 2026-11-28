@@ -24,8 +24,8 @@ const FAQS = [
     a: 'DECL is fully registered with the Pakistan Engineering Council (PEC), the Securities & Exchange Commission of Pakistan (SECP), and the Federal Board of Revenue (FBR) — ensuring full legal and professional compliance.',
   },
   {
-    q: 'Where is DECL headquartered?',
-    a: 'Our head office is in Wapda Town, Lahore, Pakistan. We also have a branch office at 137 A, Phase 8 DHA, Lahore, and one in DHA, Gujranwala.',
+    q: 'Where is DECL located?',
+    a: 'Our office is located at 137A, Phase 8, DHA, Lahore, Pakistan.',
   },
   {
     q: 'How can I request a quote for my project?',
@@ -79,7 +79,7 @@ export default function Faq() {
       title="FAQ – DECL | Developex Engineering & Construction (Pvt) Ltd"
       description="Frequently asked questions about DECL's services, PEC registration, project process, safety standards, contact details and more."
       canonicalUrl={SITE_URL + '/faq/'}
-      ogImage="/media/hero-services.jpg"
+      ogImage="/media/LogoDECL.png"
       ogType="website"
       breadcrumbs={[
         { name: 'Home', url: SITE_URL + '/' },

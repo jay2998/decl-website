@@ -1,416 +1,416 @@
 [
- {
-  "id": 1,
-  "thumb_webp": "/assets/photos/thumb/DECL-01-polished-marble-tile-flooring.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-01-polished-marble-tile-flooring.jpg",
-  "full_webp": "/assets/photos/full/DECL-01-polished-marble-tile-flooring.webp",
-  "full_jpg": "/assets/photos/full/DECL-01-polished-marble-tile-flooring.jpg",
-  "caption": "Polished marble and tile flooring finish",
-  "alt": "Polished marble and tile flooring finish by DECL",
-  "services": [
-   "10-architectural",
-   "13-material-supply"
-  ],
-  "full_size": [
-   1094,
-   804
-  ]
- },
- {
-  "id": 2,
-  "thumb_webp": "/assets/photos/thumb/DECL-02-marble-staircase.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-02-marble-staircase.jpg",
-  "full_webp": "/assets/photos/full/DECL-02-marble-staircase.webp",
-  "full_jpg": "/assets/photos/full/DECL-02-marble-staircase.jpg",
-  "caption": "Polished marble staircase",
-  "alt": "Polished marble staircase by DECL",
-  "services": [
-   "10-architectural",
-   "13-material-supply"
-  ],
-  "full_size": [
-   1600,
-   1552
-  ]
- },
- {
-  "id": 3,
-  "thumb_webp": "/assets/photos/thumb/DECL-03-bathroom-tile-fitout.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-03-bathroom-tile-fitout.jpg",
-  "full_webp": "/assets/photos/full/DECL-03-bathroom-tile-fitout.webp",
-  "full_jpg": "/assets/photos/full/DECL-03-bathroom-tile-fitout.jpg",
-  "caption": "Bathroom fit-out with wall tiles and vanity",
-  "alt": "Bathroom fit-out with wall tiles and vanity by DECL",
-  "services": [
-   "10-architectural"
-  ],
-  "full_size": [
-   1600,
-   1164
-  ]
- },
- {
-  "id": 4,
-  "thumb_webp": "/assets/photos/thumb/DECL-04-bathroom-wall-tiling.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-04-bathroom-wall-tiling.jpg",
-  "full_webp": "/assets/photos/full/DECL-04-bathroom-wall-tiling.webp",
-  "full_jpg": "/assets/photos/full/DECL-04-bathroom-wall-tiling.jpg",
-  "caption": "Bathroom wall and floor tiling",
-  "alt": "Bathroom wall and floor tiling by DECL",
-  "services": [
-   "10-architectural"
-  ],
-  "full_size": [
-   1600,
-   1144
-  ]
- },
- {
-  "id": 5,
-  "thumb_webp": "/assets/photos/thumb/DECL-05-ceiling-lighting-fans.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-05-ceiling-lighting-fans.jpg",
-  "full_webp": "/assets/photos/full/DECL-05-ceiling-lighting-fans.webp",
-  "full_jpg": "/assets/photos/full/DECL-05-ceiling-lighting-fans.jpg",
-  "caption": "Ceiling fans and chandelier installation",
-  "alt": "Ceiling fans and chandelier installation by DECL",
-  "services": [
-   "05-electrical"
-  ],
-  "full_size": [
-   1600,
-   1454
-  ]
- },
- {
-  "id": 6,
-  "thumb_webp": "/assets/photos/thumb/DECL-06-brick-masonry-superstructure.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-06-brick-masonry-superstructure.jpg",
-  "full_webp": "/assets/photos/full/DECL-06-brick-masonry-superstructure.webp",
-  "full_jpg": "/assets/photos/full/DECL-06-brick-masonry-superstructure.jpg",
-  "caption": "Brick masonry superstructure under construction",
-  "alt": "Brick masonry superstructure under construction by DECL",
-  "services": [
-   "12-construction-management",
-   "03-structural"
-  ],
-  "full_size": [
-   964,
-   930
-  ]
- },
- {
-  "id": 7,
-  "thumb_webp": "/assets/photos/thumb/DECL-07-green-wall-tile-detail.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-07-green-wall-tile-detail.jpg",
-  "full_webp": "/assets/photos/full/DECL-07-green-wall-tile-detail.webp",
-  "full_jpg": "/assets/photos/full/DECL-07-green-wall-tile-detail.jpg",
-  "caption": "Glazed wall tile with border detail",
-  "alt": "Glazed wall tile with border detail by DECL",
-  "services": [
-   "13-material-supply",
-   "10-architectural"
-  ],
-  "full_size": [
-   1600,
-   1245
-  ]
- },
- {
-  "id": 8,
-  "thumb_webp": "/assets/photos/thumb/DECL-08-foundation-footings-layout.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-08-foundation-footings-layout.jpg",
-  "full_webp": "/assets/photos/full/DECL-08-foundation-footings-layout.webp",
-  "full_jpg": "/assets/photos/full/DECL-08-foundation-footings-layout.jpg",
-  "caption": "Foundation footings with reinforcement laid out",
-  "alt": "Foundation footings with reinforcement laid out by DECL",
-  "services": [
-   "03-structural",
-   "12-construction-management"
-  ],
-  "full_size": [
-   960,
-   887
-  ]
- },
- {
-  "id": 10,
-  "thumb_webp": "/assets/photos/thumb/DECL-10-brick-boundary-wall.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-10-brick-boundary-wall.jpg",
-  "full_webp": "/assets/photos/full/DECL-10-brick-boundary-wall.webp",
-  "full_jpg": "/assets/photos/full/DECL-10-brick-boundary-wall.jpg",
-  "caption": "Mason building a brick wall",
-  "alt": "Mason building a brick wall by DECL",
-  "services": [
-   "12-construction-management",
-   "17-training-and-internships"
-  ],
-  "full_size": [
-   1568,
-   1164
-  ]
- },
- {
-  "id": 11,
-  "thumb_webp": "/assets/photos/thumb/DECL-11-excavated-foundation-trench.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-11-excavated-foundation-trench.jpg",
-  "full_webp": "/assets/photos/full/DECL-11-excavated-foundation-trench.webp",
-  "full_jpg": "/assets/photos/full/DECL-11-excavated-foundation-trench.jpg",
-  "caption": "Excavated foundation trench with exposed soil profile",
-  "alt": "Excavated foundation trench with exposed soil profile by DECL",
-  "services": [
-   "02-geotechnical"
-  ],
-  "full_size": [
-   1094,
-   819
-  ]
- },
- {
-  "id": 12,
-  "thumb_webp": "/assets/photos/thumb/DECL-12-soil-profile-trench.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-12-soil-profile-trench.jpg",
-  "full_webp": "/assets/photos/full/DECL-12-soil-profile-trench.webp",
-  "full_jpg": "/assets/photos/full/DECL-12-soil-profile-trench.jpg",
-  "caption": "Trench excavation showing soil layers",
-  "alt": "Trench excavation showing soil layers by DECL",
-  "services": [
-   "02-geotechnical"
-  ],
-  "full_size": [
-   1094,
-   819
-  ]
- },
- {
-  "id": 13,
-  "thumb_webp": "/assets/photos/thumb/DECL-13-road-roller-compaction.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-13-road-roller-compaction.jpg",
-  "full_webp": "/assets/photos/full/DECL-13-road-roller-compaction.webp",
-  "full_jpg": "/assets/photos/full/DECL-13-road-roller-compaction.jpg",
-  "caption": "Road roller compacting the road base",
-  "alt": "Road roller compacting the road base by DECL",
-  "services": [
-   "15-area-land-development",
-   "16-engineering-tools-mechanics"
-  ],
-  "full_size": [
-   1560,
-   1176
-  ]
- },
- {
-  "id": 14,
-  "thumb_webp": "/assets/photos/thumb/DECL-14-concrete-park-path.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-14-concrete-park-path.jpg",
-  "full_webp": "/assets/photos/full/DECL-14-concrete-park-path.webp",
-  "full_jpg": "/assets/photos/full/DECL-14-concrete-park-path.jpg",
-  "caption": "Concrete walkway through a landscaped park",
-  "alt": "Concrete walkway through a landscaped park by DECL",
-  "services": [
-   "09-environmental",
-   "15-area-land-development"
-  ],
-  "full_size": [
-   1600,
-   1248
-  ]
- },
- {
-  "id": 15,
-  "thumb_webp": "/assets/photos/thumb/DECL-15-excavator-earthwork.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-15-excavator-earthwork.jpg",
-  "full_webp": "/assets/photos/full/DECL-15-excavator-earthwork.webp",
-  "full_jpg": "/assets/photos/full/DECL-15-excavator-earthwork.jpg",
-  "caption": "Excavator and loader doing earthwork",
-  "alt": "Excavator and loader doing earthwork by DECL",
-  "services": [
-   "15-area-land-development"
-  ],
-  "full_size": [
-   1572,
-   1176
-  ]
- },
- {
-  "id": 16,
-  "thumb_webp": "/assets/photos/thumb/DECL-16-elevated-water-tank-structure.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-16-elevated-water-tank-structure.jpg",
-  "full_webp": "/assets/photos/full/DECL-16-elevated-water-tank-structure.webp",
-  "full_jpg": "/assets/photos/full/DECL-16-elevated-water-tank-structure.jpg",
-  "caption": "RCC elevated water tank staging",
-  "alt": "RCC elevated water tank staging by DECL",
-  "services": [
-   "03-structural",
-   "08-water-resources"
-  ],
-  "full_size": [
-   1316,
-   988
-  ]
- },
- {
-  "id": 17,
-  "thumb_webp": "/assets/photos/thumb/DECL-17-rcc-framed-building.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-17-rcc-framed-building.jpg",
-  "full_webp": "/assets/photos/full/DECL-17-rcc-framed-building.webp",
-  "full_jpg": "/assets/photos/full/DECL-17-rcc-framed-building.jpg",
-  "caption": "RCC framed building shell",
-  "alt": "RCC framed building shell by DECL",
-  "services": [
-   "03-structural"
-  ],
-  "full_size": [
-   1492,
-   1076
-  ]
- },
- {
-  "id": 19,
-  "thumb_webp": "/assets/photos/thumb/DECL-19-aluminium-profiles-fabrication.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-19-aluminium-profiles-fabrication.jpg",
-  "full_webp": "/assets/photos/full/DECL-19-aluminium-profiles-fabrication.webp",
-  "full_jpg": "/assets/photos/full/DECL-19-aluminium-profiles-fabrication.jpg",
-  "caption": "Aluminium profiles for doors, windows and railings",
-  "alt": "Aluminium profiles for doors, windows and railings by DECL",
-  "services": [
-   "13-material-supply",
-   "16-engineering-tools-mechanics",
-   "04-mechanical"
-  ],
-  "full_size": [
-   1600,
-   1120
-  ]
- },
- {
-  "id": 20,
-  "thumb_webp": "/assets/photos/thumb/DECL-20-foundation-brickwork.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-20-foundation-brickwork.jpg",
-  "full_webp": "/assets/photos/full/DECL-20-foundation-brickwork.webp",
-  "full_jpg": "/assets/photos/full/DECL-20-foundation-brickwork.jpg",
-  "caption": "Masons laying foundation brickwork",
-  "alt": "Masons laying foundation brickwork by DECL",
-  "services": [
-   "12-construction-management",
-   "17-training-and-internships"
-  ],
-  "full_size": [
-   1532,
-   1124
-  ]
- },
- {
-  "id": 21,
-  "thumb_webp": "/assets/photos/thumb/DECL-21-site-columns-masonry.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-21-site-columns-masonry.jpg",
-  "full_webp": "/assets/photos/full/DECL-21-site-columns-masonry.webp",
-  "full_jpg": "/assets/photos/full/DECL-21-site-columns-masonry.jpg",
-  "caption": "Site with RCC columns and brick walls",
-  "alt": "Site with RCC columns and brick walls by DECL",
-  "services": [
-   "12-construction-management"
-  ],
-  "full_size": [
-   1600,
-   730
-  ]
- },
- {
-  "id": 22,
-  "thumb_webp": "/assets/photos/thumb/DECL-22-brick-masonry-structure.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-22-brick-masonry-structure.jpg",
-  "full_webp": "/assets/photos/full/DECL-22-brick-masonry-structure.webp",
-  "full_jpg": "/assets/photos/full/DECL-22-brick-masonry-structure.jpg",
-  "caption": "Brick masonry structure with hoisting beam",
-  "alt": "Brick masonry structure with hoisting beam by DECL",
-  "services": [
-   "12-construction-management"
-  ],
-  "full_size": [
-   953,
-   653
-  ]
- },
- {
-  "id": 24,
-  "thumb_webp": "/assets/photos/thumb/DECL-24-excavator-loading-truck.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-24-excavator-loading-truck.jpg",
-  "full_webp": "/assets/photos/full/DECL-24-excavator-loading-truck.webp",
-  "full_jpg": "/assets/photos/full/DECL-24-excavator-loading-truck.jpg",
-  "caption": "Excavator loading a dump truck on site",
-  "alt": "Excavator loading a dump truck on site by DECL",
-  "services": [
-   "15-area-land-development",
-   "16-engineering-tools-mechanics"
-  ],
-  "full_size": [
-   1600,
-   1373
-  ]
- },
- {
-  "id": 25,
-  "thumb_webp": "/assets/photos/thumb/DECL-25-rebar-column-cage.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-25-rebar-column-cage.jpg",
-  "full_webp": "/assets/photos/full/DECL-25-rebar-column-cage.webp",
-  "full_jpg": "/assets/photos/full/DECL-25-rebar-column-cage.jpg",
-  "caption": "Reinforcement cage for an RCC column",
-  "alt": "Reinforcement cage for an RCC column by DECL",
-  "services": [
-   "03-structural"
-  ],
-  "full_size": [
-   823,
-   1600
-  ]
- },
- {
-  "id": 27,
-  "thumb_webp": "/assets/photos/thumb/DECL-27-anti-termite-treatment.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-27-anti-termite-treatment.jpg",
-  "full_webp": "/assets/photos/full/DECL-27-anti-termite-treatment.webp",
-  "full_jpg": "/assets/photos/full/DECL-27-anti-termite-treatment.jpg",
-  "caption": "Anti-termite chemical treatment in a foundation trench",
-  "alt": "Anti-termite chemical treatment in a foundation trench by DECL",
-  "services": [
-   "06-chemical"
-  ],
-  "full_size": [
-   1600,
-   1165
-  ]
- },
- {
-  "id": 28,
-  "thumb_webp": "/assets/photos/thumb/DECL-28-brick-foundation-walls.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-28-brick-foundation-walls.jpg",
-  "full_webp": "/assets/photos/full/DECL-28-brick-foundation-walls.webp",
-  "full_jpg": "/assets/photos/full/DECL-28-brick-foundation-walls.jpg",
-  "caption": "Brick foundation walls being built",
-  "alt": "Brick foundation walls being built by DECL",
-  "services": [
-   "12-construction-management"
-  ],
-  "full_size": [
-   720,
-   944
-  ]
- },
- {
-  "id": 30,
-  "thumb_webp": "/assets/photos/thumb/DECL-30-strip-trench-excavation.webp",
-  "thumb_jpg": "/assets/photos/thumb/DECL-30-strip-trench-excavation.jpg",
-  "full_webp": "/assets/photos/full/DECL-30-strip-trench-excavation.webp",
-  "full_jpg": "/assets/photos/full/DECL-30-strip-trench-excavation.jpg",
-  "caption": "Strip trench excavation for footings",
-  "alt": "Strip trench excavation for footings by DECL",
-  "services": [
-   "02-geotechnical",
-   "15-area-land-development"
-  ],
-  "full_size": [
-   1600,
-   1001
-  ]
- }
+  {
+    "id": 1,
+    "thumb_webp": "/assets/photos/thumb/DECL-01-polished-marble-tile-flooring.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-01-polished-marble-tile-flooring.jpg",
+    "full_webp": "/assets/photos/full/DECL-01-polished-marble-tile-flooring.webp",
+    "full_jpg": "/assets/photos/full/DECL-01-polished-marble-tile-flooring.jpg",
+    "caption": "Polished marble and tile flooring finish",
+    "alt": "Polished marble and tile flooring finish by DECL",
+    "services": [
+      "10-architectural",
+      "13-material-supply"
+    ],
+    "full_size": [
+      1094,
+      804
+    ]
+  },
+  {
+    "id": 2,
+    "thumb_webp": "/assets/photos/thumb/DECL-02-marble-staircase.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-02-marble-staircase.jpg",
+    "full_webp": "/assets/photos/full/DECL-02-marble-staircase.webp",
+    "full_jpg": "/assets/photos/full/DECL-02-marble-staircase.jpg",
+    "caption": "Polished marble staircase",
+    "alt": "Polished marble staircase by DECL",
+    "services": [
+      "10-architectural",
+      "13-material-supply"
+    ],
+    "full_size": [
+      1600,
+      1552
+    ]
+  },
+  {
+    "id": 3,
+    "thumb_webp": "/assets/photos/thumb/DECL-03-bathroom-tile-fitout.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-03-bathroom-tile-fitout.jpg",
+    "full_webp": "/assets/photos/full/DECL-03-bathroom-tile-fitout.webp",
+    "full_jpg": "/assets/photos/full/DECL-03-bathroom-tile-fitout.jpg",
+    "caption": "Bathroom fit-out with wall tiles and vanity",
+    "alt": "Bathroom fit-out with wall tiles and vanity by DECL",
+    "services": [
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      1164
+    ]
+  },
+  {
+    "id": 4,
+    "thumb_webp": "/assets/photos/thumb/DECL-04-bathroom-wall-tiling.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-04-bathroom-wall-tiling.jpg",
+    "full_webp": "/assets/photos/full/DECL-04-bathroom-wall-tiling.webp",
+    "full_jpg": "/assets/photos/full/DECL-04-bathroom-wall-tiling.jpg",
+    "caption": "Bathroom wall and floor tiling",
+    "alt": "Bathroom wall and floor tiling by DECL",
+    "services": [
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      1144
+    ]
+  },
+  {
+    "id": 5,
+    "thumb_webp": "/assets/photos/thumb/DECL-05-ceiling-lighting-fans.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-05-ceiling-lighting-fans.jpg",
+    "full_webp": "/assets/photos/full/DECL-05-ceiling-lighting-fans.webp",
+    "full_jpg": "/assets/photos/full/DECL-05-ceiling-lighting-fans.jpg",
+    "caption": "Ceiling fans and chandelier installation",
+    "alt": "Ceiling fans and chandelier installation by DECL",
+    "services": [
+      "05-electrical"
+    ],
+    "full_size": [
+      1600,
+      1454
+    ]
+  },
+  {
+    "id": 6,
+    "thumb_webp": "/assets/photos/thumb/DECL-06-brick-masonry-superstructure.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-06-brick-masonry-superstructure.jpg",
+    "full_webp": "/assets/photos/full/DECL-06-brick-masonry-superstructure.webp",
+    "full_jpg": "/assets/photos/full/DECL-06-brick-masonry-superstructure.jpg",
+    "caption": "Brick masonry superstructure under construction",
+    "alt": "Brick masonry superstructure under construction by DECL",
+    "services": [
+      "12-construction-management",
+      "03-structural"
+    ],
+    "full_size": [
+      964,
+      930
+    ]
+  },
+  {
+    "id": 7,
+    "thumb_webp": "/assets/photos/thumb/DECL-07-green-wall-tile-detail.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-07-green-wall-tile-detail.jpg",
+    "full_webp": "/assets/photos/full/DECL-07-green-wall-tile-detail.webp",
+    "full_jpg": "/assets/photos/full/DECL-07-green-wall-tile-detail.jpg",
+    "caption": "Glazed wall tile with border detail",
+    "alt": "Glazed wall tile with border detail by DECL",
+    "services": [
+      "13-material-supply",
+      "10-architectural"
+    ],
+    "full_size": [
+      1600,
+      1245
+    ]
+  },
+  {
+    "id": 8,
+    "thumb_webp": "/assets/photos/thumb/DECL-08-foundation-footings-layout.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-08-foundation-footings-layout.jpg",
+    "full_webp": "/assets/photos/full/DECL-08-foundation-footings-layout.webp",
+    "full_jpg": "/assets/photos/full/DECL-08-foundation-footings-layout.jpg",
+    "caption": "Foundation footings with reinforcement laid out",
+    "alt": "Foundation footings with reinforcement laid out by DECL",
+    "services": [
+      "03-structural",
+      "12-construction-management"
+    ],
+    "full_size": [
+      960,
+      887
+    ]
+  },
+  {
+    "id": 10,
+    "thumb_webp": "/assets/photos/thumb/DECL-10-brick-boundary-wall.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-10-brick-boundary-wall.jpg",
+    "full_webp": "/assets/photos/full/DECL-10-brick-boundary-wall.webp",
+    "full_jpg": "/assets/photos/full/DECL-10-brick-boundary-wall.jpg",
+    "caption": "Mason building a brick wall",
+    "alt": "Mason building a brick wall by DECL",
+    "services": [
+      "12-construction-management",
+      "17-training-and-internships"
+    ],
+    "full_size": [
+      1568,
+      1164
+    ]
+  },
+  {
+    "id": 11,
+    "thumb_webp": "/assets/photos/thumb/DECL-11-excavated-foundation-trench.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-11-excavated-foundation-trench.jpg",
+    "full_webp": "/assets/photos/full/DECL-11-excavated-foundation-trench.webp",
+    "full_jpg": "/assets/photos/full/DECL-11-excavated-foundation-trench.jpg",
+    "caption": "Excavated foundation trench with exposed soil profile",
+    "alt": "Excavated foundation trench with exposed soil profile by DECL",
+    "services": [
+      "02-geotechnical"
+    ],
+    "full_size": [
+      1094,
+      819
+    ]
+  },
+  {
+    "id": 12,
+    "thumb_webp": "/assets/photos/thumb/DECL-12-soil-profile-trench.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-12-soil-profile-trench.jpg",
+    "full_webp": "/assets/photos/full/DECL-12-soil-profile-trench.webp",
+    "full_jpg": "/assets/photos/full/DECL-12-soil-profile-trench.jpg",
+    "caption": "Trench excavation showing soil layers",
+    "alt": "Trench excavation showing soil layers by DECL",
+    "services": [
+      "02-geotechnical"
+    ],
+    "full_size": [
+      1094,
+      819
+    ]
+  },
+  {
+    "id": 13,
+    "thumb_webp": "/assets/photos/thumb/DECL-13-road-roller-compaction.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-13-road-roller-compaction.jpg",
+    "full_webp": "/assets/photos/full/DECL-13-road-roller-compaction.webp",
+    "full_jpg": "/assets/photos/full/DECL-13-road-roller-compaction.jpg",
+    "caption": "Road roller compacting the road base",
+    "alt": "Road roller compacting the road base by DECL",
+    "services": [
+      "15-area-land-development",
+      "16-engineering-tools-mechanics"
+    ],
+    "full_size": [
+      1560,
+      1176
+    ]
+  },
+  {
+    "id": 14,
+    "thumb_webp": "/assets/photos/thumb/DECL-14-concrete-park-path.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-14-concrete-park-path.jpg",
+    "full_webp": "/assets/photos/full/DECL-14-concrete-park-path.webp",
+    "full_jpg": "/assets/photos/full/DECL-14-concrete-park-path.jpg",
+    "caption": "Concrete walkway through a landscaped park",
+    "alt": "Concrete walkway through a landscaped park by DECL",
+    "services": [
+      "09-environmental",
+      "15-area-land-development"
+    ],
+    "full_size": [
+      1600,
+      1248
+    ]
+  },
+  {
+    "id": 15,
+    "thumb_webp": "/assets/photos/thumb/DECL-15-excavator-earthwork.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-15-excavator-earthwork.jpg",
+    "full_webp": "/assets/photos/full/DECL-15-excavator-earthwork.webp",
+    "full_jpg": "/assets/photos/full/DECL-15-excavator-earthwork.jpg",
+    "caption": "Excavator and loader doing earthwork",
+    "alt": "Excavator and loader doing earthwork by DECL",
+    "services": [
+      "15-area-land-development"
+    ],
+    "full_size": [
+      1572,
+      1176
+    ]
+  },
+  {
+    "id": 16,
+    "thumb_webp": "/assets/photos/thumb/DECL-16-elevated-water-tank-structure.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-16-elevated-water-tank-structure.jpg",
+    "full_webp": "/assets/photos/full/DECL-16-elevated-water-tank-structure.webp",
+    "full_jpg": "/assets/photos/full/DECL-16-elevated-water-tank-structure.jpg",
+    "caption": "RCC elevated water tank staging",
+    "alt": "RCC elevated water tank staging by DECL",
+    "services": [
+      "03-structural",
+      "08-water-resources"
+    ],
+    "full_size": [
+      1316,
+      988
+    ]
+  },
+  {
+    "id": 17,
+    "thumb_webp": "/assets/photos/thumb/DECL-17-rcc-framed-building.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-17-rcc-framed-building.jpg",
+    "full_webp": "/assets/photos/full/DECL-17-rcc-framed-building.webp",
+    "full_jpg": "/assets/photos/full/DECL-17-rcc-framed-building.jpg",
+    "caption": "RCC framed building shell",
+    "alt": "RCC framed building shell by DECL",
+    "services": [
+      "03-structural"
+    ],
+    "full_size": [
+      1492,
+      1076
+    ]
+  },
+  {
+    "id": 19,
+    "thumb_webp": "/assets/photos/thumb/DECL-19-aluminium-profiles-fabrication.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-19-aluminium-profiles-fabrication.jpg",
+    "full_webp": "/assets/photos/full/DECL-19-aluminium-profiles-fabrication.webp",
+    "full_jpg": "/assets/photos/full/DECL-19-aluminium-profiles-fabrication.jpg",
+    "caption": "Aluminium profiles for doors, windows and railings",
+    "alt": "Aluminium profiles for doors, windows and railings by DECL",
+    "services": [
+      "13-material-supply",
+      "16-engineering-tools-mechanics",
+      "04-mechanical"
+    ],
+    "full_size": [
+      1600,
+      1120
+    ]
+  },
+  {
+    "id": 20,
+    "thumb_webp": "/assets/photos/thumb/DECL-20-foundation-brickwork.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-20-foundation-brickwork.jpg",
+    "full_webp": "/assets/photos/full/DECL-20-foundation-brickwork.webp",
+    "full_jpg": "/assets/photos/full/DECL-20-foundation-brickwork.jpg",
+    "caption": "Masons laying foundation brickwork",
+    "alt": "Masons laying foundation brickwork by DECL",
+    "services": [
+      "12-construction-management",
+      "17-training-and-internships"
+    ],
+    "full_size": [
+      1532,
+      1124
+    ]
+  },
+  {
+    "id": 21,
+    "thumb_webp": "/assets/photos/thumb/DECL-21-site-columns-masonry.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-21-site-columns-masonry.jpg",
+    "full_webp": "/assets/photos/full/DECL-21-site-columns-masonry.webp",
+    "full_jpg": "/assets/photos/full/DECL-21-site-columns-masonry.jpg",
+    "caption": "Site with RCC columns and brick walls",
+    "alt": "Site with RCC columns and brick walls by DECL",
+    "services": [
+      "12-construction-management"
+    ],
+    "full_size": [
+      1600,
+      730
+    ]
+  },
+  {
+    "id": 22,
+    "thumb_webp": "/assets/photos/thumb/DECL-22-brick-masonry-structure.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-22-brick-masonry-structure.jpg",
+    "full_webp": "/assets/photos/full/DECL-22-brick-masonry-structure.webp",
+    "full_jpg": "/assets/photos/full/DECL-22-brick-masonry-structure.jpg",
+    "caption": "Brick masonry structure with hoisting beam",
+    "alt": "Brick masonry structure with hoisting beam by DECL",
+    "services": [
+      "12-construction-management"
+    ],
+    "full_size": [
+      953,
+      653
+    ]
+  },
+  {
+    "id": 24,
+    "thumb_webp": "/assets/photos/thumb/DECL-24-excavator-loading-truck.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-24-excavator-loading-truck.jpg",
+    "full_webp": "/assets/photos/full/DECL-24-excavator-loading-truck.webp",
+    "full_jpg": "/assets/photos/full/DECL-24-excavator-loading-truck.jpg",
+    "caption": "Excavator loading a dump truck on site",
+    "alt": "Excavator loading a dump truck on site by DECL",
+    "services": [
+      "15-area-land-development",
+      "16-engineering-tools-mechanics"
+    ],
+    "full_size": [
+      1600,
+      1373
+    ]
+  },
+  {
+    "id": 25,
+    "thumb_webp": "/assets/photos/thumb/DECL-25-rebar-column-cage.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-25-rebar-column-cage.jpg",
+    "full_webp": "/assets/photos/full/DECL-25-rebar-column-cage.webp",
+    "full_jpg": "/assets/photos/full/DECL-25-rebar-column-cage.jpg",
+    "caption": "Reinforcement cage for an RCC column",
+    "alt": "Reinforcement cage for an RCC column by DECL",
+    "services": [
+      "03-structural"
+    ],
+    "full_size": [
+      823,
+      1600
+    ]
+  },
+  {
+    "id": 27,
+    "thumb_webp": "/assets/photos/thumb/DECL-27-anti-termite-treatment.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-27-anti-termite-treatment.jpg",
+    "full_webp": "/assets/photos/full/DECL-27-anti-termite-treatment.webp",
+    "full_jpg": "/assets/photos/full/DECL-27-anti-termite-treatment.jpg",
+    "caption": "Anti-termite chemical treatment in a foundation trench",
+    "alt": "Anti-termite chemical treatment in a foundation trench by DECL",
+    "services": [
+      "06-chemical"
+    ],
+    "full_size": [
+      1600,
+      1165
+    ]
+  },
+  {
+    "id": 28,
+    "thumb_webp": "/assets/photos/thumb/DECL-28-brick-foundation-walls.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-28-brick-foundation-walls.jpg",
+    "full_webp": "/assets/photos/full/DECL-28-brick-foundation-walls.webp",
+    "full_jpg": "/assets/photos/full/DECL-28-brick-foundation-walls.jpg",
+    "caption": "Brick foundation walls being built",
+    "alt": "Brick foundation walls being built by DECL",
+    "services": [
+      "12-construction-management"
+    ],
+    "full_size": [
+      720,
+      944
+    ]
+  },
+  {
+    "id": 30,
+    "thumb_webp": "/assets/photos/thumb/DECL-30-strip-trench-excavation.webp",
+    "thumb_jpg": "/assets/photos/thumb/DECL-30-strip-trench-excavation.jpg",
+    "full_webp": "/assets/photos/full/DECL-30-strip-trench-excavation.webp",
+    "full_jpg": "/assets/photos/full/DECL-30-strip-trench-excavation.jpg",
+    "caption": "Strip trench excavation for footings",
+    "alt": "Strip trench excavation for footings by DECL",
+    "services": [
+      "02-geotechnical",
+      "15-area-land-development"
+    ],
+    "full_size": [
+      1600,
+      1001
+    ]
+  }
 ]

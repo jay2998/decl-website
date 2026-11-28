@@ -9,7 +9,7 @@ export default function Terms() {
       title="Terms of Use – DECL | Developex Engineering & Construction (Pvt) Ltd"
       description="Terms of Use for Developex Engineering & Construction (Private) Limited. Read our terms and conditions for using the DECL website and services."
       canonicalUrl={SITE_URL + '/terms/'}
-      ogImage="/media/hero-services.jpg"
+      ogImage="/media/LogoDECL.png"
       ogType="website"
       breadcrumbs={[
         { name: 'Home', url: SITE_URL + '/' },

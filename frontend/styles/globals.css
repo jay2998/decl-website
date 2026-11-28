@@ -652,7 +652,7 @@ button, a, a:hover, a:focus, a:active {
 }
 .page-hero-bg {
   position: absolute; inset: 0;
-  background: url('/media/hero-about.jpg') center/cover no-repeat;
+  background: var(--navy-dark);
 }
 .page-hero-overlay {
   position: absolute; inset: 0;
@@ -707,7 +707,7 @@ button, a, a:hover, a:focus, a:active {
 .testimonials-section { position: relative; padding: 100px 48px; overflow: hidden; }
 .testimonials-bg {
   position: absolute; inset: 0;
-  background: url('https://images.pexels.com/photos/8470031/pexels-photo-8470031.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat fixed;
+  background: linear-gradient(135deg, #08182b, #1e4a7a);
 }
 .testimonials-overlay {
   position: absolute; inset: 0;
@@ -801,7 +801,7 @@ button, a, a:hover, a:focus, a:active {
 }
 .page-hero-bg {
   position: absolute; inset: 0;
-  background: url('/media/hero-services.jpg') center/cover no-repeat;
+  background: var(--navy-dark);
 }
 .page-hero-overlay {
   position: absolute; inset: 0;
@@ -957,7 +957,7 @@ button, a, a:hover, a:focus, a:active {
 }
 .page-hero-bg {
   position: absolute; inset: 0;
-  background: url('/media/hero-contact.jpg') center/cover no-repeat;
+  background: var(--navy-dark);
 }
 .page-hero-overlay {
   position: absolute; inset: 0;
@@ -1038,7 +1038,7 @@ button, a, a:hover, a:focus, a:active {
 }
 .page-hero-bg {
   position: absolute; inset: 0;
-  background: url('/media/hero-portfolio.jpg') center/cover no-repeat;
+  background: var(--navy-dark);
 }
 .page-hero-overlay {
   position: absolute; inset: 0;
@@ -1193,7 +1193,7 @@ button, a, a:hover, a:focus, a:active {
 }
 .page-hero-bg {
   position: absolute; inset: 0;
-  background: url('https://images.pexels.com/photos/534220/pexels-photo-534220.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+  background: var(--navy-dark);
 }
 .page-hero-overlay {
   position: absolute; inset: 0;
@@ -1228,7 +1228,7 @@ button, a, a:hover, a:focus, a:active {
 }
 .page-hero-bg {
   position: absolute; inset: 0;
-  background: url('https://images.pexels.com/photos/32467388/pexels-photo-32467388.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+  background: var(--navy-dark);
 }
 .page-hero-overlay {
   position: absolute; inset: 0;
@@ -1263,7 +1263,7 @@ button, a, a:hover, a:focus, a:active {
 }
 .page-hero-bg {
   position: absolute; inset: 0;
-  background: url('https://images.pexels.com/photos/32132510/pexels-photo-32132510.jpeg?auto=compress&cs=tinysrgb&w=1600') center/cover no-repeat;
+  background: var(--navy-dark);
 }
 .page-hero-overlay {
   position: absolute; inset: 0;
@@ -1542,15 +1542,11 @@ button, a, a:hover, a:focus, a:active {
 .page-hero-bg.page-hero-terms   { --glow-x: 72%; --glow-y: 82%; --angle: 160deg; }
 .page-hero-bg.page-hero-sitemap { --glow-x: 46%; --glow-y: 24%; --angle: 100deg; }
 
-/* Photographic heroes. Each is a blue-hour shot with amber construction
-   lighting and no people, so they sit together as one set. */
-.page-hero-bg.page-hero-about   { background-image: url('/media/hero-about.jpg'); background-size: cover; background-position: center 45%; }
-.page-hero-bg.page-hero-contact { background-image: url('/media/hero-contact.jpg'); background-size: cover; background-position: center 58%; }
-.page-hero-bg.page-hero-services { background-image: url('/media/hero-services.jpg'); background-size: cover; background-position: center 50%; }
-
-/* The FAQ shot is a pale concrete detail rather than a dark night scene, so
-   it needs a heavier scrim than the shared overlay to keep white text legible. */
-.page-hero-bg.page-hero-faq     { background-image: url('/media/hero-faq.jpg'); background-size: cover; background-position: center 50%; }
+/* Page heroes use DECL's branded blueprint treatment. */
+.page-hero-bg.page-hero-about { --glow-x: 18%; --glow-y: 40%; }
+.page-hero-bg.page-hero-contact { --glow-x: 70%; --glow-y: 45%; }
+.page-hero-bg.page-hero-services { --glow-x: 32%; --glow-y: 22%; }
+.page-hero-bg.page-hero-faq { --glow-x: 80%; --glow-y: 25%; }
 
 /* Showcase section on the homepage */
 .showcase-section { padding: 96px 0; background: var(--bg); }

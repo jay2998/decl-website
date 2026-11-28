@@ -29,18 +29,6 @@
         33,
         34
       ],
-      "stock_needed": [
-        {
-          "query": "project manager reviewing construction plans",
-          "pexels": "https://www.pexels.com/search/project%20manager%20reviewing%20construction%20plans/",
-          "unsplash": "https://unsplash.com/s/photos/project-manager-reviewing-construction-plans"
-        },
-        {
-          "query": "construction schedule gantt chart",
-          "pexels": "https://www.pexels.com/search/construction%20schedule%20gantt%20chart/",
-          "unsplash": "https://unsplash.com/s/photos/construction-schedule-gantt-chart"
-        }
-      ],
       "animation_caption": "Schedule bars and the critical path advancing to a milestone"
     },
     {
@@ -71,7 +59,6 @@
         12,
         30
       ],
-      "stock_needed": [],
       "animation_caption": "A drill rig sampling the soil layers"
     },
     {
@@ -102,7 +89,6 @@
         16,
         8
       ],
-      "stock_needed": [],
       "animation_caption": "A rebar cage assembling and a beam under load"
     },
     {
@@ -133,18 +119,6 @@
         100,
         101
       ],
-      "stock_needed": [
-        {
-          "query": "mechanical engineering machinery parts",
-          "pexels": "https://www.pexels.com/search/mechanical%20engineering%20machinery%20parts/",
-          "unsplash": "https://unsplash.com/s/photos/mechanical-engineering-machinery-parts"
-        },
-        {
-          "query": "hvac air handling unit ductwork",
-          "pexels": "https://www.pexels.com/search/hvac%20air%20handling%20unit%20ductwork/",
-          "unsplash": "https://unsplash.com/s/photos/hvac-air-handling-unit-ductwork"
-        }
-      ],
       "animation_caption": "Air moving through ductwork to an air handler"
     },
     {
@@ -172,7 +146,6 @@
       "photo_ids": [
         5
       ],
-      "stock_needed": [],
       "animation_caption": "Current flowing from a breaker through a busbar"
     },
     {
@@ -204,18 +177,6 @@
         102,
         103
       ],
-      "stock_needed": [
-        {
-          "query": "paint buckets and brushes construction",
-          "pexels": "https://www.pexels.com/search/paint%20buckets%20and%20brushes%20construction/",
-          "unsplash": "https://unsplash.com/s/photos/paint-buckets-and-brushes-construction"
-        },
-        {
-          "query": "waterproofing membrane construction",
-          "pexels": "https://www.pexels.com/search/waterproofing%20membrane%20construction/",
-          "unsplash": "https://unsplash.com/s/photos/waterproofing-membrane-construction"
-        }
-      ],
       "animation_caption": "Fluid moving between tanks as a valve switches lines"
     },
     {
@@ -244,18 +205,6 @@
         67,
         68,
         69
-      ],
-      "stock_needed": [
-        {
-          "query": "drip irrigation field",
-          "pexels": "https://www.pexels.com/search/drip%20irrigation%20field/",
-          "unsplash": "https://unsplash.com/s/photos/drip-irrigation-field"
-        },
-        {
-          "query": "sprinkler irrigation crops",
-          "pexels": "https://www.pexels.com/search/sprinkler%20irrigation%20crops/",
-          "unsplash": "https://unsplash.com/s/photos/sprinkler-irrigation-crops"
-        }
       ],
       "animation_caption": "Drip lines and sprinklers watering crop rows"
     },
@@ -287,18 +236,6 @@
         40,
         41,
         42
-      ],
-      "stock_needed": [
-        {
-          "query": "reservoir dam water",
-          "pexels": "https://www.pexels.com/search/reservoir%20dam%20water/",
-          "unsplash": "https://unsplash.com/s/photos/reservoir-dam-water"
-        },
-        {
-          "query": "drainage channel construction",
-          "pexels": "https://www.pexels.com/search/drainage%20channel%20construction/",
-          "unsplash": "https://unsplash.com/s/photos/drainage-channel-construction"
-        }
       ],
       "animation_caption": "Rainfall flowing through a channel into a reservoir"
     },
@@ -337,33 +274,6 @@
         50,
         79,
         80
-      ],
-      "stock_needed": [
-        {
-          "query": "landscape garden lawn",
-          "pexels": "https://www.pexels.com/search/landscape%20garden%20lawn/",
-          "unsplash": "https://unsplash.com/s/photos/landscape-garden-lawn"
-        },
-        {
-          "query": "rockery garden design",
-          "pexels": "https://www.pexels.com/search/rockery%20garden%20design/",
-          "unsplash": "https://unsplash.com/s/photos/rockery-garden-design"
-        },
-        {
-          "query": "fountain garden",
-          "pexels": "https://www.pexels.com/search/fountain%20garden/",
-          "unsplash": "https://unsplash.com/s/photos/fountain-garden"
-        },
-        {
-          "query": "water filtration plant",
-          "pexels": "https://www.pexels.com/search/water%20filtration%20plant/",
-          "unsplash": "https://unsplash.com/s/photos/water-filtration-plant"
-        },
-        {
-          "query": "solid waste management recycling",
-          "pexels": "https://www.pexels.com/search/solid%20waste%20management%20recycling/",
-          "unsplash": "https://unsplash.com/s/photos/solid-waste-management-recycling"
-        }
       ],
       "animation_caption": "Filtering water and smoke, and a plant growing"
     },
@@ -404,28 +314,6 @@
         96,
         97
       ],
-      "stock_needed": [
-        {
-          "query": "interior design living room",
-          "pexels": "https://www.pexels.com/search/interior%20design%20living%20room/",
-          "unsplash": "https://unsplash.com/s/photos/interior-design-living-room"
-        },
-        {
-          "query": "office furniture",
-          "pexels": "https://www.pexels.com/search/office%20furniture/",
-          "unsplash": "https://unsplash.com/s/photos/office-furniture"
-        },
-        {
-          "query": "home furniture",
-          "pexels": "https://www.pexels.com/search/home%20furniture/",
-          "unsplash": "https://unsplash.com/s/photos/home-furniture"
-        },
-        {
-          "query": "house renovation",
-          "pexels": "https://www.pexels.com/search/house%20renovation/",
-          "unsplash": "https://unsplash.com/s/photos/house-renovation"
-        }
-      ],
       "animation_caption": "A floor plan drawn, then built up into a 3D building"
     },
     {
@@ -455,18 +343,6 @@
         56,
         98,
         99
-      ],
-      "stock_needed": [
-        {
-          "query": "engineering team meeting plans",
-          "pexels": "https://www.pexels.com/search/engineering%20team%20meeting%20plans/",
-          "unsplash": "https://unsplash.com/s/photos/engineering-team-meeting-plans"
-        },
-        {
-          "query": "safety inspection construction site",
-          "pexels": "https://www.pexels.com/search/safety%20inspection%20construction%20site/",
-          "unsplash": "https://unsplash.com/s/photos/safety-inspection-construction-site"
-        }
       ],
       "animation_caption": "A team chart, balanced resources and a cleared bottleneck"
     },
@@ -500,7 +376,6 @@
         22,
         6
       ],
-      "stock_needed": [],
       "animation_caption": "A building rising from foundation to roof as a crane works"
     },
     {
@@ -554,58 +429,6 @@
         93,
         106
       ],
-      "stock_needed": [
-        {
-          "query": "cement bags construction",
-          "pexels": "https://www.pexels.com/search/cement%20bags%20construction/",
-          "unsplash": "https://unsplash.com/s/photos/cement-bags-construction"
-        },
-        {
-          "query": "crushed stone aggregate",
-          "pexels": "https://www.pexels.com/search/crushed%20stone%20aggregate/",
-          "unsplash": "https://unsplash.com/s/photos/crushed-stone-aggregate"
-        },
-        {
-          "query": "construction sand",
-          "pexels": "https://www.pexels.com/search/construction%20sand/",
-          "unsplash": "https://unsplash.com/s/photos/construction-sand"
-        },
-        {
-          "query": "red clay bricks",
-          "pexels": "https://www.pexels.com/search/red%20clay%20bricks/",
-          "unsplash": "https://unsplash.com/s/photos/red-clay-bricks"
-        },
-        {
-          "query": "concrete blocks",
-          "pexels": "https://www.pexels.com/search/concrete%20blocks/",
-          "unsplash": "https://unsplash.com/s/photos/concrete-blocks"
-        },
-        {
-          "query": "kerb stones paving",
-          "pexels": "https://www.pexels.com/search/kerb%20stones%20paving/",
-          "unsplash": "https://unsplash.com/s/photos/kerb-stones-paving"
-        },
-        {
-          "query": "steel rebar bundles",
-          "pexels": "https://www.pexels.com/search/steel%20rebar%20bundles/",
-          "unsplash": "https://unsplash.com/s/photos/steel-rebar-bundles"
-        },
-        {
-          "query": "aluminium windows doors",
-          "pexels": "https://www.pexels.com/search/aluminium%20windows%20doors/",
-          "unsplash": "https://unsplash.com/s/photos/aluminium-windows-doors"
-        },
-        {
-          "query": "metal railing",
-          "pexels": "https://www.pexels.com/search/metal%20railing/",
-          "unsplash": "https://unsplash.com/s/photos/metal-railing"
-        },
-        {
-          "query": "electrical cables switches",
-          "pexels": "https://www.pexels.com/search/electrical%20cables%20switches/",
-          "unsplash": "https://unsplash.com/s/photos/electrical-cables-switches"
-        }
-      ],
       "animation_caption": "A truck delivering and a crane stacking materials"
     },
     {
@@ -634,18 +457,6 @@
         72,
         73,
         105
-      ],
-      "stock_needed": [
-        {
-          "query": "hedge trimming garden",
-          "pexels": "https://www.pexels.com/search/hedge%20trimming%20garden/",
-          "unsplash": "https://unsplash.com/s/photos/hedge-trimming-garden"
-        },
-        {
-          "query": "sprinkler garden lawn",
-          "pexels": "https://www.pexels.com/search/sprinkler%20garden%20lawn/",
-          "unsplash": "https://unsplash.com/s/photos/sprinkler-garden-lawn"
-        }
       ],
       "animation_caption": "A hedge growing, a sprinkler and leaves unfurling"
     },
@@ -678,7 +489,6 @@
         14,
         30
       ],
-      "stock_needed": [],
       "animation_caption": "Contours, terraces and road layout on a plot"
     },
     {
@@ -711,18 +521,6 @@
         65,
         104,
         107
-      ],
-      "stock_needed": [
-        {
-          "query": "engineering measuring tools caliper",
-          "pexels": "https://www.pexels.com/search/engineering%20measuring%20tools%20caliper/",
-          "unsplash": "https://unsplash.com/s/photos/engineering-measuring-tools-caliper"
-        },
-        {
-          "query": "machine spare parts workshop",
-          "pexels": "https://www.pexels.com/search/machine%20spare%20parts%20workshop/",
-          "unsplash": "https://unsplash.com/s/photos/machine-spare-parts-workshop"
-        }
       ],
       "animation_caption": "A caliper measuring, gears meshing and a torque wrench"
     },

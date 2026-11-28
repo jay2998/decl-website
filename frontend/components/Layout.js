@@ -7,7 +7,7 @@ import BackToTop from './BackToTop'
 
 const SITE_URL = 'https://www.decl.com.pk'
 const SITE_NAME = 'DECL – Developex Engineering & Construction (Pvt) Ltd'
-const DEFAULT_OG_IMAGE = '/media/hero-services.jpg'
+const DEFAULT_OG_IMAGE = '/media/LogoDECL.png'
 
 export default function Layout({
   children,
@@ -53,7 +53,7 @@ export default function Layout({
     telephone: '+92 42 37180101',
     address: {
       '@type': 'PostalAddress',
-      streetAddress: 'Wapda Town',
+      streetAddress: '137A, Phase 8, DHA',
       addressLocality: 'Lahore',
       addressRegion: 'Punjab',
       postalCode: '',

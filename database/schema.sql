@@ -47,18 +47,6 @@ CREATE TABLE IF NOT EXISTS projects (
   created_at  TIMESTAMP     DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
 
--- ── Team Members ──
-CREATE TABLE IF NOT EXISTS team_members (
-  id          INT AUTO_INCREMENT PRIMARY KEY,
-  name        VARCHAR(100)  NOT NULL,
-  role        VARCHAR(100)  DEFAULT NULL,
-  description TEXT          DEFAULT NULL,
-  image       VARCHAR(255)  DEFAULT NULL,
-  sort_order  INT           DEFAULT 0,
-  is_active   BOOLEAN       DEFAULT TRUE,
-  created_at  TIMESTAMP     DEFAULT CURRENT_TIMESTAMP
-) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_unicode_ci;
-
 -- ── Admin Users ──
 CREATE TABLE IF NOT EXISTS admin_users (
   id         INT AUTO_INCREMENT PRIMARY KEY,
@@ -82,8 +70,3 @@ CREATE TABLE IF NOT EXISTS admin_users (
 INSERT INTO admin_users (username, password, email) VALUES
 ('admin', '$2y$10$92IXUNpkjO0rOQ5byMi.Ye4oKoEa3Ro9llC/.og/at2.uheWG/igi', 'declpk@gmail.com');
 
--- Team members
-INSERT INTO team_members (name, role, description, image, sort_order) VALUES
-('Muhammad Usman', 'Director of Projects', 'Specialist in large-scale project delivery, operational efficiency, and multi-site coordination.', 'https://images.pexels.com/photos/5504388/pexels-photo-5504388.jpeg?auto=compress&cs=tinysrgb&w=600', 1),
-('Engr. Kamran Saeed', 'Chief Structural Engineer', 'Expert in seismic design, structural analysis, and building code compliance for high-rise structures.', 'https://images.pexels.com/photos/31168936/pexels-photo-31168936.jpeg?auto=compress&cs=tinysrgb&w=600', 2),
-('Sadia Parveen', 'Head of Safety & QA', 'Ensuring ISO-compliant safety protocols and zero-incident project delivery across all sites.', 'https://images.pexels.com/photos/34670930/pexels-photo-34670930.jpeg?auto=compress&cs=tinysrgb&w=600', 3);
