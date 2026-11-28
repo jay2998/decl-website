@@ -25,7 +25,7 @@ const FAQS = [
   },
   {
     q: 'Where is DECL located?',
-    a: 'Our office is located at 137A, Phase 8, DHA, Lahore, Pakistan.',
+    a: 'Our head office is at 137A, Phase 8, DHA, Lahore. We also have locations in Wapda Town, Lahore and DHA, Gujranwala.',
   },
   {
     q: 'How can I request a quote for my project?',

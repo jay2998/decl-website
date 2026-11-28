@@ -175,15 +175,29 @@ export default function About() {
       <section className="locations-section">
         <div className="container">
           <div className="section-header reveal">
-            <span className="section-label">Our Office</span>
-            <h2 className="section-title">Our Location</h2>
-            <p className="section-intro">Our office is at 137A, Phase 8, DHA, Lahore, with projects delivered nationwide. Get in touch to discuss your next project.</p>
+            <span className="section-label">Our Offices</span>
+            <h2 className="section-title">Our Locations</h2>
+            <p className="section-intro">Our head office is at 137A, Phase 8, DHA, Lahore. We also have locations in Wapda Town, Lahore and DHA, Gujranwala, with projects delivered nationwide.</p>
           </div>
           <div className="locations-grid reveal">
             <div className="location-card">
-              <div className="location-city">DHA Phase 8, Lahore <span style={{ fontSize: 13, color: 'var(--amber)', fontWeight: 600 }}>(Office)</span></div>
+              <div className="location-city">DHA Phase 8, Lahore <span style={{ fontSize: 13, color: 'var(--amber)', fontWeight: 600 }}>(Head Office)</span></div>
               <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>137A, Phase 8, DHA, Lahore, Pakistan</span></div>
               <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>+92 42 37180101</span></div>
+              <div className="location-detail"><SvgIcon name="fa-envelope" size={13} /><span>declpk@gmail.com</span></div>
+              <a href="https://wa.me/923377486486" className="location-btn">Get In Touch <SvgIcon name="fa-arrow-right" size={13} /></a>
+            </div>
+            <div className="location-card">
+              <div className="location-city">Wapda Town, Lahore <span style={{ fontSize: 13, color: 'var(--amber)', fontWeight: 600 }}>(Office)</span></div>
+              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>Wapda Town, Lahore, Punjab, Pakistan</span></div>
+              <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>+92 42 37180101</span></div>
+              <div className="location-detail"><SvgIcon name="fa-envelope" size={13} /><span>declpk@gmail.com</span></div>
+              <a href="https://wa.me/923377486486" className="location-btn">Get In Touch <SvgIcon name="fa-arrow-right" size={13} /></a>
+            </div>
+            <div className="location-card">
+              <div className="location-city">DHA, Gujranwala <span style={{ fontSize: 13, color: 'var(--amber)', fontWeight: 600 }}>(Office)</span></div>
+              <div className="location-detail"><SvgIcon name="fa-location-dot" size={13} /><span>DHA, Gujranwala, Punjab, Pakistan</span></div>
+              <div className="location-detail"><SvgIcon name="fa-phone" size={13} /><span>+92 337 7486486</span></div>
               <div className="location-detail"><SvgIcon name="fa-envelope" size={13} /><span>declpk@gmail.com</span></div>
               <a href="https://wa.me/923377486486" className="location-btn">Get In Touch <SvgIcon name="fa-arrow-right" size={13} /></a>
             </div>

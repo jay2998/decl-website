@@ -42,7 +42,7 @@ const WHY_DECL = [
   {
     icon: 'fa-location-dot',
     title: 'National Reach',
-    desc: 'Office at 137A, Phase 8, DHA, Lahore, with engineering and construction services available nationwide.',
+    desc: 'Head office at 137A, Phase 8, DHA, Lahore, with additional locations in Wapda Town and DHA, Gujranwala, and services available nationwide.',
   },
 ]
 

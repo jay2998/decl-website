@@ -23,8 +23,24 @@ const SvgIcon = ({ name, size }) => {
 const LOCATIONS = [
   {
     city: 'DHA Phase 8, Lahore',
-    tag: '(Office)',
+    tag: '(Head Office)',
     address: '137A, Phase 8, DHA, Lahore, Pakistan',
+    phone: '+92 42 37180101',
+    email: 'declpk@gmail.com',
+    mobile: '+92 337 7486486',
+  },
+  {
+    city: 'Wapda Town, Lahore',
+    tag: '(Office)',
+    address: 'Wapda Town, Lahore, Punjab, Pakistan',
+    phone: '+92 42 37180101',
+    email: 'declpk@gmail.com',
+    mobile: '+92 337 7486486',
+  },
+  {
+    city: 'DHA, Gujranwala',
+    tag: '(Office)',
+    address: 'DHA, Gujranwala, Punjab, Pakistan',
     phone: '+92 42 37180101',
     email: 'declpk@gmail.com',
     mobile: '+92 337 7486486',
@@ -66,7 +82,7 @@ export default function Contact() {
   return (
     <Layout
       title="Contact Us – DECL | Developex Engineering & Construction (Pvt) Ltd"
-      description="Get in touch with DECL at 137A, Phase 8, DHA, Lahore. Call +92 42 37180101 or email declpk@gmail.com."
+      description="Get in touch with DECL at its head office at 137A, Phase 8, DHA, Lahore, or visit its locations in Wapda Town, Lahore and DHA, Gujranwala."
       canonicalUrl="https://www.decl.com.pk/contact/"
       ogImage="/media/LogoDECL.png"
       ogType="website"
@@ -209,7 +225,7 @@ export default function Contact() {
           <div className="section-header reveal">
             <span className="section-label">Our Office</span>
             <h2 className="section-title">Our Location</h2>
-            <p className="section-intro">Visit us at 137A, Phase 8, DHA, Lahore, or get in touch about your project.</p>
+            <p className="section-intro">Our head office is at 137A, Phase 8, DHA, Lahore, with additional locations in Wapda Town and DHA, Gujranwala.</p>
           </div>
           <div className="locations-grid reveal">
             {LOCATIONS.map((loc, i) => (
