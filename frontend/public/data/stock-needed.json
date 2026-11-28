@@ -196,20 +196,6 @@
         "https://www.pexels.com/search/machine%20spare%20parts%20workshop/",
         "https://unsplash.com/s/photos/machine-spare-parts-workshop"
       ]
-    },
-    {
-      "service": "17-training-and-internships",
-      "queries": [
-        "construction apprentice training",
-        "vocational training carpentry"
-      ],
-      "count_per_query": "1-2",
-      "links": [
-        "https://www.pexels.com/search/construction%20apprentice%20training/",
-        "https://unsplash.com/s/photos/construction-apprentice-training",
-        "https://www.pexels.com/search/vocational%20training%20carpentry/",
-        "https://unsplash.com/s/photos/vocational-training-carpentry"
-      ]
     }
   ],
   "processing_requirements": {

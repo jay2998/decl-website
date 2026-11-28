@@ -91,7 +91,8 @@
     "alt": "Brick masonry superstructure under construction by DECL",
     "services": [
       "12-construction-management",
-      "03-structural"
+      "03-structural",
+      "17-training-and-internships"
     ],
     "full_size": [
       964,
@@ -324,7 +325,8 @@
     "caption": "Brick masonry structure with hoisting beam",
     "alt": "Brick masonry structure with hoisting beam by DECL",
     "services": [
-      "12-construction-management"
+      "12-construction-management",
+      "17-training-and-internships"
     ],
     "full_size": [
       953,
@@ -357,7 +359,8 @@
     "caption": "Reinforcement cage for an RCC column",
     "alt": "Reinforcement cage for an RCC column by DECL",
     "services": [
-      "03-structural"
+      "03-structural",
+      "17-training-and-internships"
     ],
     "full_size": [
       823,
@@ -389,7 +392,8 @@
     "caption": "Brick foundation walls being built",
     "alt": "Brick foundation walls being built by DECL",
     "services": [
-      "12-construction-management"
+      "12-construction-management",
+      "17-training-and-internships"
     ],
     "full_size": [
       720,
@@ -1210,82 +1214,6 @@
     "source": "pexels",
     "pexels_id": 34319684,
     "photographer": "Soc Nang Dong"
-  },
-  {
-    "id": 74,
-    "thumb_webp": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-1-thumb.webp",
-    "thumb_jpg": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-1-thumb.jpg",
-    "full_webp": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-1-full.webp",
-    "full_jpg": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-1-full.jpg",
-    "caption": "Construction apprentice receiving training (illustrative)",
-    "alt": "Construction apprentice receiving training by Unknown (Pexels) via Pexels",
-    "services": [
-      "17-training-and-internships"
-    ],
-    "full_size": [
-      1600,
-      1067
-    ],
-    "source": "pexels",
-    "pexels_id": 6790090,
-    "photographer": "Tima Miroshnichenko"
-  },
-  {
-    "id": 75,
-    "thumb_webp": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-2-thumb.webp",
-    "thumb_jpg": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-2-thumb.jpg",
-    "full_webp": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-2-full.webp",
-    "full_jpg": "/assets/photos/stock/stock-17-training-and-internships-construction-apprentice-training-2-full.jpg",
-    "caption": "Construction apprentice receiving training (illustrative)",
-    "alt": "Construction apprentice receiving training by Dimenshtein Olga via Pexels",
-    "services": [
-      "17-training-and-internships"
-    ],
-    "full_size": [
-      1600,
-      1067
-    ],
-    "source": "pexels",
-    "pexels_id": 7480718,
-    "photographer": "Dimenshtein Olga"
-  },
-  {
-    "id": 76,
-    "thumb_webp": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-1-thumb.webp",
-    "thumb_jpg": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-1-thumb.jpg",
-    "full_webp": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-1-full.webp",
-    "full_jpg": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-1-full.jpg",
-    "caption": "Vocational carpentry training session (illustrative)",
-    "alt": "Vocational carpentry training session by Dimenshtein Olga via Pexels",
-    "services": [
-      "17-training-and-internships"
-    ],
-    "full_size": [
-      1600,
-      1067
-    ],
-    "source": "pexels",
-    "pexels_id": 7480718,
-    "photographer": "Dimenshtein Olga"
-  },
-  {
-    "id": 77,
-    "thumb_webp": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-2-thumb.webp",
-    "thumb_jpg": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-2-thumb.jpg",
-    "full_webp": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-2-full.webp",
-    "full_jpg": "/assets/photos/stock/stock-17-training-and-internships-vocational-training-carpentry-2-full.jpg",
-    "caption": "Vocational carpentry training session (illustrative)",
-    "alt": "Vocational carpentry training session by Joshua Yule 0778405162 via Pexels",
-    "services": [
-      "17-training-and-internships"
-    ],
-    "full_size": [
-      1600,
-      2400
-    ],
-    "source": "pexels",
-    "pexels_id": 20853660,
-    "photographer": "Joshua Yule 0778405162"
   },
   {
     "id": 79,
