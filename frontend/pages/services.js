@@ -32,6 +32,22 @@ const ICON_MAP = {
 
 const TRAINING_SLUG = '17-training-and-internships'
 const TRAINING_SERVICE = SERVICES.find(s => s.slug === TRAINING_SLUG)
+const TRAINING_PHOTOS = [
+  {
+    title: 'Construction apprentice training',
+    photos: [
+      { src: '/media/construction_apprentice_bricklaying_training.png', alt: 'Construction apprentice learning bricklaying on site', caption: 'Construction apprentice bricklaying training' },
+      { src: '/media/construction_apprentice_site_blueprint_training.png', alt: 'Construction apprentice studying a site blueprint', caption: 'Construction apprentice blueprint training' },
+    ],
+  },
+  {
+    title: 'Vocational carpentry training',
+    photos: [
+      { src: '/media/vocational_carpentry_planing_demo.png', alt: 'Trainee demonstrating carpentry planing', caption: 'Carpentry planing demonstration' },
+      { src: '/media/vocational_carpentry_sawing_session.png', alt: 'Trainee practising a carpentry sawing technique', caption: 'Carpentry sawing session' },
+    ],
+  },
+]
 /* Training is a section of its own, never a card in the quick list. */
 const SERVICE_CARDS = SERVICES.filter(s => s.slug !== TRAINING_SLUG)
 
@@ -492,14 +508,14 @@ function Lightbox({ photos, initialIndex, onClose }) {
         )}
         <div className="lightbox-body">
           <picture>
-            <source srcSet={photo.full_webp} type="image/webp" />
+            {photo.full_webp && <source srcSet={photo.full_webp} type="image/webp" />}
             <img
-              src={photo.full_jpg}
+              src={photo.src || photo.full_jpg}
               alt={photo.alt}
               loading="eager"
               decoding="async"
-              width={photo.full_size[0]}
-              height={photo.full_size[1]}
+              width={photo.full_size ? photo.full_size[0] : 1200}
+              height={photo.full_size ? photo.full_size[1] : 900}
               className="lightbox-img"
             />
           </picture>
@@ -768,6 +784,32 @@ function ServiceDetail({ service, tab, onTabChange, onPhotoClick, onNavigate, pr
    TRAINING SECTION
    Separate open-by-default section after the cards.
    ────────────────────────────────────────────── */
+function TrainingPhotoGallery({ onPhotoClick }) {
+  return (
+    <div className="service-gallery training-photo-gallery">
+      <p className="service-block-label">Training in Action</p>
+      {TRAINING_PHOTOS.map((group) => (
+        <div className="training-photo-group" key={group.title}>
+          <h3 className="training-photo-heading">{group.title}</h3>
+          <div className="service-gallery-grid">
+            {group.photos.map((photo, index) => (
+              <button
+                key={photo.src}
+                type="button"
+                className="service-gallery-item"
+                onClick={() => onPhotoClick(group.photos, index)}
+              >
+                <img src={photo.src} alt={photo.alt} loading="lazy" decoding="async" width="1200" height="900" />
+                <span className="service-gallery-caption">{photo.caption}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+      ))}
+    </div>
+  )
+}
+
 function TrainingSection({ service, onPhotoClick }) {
   const iconName = ICON_MAP[service.slug] || 'users'
 
@@ -815,6 +857,8 @@ function TrainingSection({ service, onPhotoClick }) {
                 <span key={i} className="service-tag">{tag}</span>
               ))}
             </div>
+
+            <TrainingPhotoGallery onPhotoClick={onPhotoClick} />
 
             <ServiceGallery photoIds={service.photo_ids} onPhotoClick={onPhotoClick} />
 

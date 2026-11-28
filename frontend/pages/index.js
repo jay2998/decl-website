@@ -283,6 +283,25 @@ export default function Home() {
 
       <div className="section-divider"></div>
 
+      {/* OUR CLIENTS */}
+      <section className="clients-section">
+        <div className="container">
+          <div className="section-header reveal">
+            <span className="section-label">Our Clients</span>
+            <h2 className="section-title">Trusted to deliver</h2>
+            <p className="section-intro">We value the organisations that trust DECL with their projects.</p>
+          </div>
+          <div className="clients-grid reveal">
+            <div className="client-card">
+              <img src="/media/DHAGujranwala.jpeg" alt="DHA Gujranwala logo" loading="lazy" decoding="async" />
+              <span>DHA Gujranwala</span>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div className="section-divider"></div>
+
       {/* CERTIFICATIONS */}
       <section className="certs-section">
         <div className="container reveal" style={{ textAlign: 'center' }}>

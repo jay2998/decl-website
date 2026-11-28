@@ -86,7 +86,9 @@ else {
 if (Test-Path -LiteralPath $mediaSource) {
     New-Item -ItemType Directory -Path $mediaDest -Force | Out-Null
     $copied = 0
-    Get-ChildItem -LiteralPath $mediaSource -File -Force | ForEach-Object {
+    Get-ChildItem -LiteralPath $mediaSource -File -Force |
+        Where-Object { $_.Extension -notin @('.exe', '.msi') } |
+        ForEach-Object {
         Copy-Item -LiteralPath $_.FullName -Destination $mediaDest -Force
         $script:copied++
     }
