@@ -673,6 +673,8 @@ button, a, a:hover, a:focus, a:active {
 .about-intro-grid { display: grid; grid-template-columns: 1fr 2fr; gap: 28px; align-items: start; }
 .about-intro-img { border-radius: var(--radius-lg); overflow: hidden; height: 460px; box-shadow: var(--shadow-md); }
 .about-intro-img img { width: 100%; height: 100%; object-fit: cover; }
+.about-intro-logo { display: flex; align-items: center; justify-content: center; padding: 20px; background: #fff; }
+.about-intro-logo img { object-fit: contain; }
 .about-intro-content .section-intro { max-width: 100%; }
 
 .mission-section { padding: 96px 0; background: var(--bg); }

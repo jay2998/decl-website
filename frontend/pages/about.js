@@ -77,8 +77,8 @@ export default function About() {
       <section className="about-intro">
         <div className="container">
           <div className="about-intro-grid reveal">
-            <div className="about-intro-img">
-              <img src="/media/ConstructionDECL.png" alt="DECL reinforced concrete structure under construction" loading="lazy" width="939" height="553" />
+            <div className="about-intro-img about-intro-logo">
+              <img src="/media/LogoDECL.png" alt="Developex Engineering & Construction (DECL) logo" loading="lazy" width="1268" height="1280" />
             </div>
             <div className="about-intro-content">
               <span className="section-label">Who We Are</span>
