@@ -78,7 +78,13 @@ export default function Home() {
     >
       {/* HERO */}
       <section className="hero">
-        <div className="hero-bg" aria-hidden="true"></div>
+        <div className="hero-bg" aria-hidden="true">
+          <BackgroundVideo
+            src="/media/hero-machinery.mp4"
+            className="hero-bg-video"
+            objectPosition="center 58%"
+          />
+        </div>
         <div className="hero-overlay"></div>
         <div className="hero-content">
           <div className="hero-brandline">Developex Engineering {'&'} Construction Pvt Ltd <span className="hero-branddot">·</span> Modern Engineering <span className="hero-branddot">·</span> Pakistan</div>

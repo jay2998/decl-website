@@ -1,8 +1,6 @@
 node_modules/
 .next/
 out/
-.env
-.env.local
 *.log
 .DS_Store
 Thumbs.db
@@ -25,5 +23,5 @@ fixperms.php
 
 # Tooling
 .kilo/
-.vscode/
 desktop.ini
+config.bat

@@ -3,13 +3,13 @@
   "version": "1.0.0",
   "private": true,
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "build:deploy": "next build && powershell -ExecutionPolicy Bypass -File \"..\\scripts\\post-build.ps1\"",
-    "build:release": "powershell -ExecutionPolicy Bypass -File \"..\\scripts\\build-release.ps1\"",
-    "build:release:live": "powershell -ExecutionPolicy Bypass -File \"..\\scripts\\build-release.ps1\" -Live",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "build:deploy": "node init && next build && powershell -ExecutionPolicy Bypass -File \"..\\scripts\\post-build.ps1\"",
+    "build:release": "node init && powershell -ExecutionPolicy Bypass -File \"..\\scripts\\build-release.ps1\"",
+    "build:release:live": "node init && powershell -ExecutionPolicy Bypass -File \"..\\scripts\\build-release.ps1\" -Live",
     "htaccess": "powershell -ExecutionPolicy Bypass -File \"..\\scripts\\generate-htaccess.ps1\"",
-    "start": "next start"
+    "start": "node init && next start"
   },
   "dependencies": {
     "next": "^14.2.0",
