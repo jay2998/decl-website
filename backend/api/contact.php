@@ -39,8 +39,8 @@ if (!$stmt->execute()) {
     exit;
 }
 
-// Send email notification
-$to = SITE_EMAIL;
+// Send email notification (primary Gmail + cPanel mailbox copy as backup)
+$to = SITE_EMAIL . ', info@decl.com.pk';
 $fromEmail = 'no-reply@decl.com.pk';
 $fromName = 'DECL Website';
 $emailSubject = "New Contact Message: $subjectLabel - $name";
