@@ -31,6 +31,7 @@ export default function Navbar() {
               <img src="/media/LogoDECL-mark.png" alt="DECL Logo" width="112" height="112" />
             </span>
             <span className="logo-title">DECL</span>
+            <span className="logo-country">Pakistan</span>
           </Link>
 
           <ul className={`nav-links${open ? ' open' : ''}`}>
@@ -60,7 +61,7 @@ export default function Navbar() {
 
         {/* ── Row 2 + 3: full company name, then the tagline ── */}
         <Link href="/" className="navbar-identity">
-          <span className="navbar-company">Developex Engineering &amp; Construction (Pvt) Ltd</span>
+          <span className="navbar-company">Developex Engineering &amp; Construction (Private Limited)</span>
           <span className="navbar-tagline">Innovation &bull; Quality &bull; Optimization</span>
         </Link>
       </div>
@@ -115,6 +116,13 @@ export default function Navbar() {
           font-size: 42px; font-weight: 800; color: #ffffff;
           line-height: 1; letter-spacing: 1px;
           transition: font-size 0.3s ease;
+        }
+        .logo-country {
+          font-family: 'Barlow', sans-serif;
+          font-size: 18px; font-weight: 700; color: var(--gold);
+          letter-spacing: 3px; text-transform: uppercase;
+          margin-left: 14px; white-space: nowrap;
+          transition: font-size 0.3s ease, margin-left 0.3s ease;
         }
 
         /* ── Company name + tagline ── */
@@ -182,12 +190,14 @@ export default function Navbar() {
           .navbar-row :global(.logo-link) { gap: 14px; }
           .logo-circle { width: 94px; height: 94px; padding: 4px; }
           .logo-title { font-size: 34px; }
+          .logo-country { font-size: 15px; letter-spacing: 2px; margin-left: 12px; }
           .nav-links :global(.nav-link) { font-size: 14px; padding: 8px 14px; }
           .nav-links :global(.nav-cta) { font-size: 14px; padding: 8px 18px; }
           .navbar.scrolled .navbar-row { min-height: 70px; }
           .navbar.scrolled .navbar-inner { padding: 5px 32px 6px; }
           .navbar.scrolled .logo-circle { width: 70px; height: 70px; }
           .navbar.scrolled .logo-title { font-size: 28px; }
+          .navbar.scrolled .logo-country { font-size: 13px; }
         }
         @media (max-width: 768px) {
           .navbar { --header-live: 135px; }
@@ -197,6 +207,7 @@ export default function Navbar() {
           .navbar-row :global(.logo-link) { gap: 10px; }
           .logo-circle { width: 82px; height: 82px; padding: 4px; }
           .logo-title { font-size: 26px; letter-spacing: 0.5px; }
+          .logo-country { font-size: 12px; letter-spacing: 2px; margin-left: 10px; }
           .navbar-inner :global(.navbar-identity) { margin-top: 4px; }
           /* Capped so the header is a predictable height across the whole
              phone range, which is what --header-live promises. */
@@ -225,6 +236,7 @@ export default function Navbar() {
           .navbar.scrolled .navbar-inner { padding: 4px 16px; }
           .navbar.scrolled .logo-circle { width: 61px; height: 61px; }
           .navbar.scrolled .logo-title { font-size: 21px; }
+          .navbar.scrolled .logo-country { font-size: 10px; }
         }
       `}</style>
     </nav>

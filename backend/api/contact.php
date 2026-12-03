@@ -41,10 +41,20 @@ if (!$stmt->execute()) {
 
 // Send email notification
 $to = SITE_EMAIL;
+$fromEmail = 'no-reply@decl.com.pk';
+$fromName = 'DECL Website';
 $emailSubject = "New Contact Message: $subjectLabel - $name";
 $emailBody = "Name: $name\nEmail: $email\nPhone: $phone\nSubject: $subjectLabel\n\nMessage:\n$message";
-$headers = "From: $email\r\nReply-To: $email";
+$headers = implode("\r\n", [
+    'MIME-Version: 1.0',
+    'Content-Type: text/plain; charset=UTF-8',
+    'From: ' . mb_encode_mimeheader($fromName, 'UTF-8') . " <{$fromEmail}>",
+    "Reply-To: $email",
+]);
 
-@mail($to, $emailSubject, $emailBody, $headers);
+$sent = @mail($to, $emailSubject, $emailBody, $headers);
+if (!$sent) {
+    error_log('DECL contact mail() failed for submission from ' . $email);
+}
 
 echo json_encode(['ok' => true, 'message' => 'Message sent successfully']);
