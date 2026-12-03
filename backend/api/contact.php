@@ -40,7 +40,7 @@ if (!$stmt->execute()) {
 }
 
 // Send email notification (primary Gmail + cPanel mailbox copy as backup)
-$fromEmail = 'no-reply@decl.com.pk';
+$fromEmail = 'info@decl.com.pk';
 $fromName = 'DECL Website';
 $logoUrl = 'https://decl.com.pk/media/LogoDECL.png';
 $e = function ($v) { return htmlspecialchars((string) $v, ENT_QUOTES, 'UTF-8'); };
