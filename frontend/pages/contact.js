@@ -164,7 +164,7 @@ export default function Contact() {
               <div className="contact-form-title">Send Us a Message</div>
               <div className="form-success" id="formSuccess">
                 <span style={{ marginRight: 8 }}><SvgIcon name="circle-check" size={16} /></span>
-                Thank you! Your message has been sent. We'll get back to you shortly.
+                Thank you! Your message has been sent successfully. Our team will respond to you via email shortly.
               </div>
               <div className="form-error" id="formError">
                 <span style={{ marginRight: 8 }}><SvgIcon name="circle-exclamation" size={16} /></span>
